@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
+    inputs:
+      semua:
+        description: Cek semua bagian sekarang
+        type: boolean
+        default: false
   push:
     paths: ["*.xlsx"]
 
@@ -18,13 +23,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       # Sumber yang gagal dibaca dicatat di data/status.json dan data lamanya tetap dipakai.
-      - run: python perbarui-data.py --jadwal || echo "::warning::Ada sumber yang gagal dicek."
+      - run: python perbarui-data.py ${{ inputs.semua && '--semua' || '--jadwal' }} || echo "::warning::Ada sumber yang gagal dicek."
       - name: Simpan perubahan
         run: |
           git config user.name "github-actions[bot]"

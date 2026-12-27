@@ -10,13 +10,15 @@ Tracker Beasiswa dan PTN. Terakhir diperbarui 27 Desember 2026.
 | Buka tanpa server | Klik dua kali `web/index.html`. Data memakai salinan terakhir dan Tanya mati |
 | Perbarui semua data sekarang | `python perbarui-data.py --semua` |
 | Buka dari HP di Wi-Fi yang sama | Isi `BUKA_JARINGAN=ya` di `.env`, lalu jalankan ulang |
-| Pasang di internet | Jalankan `server.py` di hosting yang mendukung Python, isi `NAMA_SITUS` di `.env`, dan pakai HTTPS. Hosting berkas statis hanya bisa menampilkan salinan |
+| Versi internet | https://snbt-wine.vercel.app, dipasang Vercel dari repo GitHub Rezkunz/SNBT |
+| Perbarui versi internet sekarang | Di GitHub buka Actions, Perbarui data, Run workflow, lalu centang "Cek semua bagian sekarang" |
+| Mengubah beasiswa di versi internet | Unggah sheet `.xlsx` dengan nama yang sama ke GitHub |
 
 Kunci Gemini ada di `.env` dan hanya dibaca server. Jangan mengunggah berkas itu.
 
 ## Yang diperbarui otomatis
 
-Pembaruan berjalan selama server menyala.
+Di komputer, pembaruan berjalan selama server menyala dengan jeda di bawah ini. Di internet, GitHub Actions menjalankannya kira-kira tiap jam, jadi jeda terpendeknya satu jam.
 
 | Data | Jeda | Perilaku |
 |---|---|---|

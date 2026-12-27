@@ -267,6 +267,7 @@ class Pelayan(http.server.BaseHTTPRequestHandler):
 
 class Server(http.server.ThreadingHTTPServer):
     daemon_threads = True
+    request_queue_size = 128
     # Di Windows pilihan ini justru membolehkan dua program memakai pintu yang sama.
     allow_reuse_address = sys.platform != 'win32'
 
