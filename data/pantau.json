@@ -1,12 +1,12 @@
 {
  "dicek": "2026-12-26",
- "terakhir": "2026-12-27T20:38:33+07:00",
+ "terakhir": "2026-12-27T16:20:09+00:00",
  "halaman": {
   "https://beasiswagaruda.kemdiktisaintek.go.id/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": false,
    "awal": [],
    "baru": []
@@ -14,17 +14,26 @@
   "https://nus.edu.sg/oam/apply-to-nus/application": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
-   "terbaca": false,
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
+   "terbaca": true,
    "awal": [],
-   "baru": []
+   "baru": [
+    "2027-01-04",
+    "2027-02-02",
+    "2027-02-03",
+    "2027-02-14",
+    "2027-02-17",
+    "2027-02-18",
+    "2027-03-19",
+    "2027-05-24"
+   ]
   },
   "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/asean-undergraduate-scholarship": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": true,
    "awal": [
     "2026-03-19"
@@ -34,8 +43,8 @@
   "https://stipendiumhungaricum.hu/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": false,
    "awal": [],
    "baru": []
@@ -43,8 +52,8 @@
   "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": true,
    "awal": [
     "2025-03-01",
@@ -56,8 +65,8 @@
   "https://www.turkiyeburslari.gov.tr/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": false,
    "awal": [],
    "baru": []
@@ -65,13 +74,13 @@
   "https://bandar-seri-begawan.diplo.de/bn-en/2752466-2752466": {
    "ok": false,
    "salah": "situsnya menjawab kode 400",
-   "dicoba": "2026-12-27T20:38:33+07:00"
+   "dicoba": "2026-12-27T16:20:09+00:00"
   },
   "https://studiditaiwan.blogspot.com/2026/01/2026-ministry-of-education-moe-taiwan.html": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": true,
    "awal": [
     "2026-01-12",
@@ -83,9 +92,9 @@
    "baru": []
   },
   "https://www.id.emb-japan.go.jp/sch_gakubu.html": {
-   "ok": true,
-   "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
+   "ok": false,
+   "salah": "situsnya menjawab kode 403",
+   "dicoba": "2026-12-27T16:20:09+00:00",
    "dibaca": "2026-12-27T20:38:33+07:00",
    "terbaca": true,
    "awal": [
@@ -99,14 +108,14 @@
   },
   "https://www.id.emb-japan.go.jp/": {
    "ok": false,
-   "salah": "situsnya menjawab kode 404",
-   "dicoba": "2026-12-27T20:38:33+07:00"
+   "salah": "situsnya menjawab kode 403",
+   "dicoba": "2026-12-27T16:20:09+00:00"
   },
   "https://kip-kuliah.kemdiktisaintek.go.id/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": true,
    "awal": [
     "2026-02-03",
@@ -123,8 +132,8 @@
   "https://beasiswaunggulan.kemendikdasmen.go.id/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": true,
    "awal": [
     "2026-08-20",
@@ -133,9 +142,9 @@
    "baru": []
   },
   "https://djarumbeasiswaplus.org/our-program/regulation-djarum-beasiswa-plus": {
-   "ok": true,
-   "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
+   "ok": false,
+   "salah": "situsnya terlalu lama menjawab",
+   "dicoba": "2026-12-27T16:20:09+00:00",
    "dibaca": "2026-12-27T20:38:33+07:00",
    "terbaca": true,
    "awal": [
@@ -149,8 +158,8 @@
   "https://pertaminafoundation.org/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": true,
    "awal": [
     "2026-04-29",
@@ -163,8 +172,8 @@
   "https://www.bi.go.id/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": true,
    "awal": [
     "2026-10-18",
@@ -182,14 +191,14 @@
   },
   "https://www.beasiswa.or.id/": {
    "ok": false,
-   "salah": "situsnya menjawab kode 522",
-   "dicoba": "2026-12-27T20:38:33+07:00"
+   "salah": "situsnya menjawab kode 403",
+   "dicoba": "2026-12-27T16:20:09+00:00"
   },
   "https://beasiswa.baznas.go.id/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": false,
    "awal": [],
    "baru": []
@@ -197,8 +206,8 @@
   "https://www.tanotofoundation.org/registration-for-the-teladan-scholarship-program-by-tanoto-foundation-is-now-open/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": true,
    "awal": [
     "2025-07-07",
@@ -210,9 +219,9 @@
    "baru": []
   },
   "https://www.studyinkorea.go.kr/": {
-   "ok": true,
-   "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
+   "ok": false,
+   "salah": "situsnya terlalu lama menjawab",
+   "dicoba": "2026-12-27T16:20:09+00:00",
    "dibaca": "2026-12-27T20:38:33+07:00",
    "terbaca": false,
    "awal": [],
@@ -221,8 +230,8 @@
   "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": true,
    "awal": [
     "2026-10-06",
@@ -242,8 +251,8 @@
   "https://www.aminef.or.id/grants-for-indonesians/fulbright-programs/scholarship/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": false,
    "awal": [],
    "baru": []
@@ -251,8 +260,8 @@
   "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": false,
    "awal": [],
    "baru": []
@@ -260,8 +269,8 @@
   "https://lpdp.kemenkeu.go.id/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": true,
    "awal": [
     "2023-08-18",
@@ -274,8 +283,8 @@
   "https://www.australiaawardsindonesia.org/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": true,
    "awal": [
     "2026-09-25",
@@ -291,25 +300,25 @@
   "https://www.nzscholarships.govt.nz/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": false,
    "awal": [],
    "baru": []
   },
   "https://www.daad.de/en/information-services-for-higher-education-institutions/further-information-on-daad-programmes/epos/": {
-   "ok": true,
-   "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
+   "ok": false,
+   "salah": "situsnya menjawab kode 403",
+   "dicoba": "2026-12-27T16:20:09+00:00",
    "dibaca": "2026-12-27T20:38:33+07:00",
    "terbaca": false,
    "awal": [],
    "baru": []
   },
   "https://www.chevening.org/": {
-   "ok": true,
-   "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
+   "ok": false,
+   "salah": "situsnya terlalu lama menjawab",
+   "dicoba": "2026-12-27T16:20:09+00:00",
    "dibaca": "2026-12-27T20:38:33+07:00",
    "terbaca": false,
    "awal": [],
@@ -318,8 +327,8 @@
   "https://admission.itb.ac.id/sarjana/ssu": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": false,
    "awal": [],
    "baru": []
@@ -327,8 +336,8 @@
   "https://simak.ui.ac.id/jadwal-seleksi/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": false,
    "awal": [],
    "baru": []
@@ -336,27 +345,27 @@
   "https://admissions.ugm.ac.id/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": false,
    "awal": [],
    "baru": []
   },
   "https://admisi.ipb.ac.id/": {
    "ok": false,
-   "salah": "alamatnya tidak ditemukan atau internet sedang mati",
-   "dicoba": "2026-12-27T20:38:33+07:00"
+   "salah": "sambungan gagal",
+   "dicoba": "2026-12-27T16:20:09+00:00"
   },
   "https://smup.unpad.ac.id/": {
    "ok": false,
    "salah": "situsnya menjawab kode 403",
-   "dicoba": "2026-12-27T20:38:33+07:00"
+   "dicoba": "2026-12-27T16:20:09+00:00"
   },
   "https://www.its.ac.id/admission/sarjana/sm/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": true,
    "awal": [
     "2026-05-12",
@@ -389,8 +398,8 @@
   "https://ppmb.unair.ac.id/en/jadwal-sarjana?menu=schedule": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": true,
    "awal": [
     "2026-05-28",
@@ -409,8 +418,8 @@
   "https://pmb.undip.ac.id/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": true,
    "awal": [
     "2026-05-29",
@@ -429,8 +438,8 @@
   "https://selma.ub.ac.id/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": true,
    "awal": [
     "2026-09-07",
@@ -442,8 +451,8 @@
   "https://spmb.uns.ac.id/berita/show?id=10": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": true,
    "awal": [
     "2024-07-23",
@@ -598,8 +607,8 @@
   "https://pmb.uny.ac.id/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": true,
    "awal": [
     "2026-03-31",
@@ -611,8 +620,8 @@
   "https://pmb.upi.edu/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": false,
    "awal": [],
    "baru": []
@@ -620,8 +629,8 @@
   "https://penmaba.unj.ac.id/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": false,
    "awal": [],
    "baru": []
@@ -629,13 +638,13 @@
   "https://penmaru.upnvj.ac.id/id/sarjana-s-1/sema-upnvj/sema-upnvj-2026.html": {
    "ok": false,
    "salah": "situsnya menjawab kode 403",
-   "dicoba": "2026-12-27T20:38:33+07:00"
+   "dicoba": "2026-12-27T16:20:09+00:00"
   },
   "https://unnes.ac.id/admission": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": false,
    "awal": [],
    "baru": []
@@ -643,8 +652,8 @@
   "https://admisi.unesa.ac.id/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": true,
    "awal": [
     "2026-05-27",
@@ -658,8 +667,8 @@
   "https://admisi.uinjkt.ac.id/": {
    "ok": true,
    "salah": "",
-   "dicoba": "2026-12-27T20:38:33+07:00",
-   "dibaca": "2026-12-27T20:38:33+07:00",
+   "dicoba": "2026-12-27T16:20:09+00:00",
+   "dibaca": "2026-12-27T16:20:09+00:00",
    "terbaca": false,
    "awal": [],
    "baru": []
