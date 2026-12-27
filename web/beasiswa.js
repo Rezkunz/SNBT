@@ -143,8 +143,8 @@ function gambarRincian(b) {
   const daftar = beasiswa ? ['beasiswa', 'daftar beasiswa'] : ['mandiri', 'daftar jalur mandiri'];
   const p = pantauan(b), ptn = Situs.kampusMandiri.get(b.id);
   const catatan = p?.baru.length
-    ? kabar('awas', `<p><strong>Situs resminya memuat tanggal yang belum ada di sini:</strong> ${p.baru.slice(0, 6).map(x => tulisTanggal(x)).join(', ')}. Buka situs resminya untuk memastikan.</p>`)
-    : p?.salah ? `<p class="petunjuk">Pemeriksa otomatis belum bisa membuka situs resminya (${esc(p.salah)}), jadi pastikan sendiri di sana.</p>` : '';
+    ? kabar('awas', `<p><strong>Situs resminya memuat tanggal yang belum ada di sini.</strong> Ini kutipan aslinya, belum diperiksa orang. Buka situs resminya untuk memastikan.</p><ul>${p.baru.slice(0, 6).map(x => `<li><strong>${tulisTanggal(x)}</strong>${p.kutipan?.[x] ? `: <q>${esc(p.kutipan[x])}</q>` : ''}</li>`).join('')}</ul>`)
+    : p?.salah ? `<p class="petunjuk">Kami belum bisa mengecek situs resminya secara otomatis. Buka langsung untuk memastikan jadwal dan syaratnya.</p>` : '';
 
   const h = Situs.halaman.rincian;
   h.setAttribute('aria-labelledby', 'j-rincian');

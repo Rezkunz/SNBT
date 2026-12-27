@@ -150,17 +150,18 @@ const ISI_BULATAN = {
 const bulatan = jenis => `<svg class="bulat" viewBox="0 0 22 22" aria-hidden="true" focusable="false">
   <circle class="tepi" cx="11" cy="11" r="9.5"/>${ISI_BULATAN[jenis]}</svg>`;
 
-/* Titik = punyamu, garis tegak = patokan. Angkanya selalu tertulis di dekatnya, jadi gambar ini dilewati pembaca layar. */
-function jalur(punyamu, patokan, [min, maks]) {
-  const letak = v => Math.min(100, Math.max(0, (v - min) / (maks - min) * 100));
-  const ada = Number.isFinite(punyamu), adaPatokan = Number.isFinite(patokan);
-  const [kiri, kanan] = [letak(punyamu), letak(patokan)].sort((a, b) => a - b);
-  return `<span class="jalur" aria-hidden="true">${
-    ada && adaPatokan ? `<i class="jarak" style="left:${kiri}%;width:${kanan - kiri}%"></i>` : ''}${
-    adaPatokan ? `<i class="garis" style="left:${letak(patokan)}%"></i>` : ''}${
-    ada ? `<i class="titik" style="left:${letak(punyamu)}%"></i>` : ''}</span>`;
-}
-const rentangSkala = nilai => [Math.floor((Math.min(...nilai) - 10) / 50) * 50, Math.ceil((Math.max(...nilai) + 10) / 50) * 50];
+/* Batang mulai dari 0, jadi panjangnya sebanding dengan angkanya. Angkanya selalu tertulis di dekatnya, jadi gambar ini dilewati pembaca layar. */
+const batang = (nilai, maks, kelas = '') => `<span class="batang ${kelas}" aria-hidden="true"><i style="width:${Math.min(100, Math.max(0, nilai / maks * 100)).toFixed(1)}%"></i></span>`;
+
+/* Keterangan singkat untuk nama kegiatan SNPMB yang sering membingungkan. Isinya mengikuti daftar istilah di Panduan. */
+const ARTI_JADWAL = [
+  [/^Pengumuman Kuota Sekolah/i, 'Sekolah tahu berapa siswanya yang boleh ikut SNBP'],
+  [/^(Sanggah$|Masa sanggah)/i, 'Waktu sekolah menyanggah data kuotanya'],
+  [/Akun SNPMB Sekolah/i, 'Dikerjakan sekolah, bukan siswa'],
+  [/PDSS/i, 'Dikerjakan sekolah: mengisi nilai rapor siswa'],
+  [/Akun SNPMB Siswa/i, 'Dikerjakan siswa'],
+];
+const artiJadwal = nama => ARTI_JADWAL.find(([pola]) => pola.test(nama))?.[1] ?? '';
 
 /* Pesan penting di dalam halaman. Bentuk tandanya berbeda per jenis, jadi artinya tidak bergantung pada warna. */
 const TANDA_KABAR = {
@@ -486,14 +487,14 @@ function pasangTabel({ nama, ambil, judul, kepala, baris, rinci, kelompok, satua
   semuaTabel.push(tabel);
   return tabel;
 }
-const tanpaData = '<span aria-hidden="true">-</span><span class="sr">Tidak ada data</span>';
+const tanpaData = '<span class="belum-ada">Belum ada</span>';
 const kosongAkhir = (a, b, arah) => (a ?? null) === null ? ((b ?? null) === null ? 0 : 1) : (b ?? null) === null ? -1 : arah * (a - b);
 
 const daftarSumber = isi => isi.map(s => `<li><a href="${esc(s.link)}">${esc(s.nama)}</a></li>`).join('');
 
 return Object.assign(situs, {
   $, $$, D, K, H, esc, angka, duaDesimal, bertanda, besar, kecil, urutNama, BULAN_PENDEK, HARI, keTanggal, sisa, kapan, tulisTanggal, tulisRentang, sudahLama, tulisWaktu, pecah, daftarIsi, namaSitus,
-  lipat, polaKata, cocokkan, bulatan, jalur, rentangSkala, kabar, AWAL, PILIHAN_KOSONG, catat, umumkan, tulis, pesanUrungkan, isiSaatSiap, ATURAN_NILAI, bacaIsian, tandaiGalat, isiPilihan,
+  lipat, polaKata, cocokkan, bulatan, batang, artiJadwal, kabar, AWAL, PILIHAN_KOSONG, catat, umumkan, tulis, pesanUrungkan, isiSaatSiap, ATURAN_NILAI, bacaIsian, tandaiGalat, isiPilihan,
   JENIS_KAMPUS, JENJANG, kampus, kampusDari, polaKampus, kemiripan, rerataPtn, muatProdi, asalJalur, pasangKombo, kombo, pasangTabel, semuaTabel, halAwal, tanpaData, kosongAkhir, daftarSumber,
   kini: null, tampil: {}, filter: {}, bangun: [], gambar: [],
   hariIni: () => hariIni, awalHari, gantiHari() { hariIni = awalHari(); },

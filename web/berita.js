@@ -19,7 +19,7 @@ function keteranganBerita() {
   if (!kapan) return '';
   const umurJam = (Date.now() - new Date(kapan)) / 36e5;
   return `${umurJam > 24 ? `<strong>Berita terakhir diambil ${sudahLama(kapan)}</strong>, jadi yang terbaru belum tampil. ` : `Diambil ${sudahLama(kapan)} dari ${s.length - mati.length} sumber. `}${
-    H.pelayan ? `Diperbarui otomatis ${H.terjadwal ? 'kira-kira tiap jam' : 'tiap 20 menit'}.` : 'Halaman ini memuat salinan terakhir.'}${mati.length ? ` Sedang tidak terbaca: ${mati.map(x => esc(x.nama)).join(', ')}.` : ''}`;
+    H.pelayan ? `Diperbarui otomatis ${H.terjadwal ? 'kira-kira tiap jam' : 'tiap 20 menit'}.` : ''}`;
 }
 const belumAda = () => kabar('info', '<p><strong>Belum ada berita yang diambil.</strong> Jalankan jalankan.bat di folder proyek, lalu tunggu sekitar satu menit.</p>');
 

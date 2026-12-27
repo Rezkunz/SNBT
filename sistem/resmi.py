@@ -7,7 +7,7 @@ import urllib.parse
 
 from . import unduh
 from .snpmb import baris, teks
-from .tanggal import cari_tanggal, semua_tanggal
+from .tanggal import cari_tanggal, kutipan_tanggal, semua_tanggal
 
 JADWAL = 'https://snpmb.id/jadwal-penting'
 UNDUHAN = 'https://snpmb.id/unduhan'
@@ -120,11 +120,13 @@ def pantau(alamat, simpanan, dicek):
             d.update(ok=False, salah=str(e), dicoba=kini)
             return u, d
         jenis = {a.lower(): v for a, v in k.items()}.get('content-type', '')
-        t = semua_tanggal(_polos(isi)) if 'html' in jenis.lower() or isi[:200].lstrip()[:1] == b'<' else set()
+        polos = _polos(isi) if 'html' in jenis.lower() or isi[:200].lstrip()[:1] == b'<' else ''
+        t = semua_tanggal(polos)
         depan = sorted(x for x in t if x >= hari)
         d.update(ok=True, salah='', dicoba=kini, dibaca=kini, terbaca=bool(t))
         d.setdefault('awal', sorted(t))
         d['baru'] = [x for x in depan if x not in d['awal']][:8]
+        d['kutipan'] = kutipan_tanggal(polos, d['baru'])
         return u, d
 
     # Satu permintaan per situs pada satu waktu, supaya tidak membebani situs yang alamatnya dipakai beberapa baris.

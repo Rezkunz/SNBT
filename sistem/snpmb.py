@@ -7,8 +7,23 @@ import html
 import re
 
 HALAMAN = 'https://sidata-ptn.snpmb.id/'
+# Alamat lain yang pernah dipakai SNPMB untuk halaman yang sama, dipakai saat mencari salinannya di web.archive.org.
+ALAMAT_LAIN = ['sidatagrun-public-1076756628210.asia-southeast2.run.app']
 BERKAS = {'snbp': 'ptn_sn.php', 'snbt': 'ptn_sb.php'}
 DAFTAR = {'akademik': '', 'vokasi': '?ptn=-2', 'ptkin': '?ptn=-3'}
+
+
+def salinan_arsip(isi_cdx):
+    """[(jalur, id kampus, cap waktu, alamat asli)] dari daftar CDX web.archive.org, satu yang terbaru untuk tiap halaman kampus."""
+    baru = {}
+    for b in isi_cdx.splitlines():
+        cap, _, asli = b.strip().partition(' ')
+        m = re.search(r'/(ptn_s[nb]\.php)\?ptn=(\d+)$', asli)
+        if m and re.fullmatch(r'\d{14}', cap):
+            jalur = next(j for j, n in BERKAS.items() if n == m[1])
+            if cap > baru.get((jalur, m[2]), ('',))[0]:
+                baru[jalur, m[2]] = (cap, asli)
+    return [(j, i, cap, asli) for (j, i), (cap, asli) in sorted(baru.items())]
 
 
 def teks(s):

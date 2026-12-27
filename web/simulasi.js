@@ -2,7 +2,7 @@
 (() => {
 'use strict';
 if (!Situs) return;
-const { $, $$, D, K, esc, angka, bertanda, bulatan, jalur, rentangSkala, kabar, AWAL, PILIHAN_KOSONG, catat, umumkan, tulis, pesanUrungkan, ATURAN_NILAI, bacaIsian, isian, kampus, rerataPtn,
+const { $, $$, D, K, esc, angka, bertanda, batang, kabar, AWAL, PILIHAN_KOSONG, catat, umumkan, tulis, pesanUrungkan, ATURAN_NILAI, bacaIsian, isian, kampus, rerataPtn,
   polaKampus, kemiripan, pasangKombo, kombo, lipat, namaSitus, kosongAkhir } = Situs;
 
 const SUBTES = [
@@ -139,8 +139,7 @@ const nilaiSah = () => isian().nilai.map(angkaSah);
 const skorSaya = () => Hitung.rataRata(nilaiSah());
 const batas = () => ({ aman: angkaSah(isian().aman) ?? 25, berat: angkaSah(isian().berat) ?? 25 });
 
-const skala = terpilih => `${terpilih ? `<p class="sr">Kategori: ${terpilih}.</p>` : ''}<p class="skala" aria-hidden="true">${
-  KATEGORI.map(k => `<span${k === terpilih ? ` class="terpilih kategori-${KELAS_KATEGORI[k]}"` : ''}>${bulatan(k === terpilih ? 'penuh' : 'kosong')}${k}</span>`).join('')}</p>`;
+const tandaKategori = k => `<p class="kategori kategori-${KELAS_KATEGORI[k]}"><span class="sr">Kategori: </span>${k}</p>`;
 const kurangLebih = selisih => selisih < 0 ? `kurang ${angka(-selisih)}` : selisih > 0 ? `lebih ${angka(selisih)}` : 'sama persis';
 
 function hitungPilihan(skor, terisi) {
@@ -160,7 +159,7 @@ function faktaPilihan({ p, patokan, sendiri, hasil }) {
     hasil ? ['Selisih', bertanda(hasil.selisih)] : null,
     v && v[0] !== null ? [kata, angka(v[0]), info.tk] : !v && p.patokan?.[3] ? ['Kursi', angka(p.patokan[3]), '2026'] : null,
     v && v[1] !== null ? ['Peminat', angka(v[1]), info.tp] : null,
-    r === null ? null : [info.diterima ? 'Peminat per yang diterima' : 'Peminat per kursi', Situs.satuDesimal(r)],
+    r === null ? null : [info.diterima ? 'Berebut 1 tempat' : 'Berebut 1 kursi', Situs.orangPerKursi(r)],
     ...p.resmi.map(x => ['Rerata yang diterima', angka(x.nilai), `resmi, ${x.tahun}`]),
   ].filter(Boolean);
 }
@@ -182,12 +181,12 @@ function hasilPilihan(x, terisi, semua) {
   if (status === 'hilang') return `${kabar('awas', `<p><strong>${esc(namaPilihan(isi))}</strong> tidak ada lagi di daftar prodi terbaru. Pilih prodi lain.</p>`)}${kosongkan}`;
   const kembar = semua.find(y => y.i < i && y.p === p), r = rerataPtn.get(p.k.id);
   const jarak = patokan === null
-    ? `Prodi ini belum punya patokan skor, dan SNPMB tidak menerbitkannya.${r ? ` Sebagai gambaran, rerata nilai UTBK yang diterima di ${esc(p.k.singkat)} (semua prodi) pada ${r.tahun} adalah <strong>${angka(r.nilai)}</strong>, menurut <a href="${esc(r.url)}">${esc(r.sumber)}</a>.` : ' Bandingkan persaingannya lewat jumlah peminat per kursi.'}`
+    ? `Prodi ini belum punya patokan skor, dan SNPMB tidak menerbitkannya.${r ? ` Sebagai gambaran, rerata nilai UTBK yang diterima di ${esc(p.k.singkat)} (semua prodi) pada ${r.tahun} adalah <strong>${angka(r.nilai)}</strong>, menurut <a href="${esc(r.url)}">${esc(r.sumber)}</a>.` : ' Bandingkan persaingannya lewat jumlah peminat dan kursinya.'}`
     : !hasil ? 'Isi nilai di Langkah 1 untuk melihat kategorinya.'
       : hasil.naik ? `Untuk menyamai patokan, rata-ratamu perlu naik <strong>${angka(hasil.naik)} poin</strong>, atau total ${angka(hasil.total)} poin dari ${terisi} subtes.`
         : 'Rata-ratamu sudah mencapai patokan.';
   const fakta = faktaPilihan(x);
-  return `${patokan === null ? '' : skala(hasil?.kategori)}
+  return `${hasil ? tandaKategori(hasil.kategori) : ''}
     ${fakta.length ? `<dl class="fakta">${fakta.map(([k, v, ket]) => `<div><dt>${k}</dt><dd>${v}${ket ? `<span class="kecil">${ket}</span>` : ''}</dd></div>`).join('')}</dl>` : ''}
     <p>${jarak}</p>
     ${kembar ? `<p><strong>Sama dengan Pilihan ${kembar.i + 1}.</strong></p>` : ''}
@@ -216,17 +215,15 @@ function gambarSimulasi() {
   if (!H && semua.some(x => x.status !== 'kosong') && Situs.kini === 'simulasi') muatAngka();
 
   const terendah = Math.min(...nilai.filter(n => n !== null)), paling = SUBTES.filter((_, i) => nilai[i] === terendah).map(s => s.nama);
-  const skalaPilihan = berpatokan.length && rentangSkala([...berpatokan.map(x => x.patokan), ...(skor === null ? [] : [skor])]), tanya = pertanyaanBahas(skor, semua);
+  const tanya = pertanyaanBahas(skor, semua);
   tulis($('#skor'), (skor === null
     ? '<p>Belum ada nilai yang bisa dihitung. Isi minimal satu subtes, atau coba dulu dengan angka contoh.</p>'
     : `<p class="angka-besar">${angka(skor)}</p>
        <p>Rata-rata dari ${terisi} subtes. Paling rendah: ${esc(paling.join(' dan '))}, ${angka(terendah)}.</p>`)
     + (salah ? `<p><strong>${salah} isian belum sah</strong>, jadi tidak ikut dihitung.</p>` : '')
     + (berpatokan.length ? `<h3>Dibanding patokan pilihanmu</h3><ul class="banding-pilihan">${berpatokan.map(x => `<li>
-        <span>${x.i + 1}. ${esc(x.sebut)}</span> <strong>${x.hasil ? kurangLebih(x.hasil.selisih) : `patokan ${angka(x.patokan)}`}</strong>
-        ${jalur(skor, x.patokan, skalaPilihan)}</li>`).join('')}</ul>
-        <p class="ujung" aria-hidden="true"><span>${skalaPilihan[0]}</span><span>${skalaPilihan[1]}</span></p>
-        <p class="petunjuk">${skor === null ? 'Garis tegak: patokan prodi.' : 'Bulatan terisi: skor kamu. Garis tegak: patokan prodi.'}</p>`
+        <span>${x.i + 1}. ${esc(x.sebut)}</span> <strong>${x.hasil ? `${kurangLebih(x.hasil.selisih)}${x.hasil.selisih ? ' poin' : ''}` : ''}</strong>
+        <span class="banding-dua">${skor === null ? '' : `<span>Skormu</span>${batang(skor, 1000)}<b>${angka(skor)}</b>`}<span>Patokan</span>${batang(x.patokan, 1000, 'acuan')}<b>${angka(x.patokan)}</b></span></li>`).join('')}</ul>`
       : terpilih.length ? '' : '<p>Belum ada prodi yang dipilih. <a href="#simulasi-pilihan">Pilih prodi di Langkah 2</a>.</p>')
     + (tanya ? `<p class="lanjut"><a href="#tanya" data-tanya="${esc(tanya)}">Bahas pilihan ini dengan Gemini</a></p>` : ''));
 
@@ -267,13 +264,12 @@ function gambarSubtes(nilai, acuan) {
     return;
   }
   const patokan = acuan?.patokan, hasil = Hitung.subtes(nilai, patokan);
-  const skalaSubtes = rentangSkala([...nilai.filter(n => n !== null), ...(acuan ? [patokan] : [])]);
   tulis(wadah, `<table class="tabel-subtes tengah"><caption>${acuan
     ? `Dibanding patokan Pilihan ${acuan.i + 1}: ${esc(acuan.sebut)} (${angka(patokan)})`
     : 'Pilih prodi yang punya patokan di Langkah 2 untuk membandingkan tiap subtes'}</caption>
     <thead><tr><th scope="col">Subtes</th><th scope="col" class="kanan">Nilai</th><td class="kepala-jalur"></td><th scope="col" class="kanan">Selisih</th></tr></thead>
     <tbody>${hasil.map((h, i) => h && `<tr><th scope="row">${SUBTES[i].nama}<span class="kecil">${h.terendah ? `<strong>${h.keterangan}</strong>` : h.keterangan}</span></th>
-      <td class="kanan">${angka(h.nilai)}</td><td class="sel-jalur">${jalur(h.nilai, patokan, skalaSubtes)}</td>
+      <td class="kanan">${angka(h.nilai)}</td><td class="sel-jalur">${batang(h.nilai, 1000)}</td>
       <td class="kanan">${h.selisih === null ? 'Belum ada patokan' : bertanda(h.selisih)}</td></tr>`).filter(Boolean).join('')}</tbody></table>`);
 }
 

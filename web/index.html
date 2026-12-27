@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <title>Tracker Beasiswa dan PTN</title>
-  <meta name="claude:search" content="Kampus, prodi, dan beasiswa untuk siswa Indonesia. Pengunjung mencari di 146 PTN beserta fakultas, prodi, kursi, dan peminatnya, melihat beasiswa S1 dan S2 menurut tenggat, membaca berita TKA, UTBK-SNBT, dan SNBP, menghitung skor UTBK, dan mengecek kuota SNBP. Tampilannya biru tua dan putih dengan bulatan lembar jawaban komputer.">
+  <meta name="claude:search" content="Kampus, prodi, dan beasiswa untuk siswa Indonesia. Pengunjung mencari di 146 PTN beserta fakultas, prodi, kursi, dan peminatnya, melihat beasiswa S1 dan S2 menurut tenggat, membaca berita TKA, UTBK-SNBT, dan SNBP, menghitung skor UTBK, dan mengecek kuota SNBP. Tampilannya seperti aplikasi: kepala biru, kartu putih, menu ikon, dan kartu yang bisa digeser.">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="Fakultas, prodi, kursi, dan peminat 146 PTN, beasiswa S1 dan S2 urut tenggat, berita seleksi masuk kuliah, simulasi skor UTBK, dan cek kuota SNBP 2027.">
-  <meta name="theme-color" content="#002a69">
+  <meta name="theme-color" content="#0b2a66">
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="gaya.css">
   <script src="tema.js"></script>
@@ -19,19 +19,21 @@
     <a class="merek" href="#beranda">Tracker Beasiswa &amp; PTN</a>
     <nav class="cepat" aria-label="Pintasan">
       <ul>
-        <li><a href="#cari"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 5 5"/></svg>Cari</a></li>
+        <li class="cari-lebar"><a href="#cari"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 5 5"/></svg>Cari</a></li>
         <li><a href="#tanya"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 4h18v13H11l-5 4v-4H3z"/></svg>Tanya</a></li>
+        <li><button type="button" class="saklar" id="saklar-gelap" role="switch" aria-checked="false"><span class="sr">Mode gelap</span><span class="rel" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg></span></button></li>
       </ul>
     </nav>
     <nav id="menu" aria-label="Menu utama">
       <ul>
         <li><a href="#beranda"><span class="ikon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg></span>Beranda</a></li>
         <li><a href="#kampus"><span class="ikon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 9l9-5 9 5zM6 9v8M10 9v8M14 9v8M18 9v8M3 20h18"/></svg></span>Kampus</a></li>
+        <li class="tengah"><a href="#cari"><span class="ikon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 5 5"/></svg></span>Cari</a></li>
         <li><a href="#beasiswa"><span class="ikon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="5.5"/><path d="m8.5 13.5-1.5 7 5-2.5 5 2.5-1.5-7"/></svg></span>Beasiswa</a></li>
-        <li><a href="#simulasi"><span class="ikon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 3h14v18H5zM13 9h3M13 15h3"/><circle cx="9" cy="9" r="1.25"/><circle cx="9" cy="15" r="1.25"/></svg></span>Simulasi</a></li>
         <li class="lipat">
           <button type="button" id="tombol-menu" aria-expanded="false" aria-controls="menu-lain"><span class="ikon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>Menu</button>
           <ul id="menu-lain">
+            <li><a href="#simulasi"><span class="ikon"></span>Simulasi</a></li>
             <li><a href="#snbp"><span class="ikon"></span>SNBP</a></li>
             <li><a href="#berita"><span class="ikon"></span>Berita</a></li>
             <li><a href="#panduan"><span class="ikon"></span>Panduan</a></li>
@@ -54,37 +56,63 @@
 
   <!-- Beranda -->
   <section id="beranda" data-halaman="beranda" data-judul="Beranda" aria-labelledby="j-beranda">
-    <div class="kepala">
-      <div class="lebar hero">
-        <div>
-          <h1 id="j-beranda" tabindex="-1">Cari kampus, prodi, dan beasiswa</h1>
-          <p class="pengantar"><span data-jumlah="kampus">146</span> PTN, <span data-jumlah="prodi">5.096</span> prodi, dan <span data-jumlah="beasiswa">34</span> beasiswa S1 dan S2. Setiap angka ditulis dengan tahun dan sumbernya.</p>
-          <form class="cari-besar" id="cari-depan" role="search" aria-label="Cari di seluruh situs">
-            <label for="q-depan">Nama kampus, prodi, atau beasiswa</label>
-            <div class="cari-kotak"><input type="search" id="q-depan" autocomplete="off" aria-describedby="petunjuk-q-depan"><button type="submit" class="tombol">Cari</button></div>
-            <p class="petunjuk" id="petunjuk-q-depan">Contoh: informatika Undip, kedokteran gigi, beasiswa Jepang.</p>
-          </form>
-        </div>
-        <div class="lembar">
-          <div class="berikutnya" id="berikutnya"><p>Memuat tanggal terdekat…</p></div>
-          <figure id="kalender" hidden>
-            <div id="kalender-isi" aria-hidden="true"></div>
-            <figcaption id="kalender-teks"></figcaption>
-          </figure>
-        </div>
+    <div class="kepala kepala-depan">
+      <div class="lebar">
+        <div class="maskot benda" id="maskot"><svg class="robot" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path class="antena" d="M24 13V7"/><circle class="lampu" cx="24" cy="6" r="3"/><rect class="telinga" x="4" y="21" width="5" height="11" rx="2.5"/><rect class="telinga" x="39" y="21" width="5" height="11" rx="2.5"/><rect class="muka" x="7" y="12" width="34" height="28" rx="11"/><rect class="layar" x="12" y="18" width="24" height="16" rx="7"/><g class="mata"><rect x="17" y="22" width="4" height="6" rx="2"/><rect x="27" y="22" width="4" height="6" rx="2"/></g><path class="senyum" d="M21 30.5q3 2 6 0"/></svg></div>
+        <h1 id="j-beranda" tabindex="-1">Halo, mau kuliah di mana?</h1>
+        <p class="pengantar"><span data-jumlah="kampus">146</span> PTN, <span data-jumlah="prodi">5.096</span> prodi, dan <span data-jumlah="beasiswa">34</span> beasiswa, lengkap dengan tahun dan sumbernya.</p>
+        <form class="cari-besar" id="cari-depan" role="search" aria-label="Cari di seluruh situs">
+          <label for="q-depan">Cari kampus, prodi, atau beasiswa</label>
+          <div class="cari-kotak"><input type="search" id="q-depan" autocomplete="off" aria-describedby="petunjuk-q-depan"><button type="submit" class="tombol">Cari</button></div>
+          <p class="petunjuk" id="petunjuk-q-depan">Contoh: informatika Undip, beasiswa Jepang.</p>
+        </form>
       </div>
     </div>
-    <div class="lebar">
-      <section aria-labelledby="j-tugas">
-        <h2 id="j-tugas">Mau mengerjakan apa?</h2>
-        <ul class="tugas">
-          <li><h3><a href="#kampus">Lihat fakultas dan prodi tiap kampus</a></h3><p><span data-jumlah="kampus">146</span> PTN akademik, vokasi, dan keagamaan Islam.</p></li>
-          <li><h3><a href="#prodi">Bandingkan persaingan antarprodi</a></h3><p>Kursi, peminat, dan peminat per kursi di SNBT dan SNBP.</p></li>
-          <li><h3><a href="#beasiswa-s1">Cari beasiswa S1</a></h3><p id="tugas-s1">Dalam dan luar negeri, lengkap dengan syarat dan cara daftar.</p></li>
-          <li><h3><a href="#beasiswa-s2">Cari beasiswa S2</a></h3><p id="tugas-s2">Dalam dan luar negeri, lengkap dengan syarat dan cara daftar.</p></li>
-          <li><h3><a href="#simulasi">Hitung skor UTBK</a></h3><p>Isi nilai try out, lalu bandingkan dengan sampai 4 pilihan prodi.</p></li>
-          <li><h3><a href="#snbp-kuota">Cek kuota SNBP di sekolahmu</a></h3><p>Perkirakan apakah peringkat rapormu masuk daftar siswa eligible.</p></li>
-        </ul>
+    <div class="lebar depan">
+      <div class="depan-atas">
+        <div>
+          <section class="kemajuan" aria-labelledby="j-kemajuan">
+            <svg class="cincin" viewBox="0 0 80 80" aria-hidden="true" focusable="false"><circle cx="40" cy="40" r="33"/><circle class="isi" id="cincin-isi" visibility="hidden" cx="40" cy="40" r="33" pathLength="100"/><text x="40" y="40" id="cincin-teks">0%</text></svg>
+            <div>
+              <h2 id="j-kemajuan">Persiapanmu</h2>
+              <p id="teks-kemajuan"></p>
+            </div>
+            <a class="tombol" id="langkah-lanjut" href="#simulasi">Buka simulasi</a>
+            <details>
+              <summary>Lihat semua langkah</summary>
+              <ol id="daftar-langkah"></ol>
+            </details>
+          </section>
+
+          <section class="polos" aria-labelledby="j-tugas">
+            <h2 id="j-tugas">Menu utama</h2>
+            <ul class="tugas">
+              <li><a href="#kampus"><i class="benda"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path class="a" d="M16 4 3 11v3h26v-3z"/><path class="b" d="M6 15h4v9H6zM14 15h4v9h-4zM22 15h4v9h-4z"/><path class="a" d="M3 25h26v3H3z"/></svg></i><span>Kampus</span></a></li>
+              <li><a href="#prodi"><i class="benda"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path class="b" d="M4 7c5-1.5 9-.5 12 2v18c-3-2.5-7-3.5-12-2z"/><path class="a" d="M28 7c-5-1.5-9-.5-12 2v18c3-2.5 7-3.5 12-2z"/></svg></i><span>Cari prodi</span></a></li>
+              <li><a href="#beasiswa-s1"><i class="benda"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path class="b" d="M8 14v8c4 4 12 4 16 0v-8z"/><path class="a" d="M16 5 2 12l14 7 14-7z"/><path class="a" d="M26 14h2.5v10H26z"/></svg></i><span>Beasiswa S1</span><span class="lencana" id="buka-s1" hidden></span></a></li>
+              <li><a href="#beasiswa-s2"><i class="benda"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path class="b" d="m10 17-4 11 5-1.5 3 3.5 4-10zM22 17l4 11-5-1.5-3 3.5-4-10z"/><circle class="a" cx="16" cy="12" r="9"/><circle class="c" cx="16" cy="12" r="4"/></svg></i><span>Beasiswa S2</span><span class="lencana" id="buka-s2" hidden></span></a></li>
+              <li><a href="#simulasi"><i class="benda"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="b" x="5" y="3" width="22" height="26" rx="3"/><circle class="a" cx="11" cy="10" r="2.5"/><circle class="a" cx="11" cy="17" r="2.5"/><circle class="a" cx="11" cy="24" r="2.5"/><path class="a" d="M16 9h8v2.5h-8zM16 16h8v2.5h-8zM16 23h5v2.5h-5z"/></svg></i><span>Simulasi UTBK</span></a></li>
+              <li><a href="#snbp-kuota"><i class="benda"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="b" x="3" y="4" width="26" height="24" rx="3"/><path class="a" d="M8 17h4v7H8zM14 12h4v12h-4zM20 8h4v16h-4z"/></svg></i><span>Kuota SNBP</span></a></li>
+              <li><a href="#mandiri"><i class="benda"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path class="b" d="M14.5 3h3v26h-3z"/><path class="a" d="M6 6h17l4 4-4 4H6zM26 16H11l-4 3.5 4 3.5h15z"/></svg></i><span>Jalur mandiri</span></a></li>
+              <li><a href="#berita"><i class="benda"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path class="b" d="M22 11h7v14a3 3 0 0 1-3 3h-4z"/><rect class="a" x="3" y="4" width="20" height="24" rx="3"/><path class="c" d="M7 8h12v6H7zM7 17h12v2H7zM7 21.5h8v2H7z"/></svg></i><span>Berita</span></a></li>
+            </ul>
+          </section>
+        </div>
+        <section class="lembar" aria-label="Jadwal berikutnya">
+          <div class="berikutnya" id="berikutnya"><p>Memuat tanggal terdekat…</p></div>
+        </section>
+      </div>
+
+      <section class="polos" id="blok-geser" aria-labelledby="j-geser" hidden>
+        <div class="judul-baris">
+          <h2 id="j-geser">Beasiswa yang segera tutup</h2>
+          <a href="#beasiswa">Lihat semua</a>
+          <div class="tombol-geser">
+            <button type="button" data-arah="-1" aria-label="Geser ke beasiswa sebelumnya"></button>
+            <button type="button" data-arah="1" aria-label="Geser ke beasiswa berikutnya"></button>
+          </div>
+        </div>
+        <ul class="geser" id="geser"></ul>
       </section>
 
       <section id="blok-simpanan" aria-labelledby="j-simpanan" hidden>
@@ -92,9 +120,9 @@
         <ul class="daftar" id="simpanan"></ul>
       </section>
 
-      <div class="dua-kolom depan">
+      <div class="dua-kolom">
         <section aria-labelledby="tanggal">
-          <h2 id="tanggal" tabindex="-1">Tanggal terdekat</h2>
+          <h2 id="tanggal" tabindex="-1">Semua tanggal penting</h2>
           <fieldset class="bulatan-grup">
             <legend>Tampilkan untuk</legend>
             <label><input type="radio" name="untuk" value="semua" checked> Semua</label>
@@ -125,7 +153,7 @@
 
       <section aria-labelledby="j-persaingan">
         <h2 id="j-persaingan">Seketat apa persaingannya?</h2>
-        <p class="lebar-teks">Satu bulatan mewakili satu dari 100 pendaftar. Yang terisi diterima.</p>
+        <p class="lebar-teks">Dari tiap 100 pendaftar di seluruh Indonesia, segini yang diterima.</p>
         <div class="dua-kolom persaingan" id="persaingan"></div>
       </section>
     </div>
@@ -255,7 +283,7 @@
         <p role="status" id="jumlah-prodi">Memuat daftar prodi…</p>
         <button type="button" class="tombol-garis" id="hapus-filter-prodi" hidden>Hapus semua filter</button>
       </div>
-      <p class="petunjuk lebar-teks">Pilih nama prodi untuk melihat kedua jalurnya. Kursi dan peminat bisa berasal dari tahun yang berbeda, jadi peminat per kursi adalah perkiraan.</p>
+      <p class="petunjuk lebar-teks">Pilih nama prodi untuk melihat kedua jalurnya. Kursi dan peminat bisa berasal dari tahun yang berbeda, jadi angka "Berebut 1 kursi" adalah perkiraan.</p>
       <div class="wadah-tabel" id="tabel-prodi"></div>
     </div>
   </section>
@@ -487,8 +515,8 @@
       </section>
 
       <section aria-labelledby="j-sebaran">
-        <h2 id="j-sebaran">Sebaran patokan perkiraan dan skor kamu</h2>
-        <p class="lebar-teks">Satu bulatan adalah satu pilihan prodi, dari patokan rendah di kiri ke tinggi di kanan. Semua angkanya perkiraan dari bimbel dan media.</p>
+        <h2 id="j-sebaran">Berapa prodi yang cocok dengan skormu?</h2>
+        <p class="lebar-teks">Cocok berarti patokan prodinya sama dengan atau di bawah skormu. Patokannya perkiraan dari bimbel dan media, jadi bukan jaminan diterima.</p>
         <div class="baris-isian banding">
           <div class="isian">
             <label for="skor-banding">Skor yang dibandingkan</label>
@@ -559,7 +587,7 @@
         <p role="status" id="jumlah-utbk">Memuat patokan…</p>
         <button type="button" class="tombol-garis" id="hapus-filter-utbk" hidden>Hapus semua filter</button>
       </div>
-      <p class="petunjuk lebar-teks">Keketatan adalah kursi dibanding jumlah peminat. Makin kecil angkanya, makin ketat persaingannya. Pilih nama prodi untuk melihat sumbernya.</p>
+      <p class="petunjuk lebar-teks">"Berebut 1 kursi" adalah jumlah peminat untuk tiap satu kursi. Makin banyak orangnya, makin ketat persaingannya. Pilih nama prodi untuk melihat sumbernya.</p>
       <div class="wadah-tabel" id="tabel-utbk"></div>
     </div>
   </section>
@@ -750,10 +778,13 @@
       </div>
     </div>
     <div class="lebar">
+      <div id="isi-tanya">
       <div id="tanya-mati" class="lebar-teks" hidden></div>
       <div id="blok-tanya" class="tanya" hidden>
+        <div class="gulungan" id="gulungan-tanya">
         <div id="contoh-tanya">
-          <h2>Contoh pertanyaan</h2>
+          <div class="tanya-jawab"><p>Halo! Aku asisten otomatis yang mencari jawaban di data situs ini. Mau tanya apa?</p></div>
+          <h2 class="sr">Contoh pertanyaan</h2>
           <ul class="contoh">
             <li><button type="button" class="tombol-garis" data-contoh="Bandingkan peminat Ilmu Komputer di UI, UGM, dan ITS">Bandingkan peminat Ilmu Komputer di UI, UGM, dan ITS</button></li>
             <li><button type="button" class="tombol-garis" data-contoh="Beasiswa S1 apa yang masih buka?">Beasiswa S1 apa yang masih buka?</button></li>
@@ -762,22 +793,26 @@
           </ul>
         </div>
         <div id="percakapan" role="log" aria-label="Percakapan"></div>
-        <div role="status"><p class="langkah" id="langkah-tanya" hidden><span class="putar" aria-hidden="true"></span><span id="teks-langkah"></span></p></div>
+        <div role="status"><p class="langkah" id="langkah-tanya" hidden><span class="titik-tiga" aria-hidden="true"><i></i><i></i><i></i></span><span id="teks-langkah"></span></p></div>
+        </div>
         <form id="form-tanya" novalidate>
           <div class="isian">
             <label for="pertanyaan">Pertanyaanmu</label>
-            <textarea id="pertanyaan" rows="3" aria-describedby="petunjuk-tanya galat-pertanyaan"></textarea>
+            <div class="tulis">
+              <textarea id="pertanyaan" rows="2" aria-describedby="petunjuk-tanya galat-pertanyaan"></textarea>
+              <button type="submit" class="kirim" id="kirim-tanya"><span class="sr">Kirim pertanyaan</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 3.5 22 12 3 20.5l3-7L14 12 6 10.5z"/></svg></button>
+              <button type="button" class="kirim henti" id="henti-tanya" hidden><span class="sr">Hentikan</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12" rx="2"/></svg></button>
+            </div>
             <p class="galat" id="galat-pertanyaan"></p>
             <p class="petunjuk" id="petunjuk-tanya">Pertanyaan ini dikirim ke Google untuk diolah Gemini, jadi jangan menulis data pribadi.</p>
             <p class="petunjuk" id="hitung-huruf"></p>
           </div>
           <div class="aksi">
-            <button type="submit" class="tombol" id="kirim-tanya">Kirim pertanyaan</button>
-            <button type="button" class="tombol-garis" id="henti-tanya" hidden>Hentikan</button>
             <button type="button" class="tombol-garis" id="hapus-percakapan" hidden>Hapus percakapan</button>
           </div>
           <div class="pesan" id="pesan-tanya" role="status"></div>
         </form>
+      </div>
       </div>
     </div>
   </section>
@@ -933,16 +968,39 @@
       <li><a href="#panduan-akses">Aksesibilitas</a></li>
       <li><a href="#isi" id="ke-atas">Kembali ke atas</a></li>
     </ul>
-    <div class="isian">
+    <div>
+      <div class="isian">
       <label for="tampilan">Tampilan</label>
       <select id="tampilan">
         <option value="auto">Ikuti perangkat</option>
         <option value="light">Terang</option>
         <option value="dark">Gelap</option>
       </select>
+      </div>
+      <label class="centang"><input type="checkbox" id="gerak" checked> Animasi bergerak</label>
     </div>
   </div>
 </footer>
+
+<button type="button" class="gelembung" id="buka-obrolan" aria-expanded="false" aria-controls="obrolan">
+  <span class="sr" id="nama-gelembung">Tanya Gemini</span>
+  <i class="benda"><svg class="ikon-obrolan" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M8 5h16a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H12l-6 5v-5.5A4 4 0 0 1 4 19V9a4 4 0 0 1 4-4z"/><circle cx="10.5" cy="14" r="1.9"/><circle cx="16" cy="14" r="1.9"/><circle cx="21.5" cy="14" r="1.9"/></svg></i>
+  <svg class="ikon-tutup" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="m8 12 8 8 8-8"/></svg>
+  <span class="ajakan" aria-hidden="true">Tanya Gemini</span>
+</button>
+<section class="obrolan" id="obrolan" role="dialog" aria-labelledby="j-obrolan" hidden>
+  <div class="kepala-obrolan">
+    <span class="potret"><i class="benda"><svg class="robot" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path class="antena" d="M24 13V7"/><circle class="lampu" cx="24" cy="6" r="3"/><rect class="telinga" x="4" y="21" width="5" height="11" rx="2.5"/><rect class="telinga" x="39" y="21" width="5" height="11" rx="2.5"/><rect class="muka" x="7" y="12" width="34" height="28" rx="11"/><rect class="layar" x="12" y="18" width="24" height="16" rx="7"/><g class="mata"><rect x="17" y="22" width="4" height="6" rx="2"/><rect x="27" y="22" width="4" height="6" rx="2"/></g><path class="senyum" d="M21 30.5q3 2 6 0"/></svg></i></span>
+    <div>
+      <h2 id="j-obrolan" tabindex="-1">Tanya Gemini</h2>
+      <p id="status-obrolan"></p>
+    </div>
+    <a class="tombol-obrolan" href="#tanya"><span class="sr">Buka di halaman penuh</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg></a>
+    <button type="button" class="tombol-obrolan" id="tutup-obrolan"><span class="sr">Tutup obrolan</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 9 7 7 7-7"/></svg></button>
+    <svg class="ombak" viewBox="0 0 400 28" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 0h400v10c-60 22-130 20-200 8S60 2 0 20z"/></svg>
+  </div>
+  <div class="wadah-obrolan" id="wadah-obrolan"></div>
+</section>
 
 <div class="sr" id="pengumuman" role="status"></div>
 

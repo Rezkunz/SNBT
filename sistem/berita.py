@@ -26,12 +26,14 @@ SUMBER = [
     {'id': 'medcom', 'nama': 'Medcom', 'jenis': 'media', 'umpan': 'https://www.medcom.id/feed', 'situs': 'medcom.id', 'jeda': 180},
     {'id': 'conversation', 'nama': 'The Conversation', 'jenis': 'media', 'umpan': 'https://theconversation.com/id/pendidikan/articles.atom', 'situs': 'theconversation.com', 'jeda': 180},
     {'id': 'puslapdik', 'nama': 'Puslapdik Kemendikdasmen', 'jenis': 'resmi', 'umpan': 'https://puslapdik.kemendikdasmen.go.id/feed/', 'situs': 'kemendikdasmen.go.id', 'jeda': 60},
+    {'id': 'lldikti2', 'nama': 'LLDikti Wilayah II', 'jenis': 'resmi', 'umpan': 'https://lldikti2.kemdiktisaintek.go.id/feed/', 'situs': 'kemdiktisaintek.go.id', 'jeda': 120},
     {'id': 'lldikti3', 'nama': 'LLDikti Wilayah III', 'jenis': 'resmi', 'umpan': 'https://lldikti3.kemdiktisaintek.go.id/feed/', 'situs': 'kemdiktisaintek.go.id', 'jeda': 120},
     {'id': 'lldikti4', 'nama': 'LLDikti Wilayah IV', 'jenis': 'resmi', 'umpan': 'https://lldikti4.kemdiktisaintek.go.id/feed/', 'situs': 'kemdiktisaintek.go.id', 'jeda': 120},
     {'id': 'ugm', 'nama': 'UGM', 'jenis': 'kampus', 'umpan': 'https://ugm.ac.id/id/feed/', 'situs': 'ugm.ac.id', 'jeda': 120},
     {'id': 'unpad', 'nama': 'Unpad', 'jenis': 'kampus', 'umpan': 'https://www.unpad.ac.id/feed/', 'situs': 'unpad.ac.id', 'jeda': 120},
     {'id': 'ub', 'nama': 'Universitas Brawijaya', 'jenis': 'kampus', 'umpan': 'https://prasetya.ub.ac.id/feed/', 'situs': 'ub.ac.id', 'jeda': 120},
     {'id': 'undip', 'nama': 'Undip', 'jenis': 'kampus', 'umpan': 'https://www.undip.ac.id/feed', 'situs': 'undip.ac.id', 'jeda': 120},
+    {'id': 'uns', 'nama': 'UNS', 'jenis': 'kampus', 'umpan': 'https://uns.ac.id/id/feed', 'situs': 'uns.ac.id', 'jeda': 120},
     {'id': 'unhas', 'nama': 'Unhas', 'jenis': 'kampus', 'umpan': 'https://www.unhas.ac.id/feed/', 'situs': 'unhas.ac.id', 'jeda': 120},
 ]
 

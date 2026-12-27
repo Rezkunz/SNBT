@@ -35,6 +35,19 @@ def cari_tanggal(teks):
     return hasil
 
 
+def kutipan_tanggal(teks, dicari, lebar=90):
+    """{tanggal ISO: potongan kalimat aslinya} untuk tanggal yang dicari, supaya pembaca tahu tanggal itu tentang apa."""
+    hasil = {}
+    for pola in (POLA_TANGGAL, _HARI_BULAN, _BULAN_HARI):
+        for m in pola.finditer(teks):
+            for t in semua_tanggal(m[0]) & set(dicari) - hasil.keys():
+                awal, akhir = max(0, m.start() - lebar), min(len(teks), m.end() + lebar)
+                p = teks[awal:akhir]
+                p = p.split(' ', 1)[-1] if awal else p
+                p = p.rsplit(' ', 1)[0] if akhir < len(teks) else p
+                hasil[t] = ('… ' if awal else '') + p.strip() + (' …' if akhir < len(teks) else '')
+    return hasil
+
 def semua_tanggal(teks):
     """Himpunan tanggal ISO yang disebut di teks, Indonesia maupun Inggris. Tanggal yang mustahil dilewati."""
     hasil = set()

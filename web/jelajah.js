@@ -10,7 +10,8 @@ const ARTI_JENIS = ['Perguruan tinggi akademik', 'Perguruan tinggi vokasi', 'Per
 const rasio = v => v?.[0] && v[1] !== null ? v[1] / v[0] : null;
 /* Prodi tanpa angka di satu jalur: jalurnya memang tidak dibuka, atau datanya yang belum ada. */
 const tanpaJalur = (info, j) => `<td class="kanan" colspan="3" data-l="${NAMA_JALUR[j]}">${info ? 'Tidak dibuka' : 'Belum ada data'}</td>`;
-const satuDesimal = n => n.toLocaleString('id-ID', { maximumFractionDigits: 1 });
+/* Persaingan ditulis sebagai jumlah orang yang memperebutkan satu kursi, karena lebih mudah dibayangkan daripada rasio. */
+const orangPerKursi = r => r < 1 ? 'kurang dari 1 orang' : `${angka(Math.round(r))} orang`;
 
 /* Tahun data berbeda antarkampus, jadi selalu ditulis di bawah angkanya. */
 const angkaTahun = (n, keterangan) => (n ?? null) === null ? tanpaData : `${typeof n === 'number' ? angka(n) : n}<span class="kecil">${keterangan}</span>`;
@@ -79,7 +80,7 @@ function rinciProdi(p, diKampus) {
   const barisJalur = ['snbt', 'snbp'].map(j => {
     const v = p[j], info = infoJalur(p, j), r = rasio(v);
     const isi = !info ? 'Belum ada datanya di sini.' : !v ? 'Tidak ada di daftar terakhir.' : [
-      v[0] === null ? '' : `${angka(v[0])} ${kataKursi(info)} (${info.tk})`, v[1] === null ? '' : `${angka(v[1])} peminat (${info.tp})`, r === null ? '' : `${satuDesimal(r)} peminat per ${info.diterima ? 'yang diterima' : 'kursi'}`,
+      v[0] === null ? '' : `${angka(v[0])} ${kataKursi(info)} (${info.tk})`, v[1] === null ? '' : `${angka(v[1])} peminat (${info.tp})`, r === null ? '' : `1 ${info.diterima ? 'tempat' : 'kursi'} diperebutkan ${orangPerKursi(r)}`,
     ].filter(Boolean).join(', ') || 'Dibuka, tapi angkanya belum ada.';
     return [NAMA_JALUR[j], isi];
   });
@@ -96,7 +97,7 @@ function rinciProdi(p, diKampus) {
     ${p.snbt ? `<p><button type="button" class="tombol-garis" data-masukkan="${p.kode}">Masukkan ke simulasi<span class="sr">: ${esc(p.nama)}, ${esc(p.k.singkat)}</span></button></p><p role="status"></p>` : ''}`;
 }
 
-const TEKS_RASIO = 'Peminat per kursi';
+const TEKS_RASIO = 'Berebut 1 kursi', TEKS_RASIO_TERIMA = 'Berebut 1 tempat';
 let tabelProdi;
 function bangunProdi() {
   isiPilihan($('#provinsi-prodi'), PROVINSI, '', 'Semua provinsi');
@@ -113,7 +114,7 @@ function bangunProdi() {
     baris(p) {
       const j = jalur(), info = infoJalur(p, j), r = rasio(p[j]);
       return { judul: esc(p.nama), bawah: `<span class="kecil">${p.jenjang}, ${esc(p.k.singkat)}, ${esc(p.k.kota)}</span>`, kolom: 4,
-        sel: p[j] ? `<td class="kanan">${angkaTahun(p[j][0], `${info.tk}${info.diterima ? ', diterima' : ''}`)}</td><td class="kanan">${angkaTahun(p[j][1], info.tp)}</td><td class="kanan">${r === null ? tanpaData : satuDesimal(r)}</td>` : tanpaJalur(info, j) };
+        sel: p[j] ? `<td class="kanan">${angkaTahun(p[j][0], `${info.tk}${info.diterima ? ', diterima' : ''}`)}</td><td class="kanan">${angkaTahun(p[j][1], info.tp)}</td><td class="kanan">${r === null ? tanpaData : orangPerKursi(r)}</td>` : tanpaJalur(info, j) };
     },
     rinci: p => rinciProdi(p),
   });
@@ -136,12 +137,12 @@ function bangunProdiKampus() {
     kelompok: p => $('#urut-prodik').value === 'fakultas' ? p.fak || 'Fakultas belum diketahui' : '',
     kepala() {
       const info = P.jalur[kini.id]?.[jalurKini()];
-      return `<th scope="col">Prodi</th><th scope="col" class="kanan">${info?.diterima ? 'Diterima' : 'Kursi'} ${info?.tk ?? ''}</th><th scope="col" class="kanan">Peminat ${info?.tp ?? ''}</th><th scope="col" class="kanan">${info?.diterima ? 'Peminat per yang diterima' : TEKS_RASIO}</th>`;
+      return `<th scope="col">Prodi</th><th scope="col" class="kanan">${info?.diterima ? 'Diterima' : 'Kursi'} ${info?.tk ?? ''}</th><th scope="col" class="kanan">Peminat ${info?.tp ?? ''}</th><th scope="col" class="kanan">${info?.diterima ? TEKS_RASIO_TERIMA : TEKS_RASIO}</th>`;
     },
     baris(p) {
       const v = p[jalurKini()], r = rasio(v), perlu = $('#urut-prodik').value !== 'fakultas' && p.fak;
       return { judul: esc(p.nama), bawah: `<span class="kecil">${p.jenjang}${perlu ? `, ${esc(p.fak)}` : ''}${p.porto ? ', perlu portofolio' : ''}</span>`, kolom: 4,
-        sel: v ? `<td class="kanan">${v[0] === null ? tanpaData : angka(v[0])}</td><td class="kanan">${v[1] === null ? tanpaData : angka(v[1])}</td><td class="kanan">${r === null ? tanpaData : satuDesimal(r)}</td>`
+        sel: v ? `<td class="kanan">${v[0] === null ? tanpaData : angka(v[0])}</td><td class="kanan">${v[1] === null ? tanpaData : angka(v[1])}</td><td class="kanan">${r === null ? tanpaData : orangPerKursi(r)}</td>`
           : tanpaJalur(P.jalur[kini.id]?.[jalurKini()], jalurKini()) };
     },
     rinci: p => rinciProdi(p, true),
@@ -359,7 +360,7 @@ const barisKampus = k => `<li class="butir"><div><h3><a href="#${k.kunci}">${esc
   <div class="tenggat">${k.snbt?.[2] ? `<p>Peminat UTBK-SNBT ${k.snbt[3]}</p><p><strong>${angka(k.snbt[2])}</strong></p>` : `<p>${k.prodi ? `${k.prodi} prodi` : ''}</p>`}</div>
   ${Situs.centangSimpan(k)}</li>`;
 
-Object.assign(Situs, { kampusMandiri, barisKampus, gambarKampus, rasio, satuDesimal, siapkanProdi, urutProdiCari, prodiSiap: () => P !== null });
+Object.assign(Situs, { kampusMandiri, barisKampus, gambarKampus, rasio, orangPerKursi, siapkanProdi, urutProdiCari, prodiSiap: () => P !== null });
 Object.assign(Situs.tampil, {
   kampus: () => tabelKampus.segarkan(tabelKampus.halaman()),
   prodi: () => P ? undefined : isiSaatSiap($('#tabel-prodi'), siapkanProdi, () => tabelProdi.segarkan(), 'daftar prodi'),

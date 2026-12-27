@@ -236,7 +236,8 @@ class Pelayan(http.server.BaseHTTPRequestHandler):
             g = tanya.jawab(j.get('pertanyaan'), riwayat)
             # Langkah pertama memeriksa pertanyaannya. Jatah baru dihitung kalau pertanyaannya sah.
             pertama = next(g)
-            tanya.periksa_batas(self._pengirim(), batas)
+            if 'jawaban' not in pertama:  # jawaban yang masih tersimpan tidak memakai jatah Gemini
+                tanya.periksa_batas(self._pengirim(), batas)
             self.close_connection = True
             self._kepala(200, 'application/x-ndjson; charset=utf-8', Cache_Control='no-store', X_Accel_Buffering='no', Connection='close')
             mulai = True

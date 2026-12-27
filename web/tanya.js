@@ -72,6 +72,46 @@ async function bacaBaris(respons, terima) {
   }
 }
 
+/* ---------- Panel obrolan ----------
+   Percakapannya satu. Isi halaman Tanya dipindah ke panel saat panel dibuka, dan kembali saat halaman Tanya dibuka. */
+const sempit = matchMedia('(max-width: 47.99em), (max-height: 34em)');
+const terbuka = () => !$('#obrolan').hidden, terlihat = () => terbuka() || Situs.kini === 'tanya';
+function tunjukkan(el, letak) {
+  if (!terbuka()) { el.scrollIntoView({ block: letak }); return; }
+  /* Di panel, hanya isinya yang digulir. Halaman di belakangnya tetap di tempat. */
+  const w = $('#gulungan-tanya');
+  w.scrollTop += letak === 'start' ? el.getBoundingClientRect().top - w.getBoundingClientRect().top - 8 : w.scrollHeight;
+}
+function dibaca() {
+  $('#buka-obrolan').classList.remove('ada-baru');
+  $('#nama-gelembung').textContent = 'Tanya Gemini';
+}
+/* Di layar sempit panel menutup seluruh layar, jadi halaman di belakangnya tidak boleh ikut terfokus. */
+function aturLatar() {
+  const penuh = terbuka() && sempit.matches, o = $('#obrolan');
+  $$('.lompat, .atas, main, .bawah, .gelembung').forEach(e => { e.inert = penuh; });
+  document.documentElement.classList.toggle('obrolan-penuh', penuh);
+  if (penuh) o.setAttribute('aria-modal', 'true'); else o.removeAttribute('aria-modal');
+  /* Papan ketik HP mengecilkan bagian layar yang terlihat, dan panel mengikutinya supaya isian tidak tertutup. */
+  const v = window.visualViewport;
+  o.style.height = penuh && v ? `${v.height}px` : '';
+  o.style.top = penuh && v ? `${v.offsetTop}px` : '';
+}
+function aturObrolan(buka, kembalikanFokus = true) {
+  if (buka === terbuka()) return;
+  if (buka) $('#wadah-obrolan').append($('#isi-tanya'));
+  $('#obrolan').hidden = !buka;
+  $('#buka-obrolan').setAttribute('aria-expanded', String(buka));
+  aturLatar();
+  if (buka) {
+    perbaruiKeadaan();
+    dibaca();
+    $('#gulungan-tanya').scrollTop = percakapan.length ? $('#gulungan-tanya').scrollHeight : 0;
+    /* Di HP, isian tidak langsung difokuskan supaya papan ketik tidak menutupi contoh pertanyaan. */
+    (sempit.matches || $('#blok-tanya').hidden ? $('#j-obrolan') : $('#pertanyaan')).focus({ preventScroll: true });
+  } else if (kembalikanFokus) $('#buka-obrolan').focus({ preventScroll: true });
+}
+
 async function kirim(teks, ulang = false) {
   if (berjalan) return;
   const riwayat = percakapan.filter(p => p.teks).slice(-6).map(p => ({ peran: p.peran, teks: p.teks }));
@@ -81,7 +121,7 @@ async function kirim(teks, ulang = false) {
   berjalan = henti;
   aturSibuk(true);
   $('#teks-langkah').textContent = 'Mengirim pertanyaan';
-  $('#langkah-tanya').scrollIntoView({ block: 'nearest' });
+  tunjukkan($('#langkah-tanya'), 'nearest');
   let hasil = null;
   try {
     const r = await fetch('api/tanya', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ pertanyaan: teks, riwayat }), signal: henti.signal });
@@ -100,14 +140,26 @@ async function kirim(teks, ulang = false) {
   aturSibuk(false);
   tambah(hasil ?? { peran: 'gemini', salah: 'Jawabannya tidak lengkap. Coba kirim lagi.' });
   const akhir = $('#percakapan').lastElementChild;
-  akhir.previousElementSibling?.scrollIntoView({ block: 'start' });
-  if (Situs.kini !== 'tanya') umumkan('Jawaban Gemini sudah siap di halaman Tanya.');
+  if (akhir.previousElementSibling) tunjukkan(akhir.previousElementSibling, 'start');
+  if (!terlihat()) {
+    $('#buka-obrolan').classList.add('ada-baru');
+    $('#nama-gelembung').textContent = 'Tanya Gemini, ada jawaban baru';
+    umumkan('Jawaban Gemini sudah siap. Buka tombol Tanya Gemini.');
+  }
 }
 
 function gambarTanya() {
+  aturObrolan(false, false);
+  $('[data-halaman="tanya"] > .lebar').append($('#isi-tanya'));
+  dibaca();
+  perbaruiKeadaan();
+}
+function perbaruiKeadaan() {
   const siap = H.pelayan && H.tanya?.aktif;
   $('#blok-tanya').hidden = !siap;
   $('#tanya-mati').hidden = siap;
+  $('#status-obrolan').textContent = siap ? 'Siap menjawab' : 'Sedang tidak aktif';
+  $('#status-obrolan').classList.toggle('siap', Boolean(siap));
   if (!siap) {
     Situs.tulis($('#tanya-mati'), H.terjadwal
       ? kabar('awas', '<p><strong>Tanya sedang tidak aktif.</strong> Pemilik situs perlu memasang kunci Gemini.</p>') + '<p>Semua data tetap bisa dicari lewat <a href="#cari">Cari</a>.</p>'
@@ -163,6 +215,14 @@ Situs.bangun.push(() => {
     Situs.pesanUrungkan($('#pesan-tanya'), 'Percakapan dihapus.', el, () => pasang(lama));
     el.focus();
   });
+  $('#buka-obrolan').addEventListener('click', () => aturObrolan(!terbuka()));
+  $('#tutup-obrolan').addEventListener('click', () => aturObrolan(false));
+  $('#obrolan').addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); aturObrolan(false); } });
+  /* Di layar sempit, tautan di dalam jawaban menutup panel supaya halaman tujuannya terlihat. */
+  $('#obrolan').addEventListener('click', e => { if (sempit.matches && e.target.closest('a[href^="#"]')) aturObrolan(false, false); });
+  sempit.addEventListener('change', aturLatar);
+  window.visualViewport?.addEventListener('resize', aturLatar);
+  window.visualViewport?.addEventListener('scroll', aturLatar);
   gambarPercakapan();
   aturSibuk(false);
 });

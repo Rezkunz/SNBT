@@ -60,7 +60,7 @@ async function rute() {
     } else if (!pertama && lama && kembali) {
       /* Kembali ke daftar: letakkan pengguna di tempat ia tadi berada, bukan di awal halaman. */
       scrollTo(0, lama.y);
-      ((lama.tautan && $(`a[href="${lama.tautan}"]`, h)) || $('h1', h)).focus({ preventScroll: true });
+      ((lama.tautan && $$(`a[href="${lama.tautan}"]`, h).filter(x => x.checkVisibility()).sort((x, y) => (y === lama.asal) - (x === lama.asal))[0]) || $('h1', h)).focus({ preventScroll: true });
     } else if (!pertama) {
       scrollTo(0, 0);
       $('h1', h).focus({ preventScroll: true });
@@ -103,7 +103,7 @@ document.addEventListener('click', e => {
   if (tanya) Situs.siapkanPertanyaan(tanya);
   if (ptnUtbk) Situs.bukaPatokan(a.dataset);
   cariProdi = p ?? '';
-  ingatan.set(Situs.kini, { y: scrollY, tautan: a.getAttribute('href') });
+  ingatan.set(Situs.kini, { y: scrollY, tautan: a.getAttribute('href'), asal: a });
   lewatTautan = true;
   lewatKembali = 'kembali' in a.dataset;
   if (a.hash === location.hash) { e.preventDefault(); rute(); }
@@ -182,11 +182,22 @@ document.addEventListener('change', e => {
   umumkan(`${butir.get(id).nama} ${e.target.checked ? 'disimpan. Daftarnya ada di Beranda.' : 'dihapus dari simpanan.'}`);
 });
 
-$('#tampilan').addEventListener('change', e => {
-  isian().tampilan = e.target.value;
+/* Saklar di kepala halaman dan pilihan di kaki halaman mengatur hal yang sama. */
+const perangkatGelap = matchMedia('(prefers-color-scheme: dark)'), akar = document.documentElement;
+const sedangGelap = () => akar.dataset.theme ? akar.dataset.theme === 'dark' : perangkatGelap.matches;
+const gambarSaklar = () => $('#saklar-gelap').setAttribute('aria-checked', sedangGelap());
+function aturTampilan(pilihan) {
+  isian().tampilan = pilihan;
   catat();
-  if (e.target.value === 'auto') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = e.target.value;
-});
+  if (pilihan === 'auto') delete akar.dataset.theme; else akar.dataset.theme = pilihan;
+  $('#tampilan').value = pilihan;
+  gambarSaklar();
+}
+$('#tampilan').addEventListener('change', e => aturTampilan(e.target.value));
+$('#saklar-gelap').addEventListener('click', () => aturTampilan(sedangGelap() ? 'light' : 'dark'));
+perangkatGelap.addEventListener('change', gambarSaklar);
+new MutationObserver(gambarSaklar).observe(akar, { attributeFilter: ['data-theme'] });
+gambarSaklar();
 
 /* ---------- Mulai ---------- */
 
@@ -241,6 +252,15 @@ if (pulang) {
   const y = scrollY;
   siap.then(() => { if (Math.abs(scrollY - y) < 2) keTempatTadi(); });
   addEventListener('load', keTempatTadi, { once: true });
+}
+
+/* Benda 3D dimuat paling akhir, dan tidak dimuat kalau pengguna menghemat data. Selama belum ada, gambar biasa yang tampil. */
+if (!navigator.connection?.saveData) {
+  addEventListener('load', () => (window.requestIdleCallback ?? setTimeout)(() => {
+    const s = document.createElement('script');
+    s.src = 'tiga.js';
+    document.head.append(s);
+  }), { once: true });
 }
 
 /* Tab yang dibiarkan terbuka melewati tengah malam tetap menampilkan hitungan hari yang benar. */

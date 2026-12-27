@@ -1,8 +1,8 @@
-/* Patokan skor: rerata resmi per PTN, sebaran sepuluh PTN dari sheet, semua patokan UTBK, dan patokan rapor. */
+/* Patokan skor: rerata resmi per PTN, jumlah prodi yang cocok di sepuluh PTN dari sheet, semua patokan UTBK, dan patokan rapor. */
 (() => {
 'use strict';
 if (!Situs) return;
-const { $, $$, D, K, esc, angka, duaDesimal, urutNama, jalur, rentangSkala, umumkan, tulis, ATURAN_NILAI, bacaIsian, tandaiGalat, kampusDari, polaKata, lipat, pasangTabel, tanpaData, kosongAkhir } = Situs;
+const { $, $$, D, K, esc, angka, duaDesimal, urutNama, batang, umumkan, tulis, ATURAN_NILAI, bacaIsian, tandaiGalat, kampusDari, polaKata, lipat, pasangTabel, tanpaData, kosongAkhir } = Situs;
 
 /* ---------- Angka resmi ---------- */
 
@@ -13,11 +13,11 @@ function gambarResmi() {
     <thead><tr><th scope="col">Jenjang</th><th scope="col" class="kanan">Terendah</th><th scope="col" class="kanan">Rata-rata</th><th scope="col" class="kanan">Tertinggi</th></tr></thead>
     <tbody>${u.baris.map(([j, a, b, c]) => `<tr><th scope="row">${j}</th><td class="kanan">${duaDesimal(a)}</td><td class="kanan">${duaDesimal(b)}</td><td class="kanan">${duaDesimal(c)}</td></tr>`).join('')}</tbody></table>
     <p class="petunjuk">Sumber: <a href="${esc(u.url)}">paparan hasil SNBT ${u.tahun}, SNPMB</a>, halaman ${u.halaman}. SNPMB belum menerbitkan rekap nilai UTBK 2026.</p>`);
-  const isi = [...r[g].baris].sort((a, b) => b[1] - a[1]), skala = rentangSkala(Object.keys(KELOMPOK_RERATA).flatMap(k => r[k].baris.map(b => b[1])));
+  const isi = [...r[g].baris].sort((a, b) => b[1] - a[1]);
   tulis($('#tabel-rerata'), `<table class="tengah tabel-rerata"><caption>${isi.length} ${KELOMPOK_RERATA[g]} dengan rerata nilai UTBK tertinggi, SNBT ${r.tahun}</caption>
     <thead><tr><th scope="col">PTN</th><td class="kepala-jalur"></td><th scope="col" class="kanan">Rerata</th></tr></thead>
     <tbody>${isi.map(([id, v], i) => { const k = kampusDari.get(id); return `<tr><th scope="row"><span class="nomor">${i + 1}.</span> <a class="tautan-baris" href="#${k.kunci}">${esc(k.nama)}</a></th>
-      <td class="sel-jalur">${jalur(v, undefined, skala)}</td><td class="kanan">${duaDesimal(v)}</td></tr>`; }).join('')}</tbody></table>
+      <td class="sel-jalur">${batang(v, 1000)}</td><td class="kanan">${duaDesimal(v)}</td></tr>`; }).join('')}</tbody></table>
     <p class="petunjuk">Rerata peserta yang diterima, semua prodi digabung. Sumber: <a href="${esc(r[g].url)}">${esc(r[g].sumber)}</a>. Sejak ${r.tahun + 1}, SNPMB tidak menerbitkan angka per PTN lagi.</p>`);
 }
 
@@ -29,32 +29,7 @@ const namaPanjang = p => p.nama.match(/\((.+)\)/)?.[1] ?? p.nama;
 let skorCoba = null;
 const skorBanding = () => skorCoba ?? Situs.skorSaya();
 
-function sebaran(nomor, lebar, skor) {
-  const kolom = (SKOR.maks - SKOR.min) / 10, w = lebar / kolom, r = Math.min(6, w / 2 - .75), tinggi = [];
-  const x = v => (v - SKOR.min) / (SKOR.maks - SKOR.min) * lebar;
-  const titik = D.prodi.filter(p => p[0] === nomor).map(p => p[2]).sort((a, b) => a - b).map(s => {
-    const k = Math.floor((s - SKOR.min) / 10);
-    tinggi[k] = (tinggi[k] ?? 0) + 1;
-    return { cx: (k + .5) * w, ke: tinggi[k], isi: skor !== null && s <= skor };
-  });
-  const dasar = Math.max(...titik.map(t => t.ke)) * (2 * r + 1.5) + 4;
-  const angkaSumbu = [500, 600, 700, 800].filter(v => v > SKOR.min && v < SKOR.maks);
-  return { t: dasar + 20, isi: `<line class="sumbu" x1="0" x2="${lebar}" y1="${dasar}" y2="${dasar}"/>${
-    angkaSumbu.map(v => `<text x="${x(v)}" y="${dasar + 15}" text-anchor="${x(v) > lebar - 14 ? 'end' : 'middle'}">${v}</text>`).join('')}${
-    skor !== null && skor >= SKOR.min && skor <= SKOR.maks ? `<line class="skor" x1="${x(skor)}" x2="${x(skor)}" y1="0" y2="${dasar}"/>` : ''}${
-    titik.map(t => `<circle${t.isi ? ' class="isi"' : ''} cx="${t.cx.toFixed(1)}" cy="${(dasar - 2 - r - (t.ke - 1) * (2 * r + 1.5)).toFixed(1)}" r="${r.toFixed(1)}"/>`).join('')}` };
-}
-function gambarSebaran() {
-  const skor = skorBanding();
-  $$('#tabel-ptn svg').forEach((svg, i) => {
-    const lebar = svg.parentElement.clientWidth - parseFloat(getComputedStyle(svg.parentElement).paddingInlineEnd);
-    if (lebar < 60) return;
-    const { t, isi } = sebaran(i, lebar, skor);
-    svg.setAttribute('viewBox', `0 0 ${lebar} ${t}`);
-    svg.style.height = `${t}px`;
-    svg.innerHTML = isi;
-  });
-}
+const kurangLebih = s => s < 0 ? `kurang ${angka(Math.round(-s * 100) / 100)}` : s > 0 ? `lebih ${angka(Math.round(s * 100) / 100)}` : 'sama persis';
 
 function gambarPtn() {
   const skor = skorBanding();
@@ -63,27 +38,26 @@ function gambarPtn() {
     const terjangkau = skor === null ? 'Isi skor dulu' : r.terjangkau
       ? `<a href="#patokan-utbk" data-ptn-utbk="${p.id}" data-maks-utbk="${angka(skor)}">${r.terjangkau} dari ${r.jumlah}<span class="sr"> pilihan di ${p.id}, lihat daftarnya</span></a>` : `0 dari ${r.jumlah}`;
     return `<tr><th scope="row">${p.id}<span class="kecil">${esc(namaPanjang(p))}. ${qs ? `QS 2027: ${qs[1]} di Indonesia, ${qs[2]} di dunia` : `QS 2027: ${esc(p.qs)}`}</span></th>
-      <td class="sel-sebaran"><svg class="sebaran" aria-hidden="true" focusable="false"></svg></td>
+      <td class="sel-sebaran">${skor === null ? '' : batang(r.terjangkau, r.jumlah)}</td>
       <td class="kanan" data-l="Rata-rata">${r.rata}</td><td class="kanan" data-l="Rentang">${r.terendah} sampai ${r.tertinggi}</td>
-      <td class="kanan" data-l="Terjangkau">${terjangkau}</td></tr>`;
+      <td class="kanan" data-l="Prodi yang cocok">${terjangkau}</td></tr>`;
   }).join('');
   const baru = tulis($('#tabel-ptn'), `<table class="tabel-ptn tengah"><caption>${skor === null
-    ? 'Isi skor di atas, lalu bulatan prodi yang terjangkau akan terisi' : `Garis putus-putus: skor ${angka(skor)}. Bulatan terisi: patokannya sama dengan atau di bawah skor itu.`}</caption>
-    <thead><tr><th scope="col">PTN</th><th scope="col">Sebaran patokan</th><th scope="col" class="kanan">Rata-rata</th>
-    <th scope="col" class="kanan">Terendah sampai tertinggi</th><th scope="col" class="kanan">Terjangkau skor ini</th></tr></thead>
+    ? 'Isi skor di atas untuk melihat hasilnya' : `Prodi yang patokannya ${angka(skor)} atau lebih rendah`}</caption>
+    <thead><tr><th scope="col">PTN</th><td class="kepala-jalur"></td><th scope="col" class="kanan">Rata-rata patokan</th>
+    <th scope="col" class="kanan">Terendah sampai tertinggi</th><th scope="col" class="kanan">Prodi yang cocok</th></tr></thead>
     <tbody>${baris}</tbody></table>`);
   if (!baru) return;
-  gambarSebaran();
   gambarTeratas();
   if (skor !== null) umumkan(`Kedua tabel diperbarui untuk skor ${angka(skor)}.`, 'patokan');
 }
 
 function gambarTeratas() {
   const i = D.ptn.findIndex(p => p.id === $('#ptn-teratas').value), skor = skorBanding();
-  const isi = Hitung.teratas(D.prodi, i, 15), skalaTop = rentangSkala([...isi.map(p => p[2]), ...(skor === null ? [] : [skor])]);
+  const isi = Hitung.teratas(D.prodi, i, 15);
   tulis($('#tabel-teratas'), `<table class="tabel-teratas tengah"><caption>${esc(D.ptn[i].nama)}${skor === null ? '' : `, dibanding skor ${angka(skor)}`}</caption>
-    <thead><tr><th scope="col">Prodi atau fakultas</th><td class="kepala-jalur"></td><th scope="col" class="kanan">Patokan</th></tr></thead>
-    <tbody>${isi.map(p => `<tr><th scope="row">${esc(p[1])}</th><td class="sel-jalur">${jalur(skor ?? undefined, p[2], skalaTop)}</td><td class="kanan">${p[2]}</td></tr>`).join('')}</tbody></table>`);
+    <thead><tr><th scope="col">Prodi atau fakultas</th><th scope="col" class="kanan">Patokan</th>${skor === null ? '' : '<th scope="col" class="kanan">Skormu</th>'}</tr></thead>
+    <tbody>${isi.map(p => `<tr><th scope="row">${esc(p[1])}</th><td class="kanan">${p[2]}</td>${skor === null ? '' : `<td class="kanan">${kurangLebih(skor - p[2])}</td>`}</tr>`).join('')}</tbody></table>`);
 }
 
 function isiBanding() {
@@ -121,10 +95,6 @@ function bangunPtn() {
   $('#ptn-teratas').innerHTML = D.ptn.map(p => `<option value="${p.id}">${esc(p.nama)}</option>`).join('');
   $('#ptn-teratas').addEventListener('change', gambarTeratas);
   $$('input[name="kelompok-rerata"]').forEach(el => el.addEventListener('change', gambarResmi));
-  let lebarLama = 0;
-  new ResizeObserver(([{ contentRect }]) => {
-    if (contentRect.width && contentRect.width !== lebarLama) { lebarLama = contentRect.width; gambarSebaran(); }
-  }).observe($('#tabel-ptn'));
 }
 
 /* ---------- Tabel semua patokan ---------- */
@@ -154,9 +124,9 @@ function bangunTabel() {
         isi: semuaPatokan.filter(p => (!ptn || p.ptn.id === ptn) && (maks === null || p.skor <= maks) && pola.every(k => k.test(lipat(`${p.nama} ${p.ptn.id}`))))
           .sort(URUTAN[$('#urut-utbk').value]) };
     },
-    kepala: '<th scope="col">Prodi atau fakultas</th><th scope="col" class="kanan">Patokan</th><th scope="col" class="kanan">Kursi 2026</th><th scope="col" class="kanan">Keketatan</th>',
+    kepala: '<th scope="col">Prodi atau fakultas</th><th scope="col" class="kanan">Patokan</th><th scope="col" class="kanan">Kursi 2026</th><th scope="col" class="kanan">Berebut 1 kursi</th>',
     baris: p => ({ judul: esc(p.nama), bawah: `<span class="kecil">${p.ptn.id}</span>`, kolom: 4,
-      sel: `<td class="kanan">${p.skor}</td><td class="kanan">${p.kursi === null ? tanpaData : angka(p.kursi)}</td><td class="kanan">${p.ketat === null ? tanpaData : `${angka(p.ketat)}%`}</td>` }),
+      sel: `<td class="kanan">${p.skor}</td><td class="kanan">${p.kursi === null ? tanpaData : angka(p.kursi)}</td><td class="kanan">${p.ketat === null ? tanpaData : Situs.orangPerKursi(100 / p.ketat)}</td>` }),
     rinci: p => `${p.catatan === null ? '' : `<p>${esc(D.catatanProdi[p.catatan])}</p>`}
       <p>Sumber: <a href="${esc(p.ptn.link)}">${esc(p.ptn.sumber)}</a>. Data ${esc(p.ptn.tahun)}.</p>
       <p><button type="button" class="tombol-garis" data-masukkan="${esc(Situs.kunciSheet(p.r))}">Masukkan ke simulasi<span class="sr">: ${esc(p.nama)}, ${p.ptn.id}</span></button></p><p role="status"></p>`,

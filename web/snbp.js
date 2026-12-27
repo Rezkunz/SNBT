@@ -2,7 +2,7 @@
 (() => {
 'use strict';
 if (!Situs) return;
-const { $, $$, D, K, H, esc, angka, bertanda, besar, sisa, kapan, urutNama, tulisTanggal, tulisRentang, jalur, kabar, AWAL, catat, umumkan, tulis, pesanUrungkan, bacaIsian, tandaiGalat, isiPilihan, isian } = Situs;
+const { $, $$, D, K, H, esc, angka, bertanda, besar, sisa, kapan, urutNama, tulisTanggal, tulisRentang, artiJadwal, kabar, AWAL, catat, umumkan, tulis, pesanUrungkan, bacaIsian, tandaiGalat, isiPilihan, isian } = Situs;
 
 /* ---------- Jadwal, dipakai juga oleh halaman simulasi ---------- */
 
@@ -14,7 +14,7 @@ function tabelJadwal(judul, jadwal) {
   };
   return `<table class="tabel-jadwal"><caption class="sr">${judul}</caption>
     <thead><tr><th scope="col">Kegiatan</th><th scope="col">Tanggal</th><th scope="col">Hitungan hari</th></tr></thead>
-    <tbody>${jadwal.map(j => `<tr><th scope="row">${esc(j.nama)}</th><td>${tulisRentang(j.mulai, j.akhir)}</td><td>${posisi(j)}</td></tr>`).join('')}</tbody></table>`;
+    <tbody>${jadwal.map(j => `<tr><th scope="row">${esc(j.nama)}${artiJadwal(j.nama) ? `<span class="kecil">${artiJadwal(j.nama)}</span>` : ''}</th><td>${tulisRentang(j.mulai, j.akhir)}</td><td>${posisi(j)}</td></tr>`).join('')}</tbody></table>`;
 }
 
 /* Perubahan yang ditemukan pemeriksa otomatis di situs SNPMB dalam 30 hari terakhir. */
@@ -58,11 +58,10 @@ function gambarKuota(tampilkan) {
     const h = Hitung.kuota({ akreditasi: k.akreditasi, erapor: k.erapor === 'Ya', siswa, peringkat, tka: k.tka === 'Ya' });
     const kuota = `Perkiraan kuota sekolahmu ${angka(h.eligible)} siswa (${h.persen}% dari ${angka(siswa)}).`;
     html = {
-      masuk: `<p class="putusan">Masuk kuota</p><p>${kuota} Peringkatmu ${angka(peringkat)}. Kepastiannya ditetapkan sekolah lewat PDSS.</p>`,
-      luar: `<p class="putusan">Di luar kuota</p><p>${kuota} Peringkatmu ${angka(peringkat)}. Siapkan UTBK-SNBT, mulai dari <a href="#simulasi">simulasi skor</a>.</p>`,
+      masuk: `<p class="putusan">Masuk kuota</p><p>${kuota} Peringkatmu ${angka(peringkat)}, jadi masih di dalam batas ${angka(h.eligible)} besar. Kepastiannya ditetapkan sekolah.</p>`,
+      luar: `<p class="putusan">Di luar kuota</p><p>${kuota} Peringkatmu ${angka(peringkat)}, di luar batas ${angka(h.eligible)} besar. Siapkan UTBK-SNBT, mulai dari <a href="#simulasi">simulasi skor</a>.</p>`,
       tka: `<p class="putusan">Belum memenuhi syarat</p><p>Nilai TKA wajib lengkap untuk ikut SNBP 2027. ${kuota}</p>`,
-    }[h.hasil] + jalur(peringkat, h.eligible, [1, siswa]) +
-      `<p class="ujung" aria-hidden="true"><span>1</span><span>${angka(siswa)}</span></p><p class="petunjuk">Bulatan terisi: peringkatmu. Garis tegak: batas kuota.</p>`;
+    }[h.hasil];
   }
   tulisHasil($('#hasil-kuota'), html);
 }

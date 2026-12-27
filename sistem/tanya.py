@@ -267,6 +267,30 @@ def _rapikan(t):
     return re.sub(r'\[([^\]]+)\]\((?:https?:|#)[^)]*\)', r'\1', t).strip()
 
 
+# ---------- jawaban yang disimpan sebentar ----------
+
+SIMPAN_DETIK = 6 * 3600
+_simpanan = collections.OrderedDict()
+
+
+def _kunci_simpanan(pertanyaan):
+    """Pertanyaan yang sama pada hari yang sama dan data yang sama tidak perlu ditanyakan ulang ke Gemini."""
+    return dt.date.today().isoformat(), re.sub(r'[^a-z0-9]+', ' ', pertanyaan.lower()).strip()
+
+
+def _ambil_simpanan(k):
+    with _kunci:
+        waktu, isi = _simpanan.get(k, (0, None))
+        return isi if time.time() - waktu < SIMPAN_DETIK else None
+
+
+def _taruh_simpanan(k, isi):
+    with _kunci:
+        _simpanan[k] = (time.time(), isi)
+        while len(_simpanan) > 300:
+            _simpanan.popitem(last=False)
+
+
 # ---------- satu tanya jawab ----------
 
 def jawab(pertanyaan, riwayat=None):
@@ -280,6 +304,10 @@ def jawab(pertanyaan, riwayat=None):
         raise Tolak('Tulis dulu pertanyaanmu.')
     if len(pertanyaan) > MAKS_HURUF:
         raise Tolak(f'Pertanyaannya terlalu panjang. Paling banyak {MAKS_HURUF} huruf.')
+    kunci_simpan = None if riwayat else _kunci_simpanan(pertanyaan)
+    if kunci_simpan and (ada := _ambil_simpanan(kunci_simpan)):
+        yield ada
+        return
     isi, lama = [], []
     for r in (riwayat or [])[-6:]:
         if isinstance(r, dict) and r.get('peran') in ('kamu', 'gemini') and str(r.get('teks', '')).strip():
@@ -315,7 +343,10 @@ def jawab(pertanyaan, riwayat=None):
                 continue
             if k.get('finishReason') == 'MAX_TOKENS':
                 teks += '\n\nJawabannya terpotong karena terlalu panjang. Coba persempit pertanyaannya.'
-            yield {'jawaban': teks, 'sumber': list(sumber.values())[:8], 'halaman': _halaman_disebut(teks, halaman), 'periksa': list(dict.fromkeys(asing + [a for a, _, _ in tukar])), 'model': model, 'pakaiData': dipanggil > 0}
+            hasil_akhir = {'jawaban': teks, 'sumber': list(sumber.values())[:8], 'halaman': _halaman_disebut(teks, halaman), 'periksa': list(dict.fromkeys(asing + [a for a, _, _ in tukar])), 'model': model, 'pakaiData': dipanggil > 0}
+            if kunci_simpan and dipanggil and not hasil_akhir['periksa'] and k.get('finishReason') != 'MAX_TOKENS':
+                _taruh_simpanan(kunci_simpan, hasil_akhir)
+            yield hasil_akhir
             return
         # Isi dari model dikembalikan utuh, termasuk tanda tangan pikirannya, seperti yang diminta API-nya.
         isi.append(k['content'])

@@ -5,6 +5,7 @@ baru dipakai, dan hasil tiap pengecekan (termasuk yang gagal) dicatat di data/st
 """
 import datetime as dt
 import json
+import re
 import threading
 import time
 import traceback
@@ -25,6 +26,9 @@ TUGAS = {
     'pantau': {'judul': 'Halaman resmi beasiswa dan jalur mandiri', 'jeda': 1440},
     'fakultas': {'judul': 'Nama fakultas', 'jeda': 43200},
 }
+
+# Salinan sebelum tanggal ini sudah dipilih dan diperiksa saat data awal disusun.
+ARSIP_SEJAK = '20261227'
 
 _kunci = threading.RLock()
 _kunci_tugas = {t: threading.Lock() for t in TUGAS}
@@ -131,7 +135,6 @@ def _alamat_snpmb():
         isi, _, _ = unduh.ambil('https://snpmb.id/')
     except unduh.Gagal:
         return alamat
-    import re
     for u in re.findall(r'href="(https://[^"]+)"', isi.decode('utf-8', 'replace')):
         p = urllib.parse.urlsplit(u)
         if re.search(r'ptn_s[nb]\.php', p.path) or 'sidata' in (p.hostname or ''):
@@ -139,6 +142,19 @@ def _alamat_snpmb():
             if a not in alamat:
                 alamat.append(a)
     return alamat
+
+
+def _arsip_snpmb(induk, sejak):
+    """Salinan publik halaman kampus di web.archive.org yang lebih baru dari data yang ada. Dipakai kalau situs aslinya tidak terbaca."""
+    antre = {}
+    for tuan in dict.fromkeys([urllib.parse.urlsplit(a).hostname for a in _alamat_snpmb()] + snpmb.ALAMAT_LAIN):
+        q = urllib.parse.urlencode({'url': f'{tuan}/*', 'from': sejak, 'filter': 'statuscode:200', 'fl': 'timestamp,original', 'limit': 5000})
+        isi, _, _ = unduh.coba('https://web.archive.org/cdx/search/cdx?' + q, tunggu=60, jeda=5)
+        for jalur, kid, cap, asli in snpmb.salinan_arsip(isi.decode('utf-8', 'replace')):
+            k, tanggal = induk['kampus'].get(kid), f'{cap[:4]}-{cap[4:6]}-{cap[6:8]}'
+            if k and tanggal > (k['jalur'].get(jalur) or {}).get('diambil', '') and cap > antre.get((jalur, kid), ('',))[0]:
+                antre[jalur, kid] = (cap, asli, tanggal, k['nama'])
+    return [(jalur, kid, f'https://web.archive.org/web/{cap}/{asli}', nama, tanggal) for (jalur, kid), (cap, asli, tanggal, nama) in antre.items()]
 
 
 def _snpmb(paksa, berhenti=lambda: False, jeda=1.5):
@@ -160,14 +176,21 @@ def _snpmb(paksa, berhenti=lambda: False, jeda=1.5):
                 if not daftar:
                     tutup.append('halamannya tidak memuat daftar kampus')
                     break
-                antre += [(jalur, b['id'], f"{dasar}{berkas}?ptn={b['id']}", b['nama']) for b in daftar]
+                antre += [(jalur, b['id'], f"{dasar}{berkas}?ptn={b['id']}", b['nama'], hari) for b in daftar]
                 time.sleep(jeda)
-    if not antre:
-        return True, f"Halaman kursi SNPMB sedang ditutup atau menolak dibaca otomatis ({tutup[0] if tutup else 'tidak ada jawaban'}). Data terakhir tetap dipakai, dicek lagi besok."
-    catatan = _baca('snpmb.json')
+    catatan, arsip = _baca('snpmb.json'), not antre
+    if arsip:
+        sebab = f"Halaman kursi SNPMB sedang ditutup atau menolak dibaca otomatis ({tutup[0] if tutup else 'tidak ada jawaban'})."
+        try:
+            antre = _arsip_snpmb(induk, catatan.get('arsip', ARSIP_SEJAK))
+        except unduh.Gagal as e:
+            return False, f'{sebab} Salinan arsipnya juga belum bisa dicek: {e}. Data terakhir tetap dipakai.'
+        if not antre:
+            _tulis('snpmb.json', {**catatan, 'arsip': catatan.get('arsip', ARSIP_SEJAK)})
+            return True, f'{sebab} Belum ada salinan arsip yang lebih baru, jadi data terakhir tetap dipakai.'
     sudah = catatan.get('selesai', {}) if catatan.get('hari') == hari else {}
     berubah, tolak, baru, gagal = [], [], [], 0
-    for jalur, kid, url, nama_ptn in antre:
+    for jalur, kid, url, nama_ptn, tanggal in antre:
         if berhenti():
             break
         tanda = f'{jalur}-{kid}'
@@ -178,7 +201,8 @@ def _snpmb(paksa, berhenti=lambda: False, jeda=1.5):
             continue
         time.sleep(jeda)
         try:
-            isi, _, _ = unduh.coba(url, kali=2, jeda=5)
+            # Akhiran id_ meminta salinan apa adanya, tanpa bilah alat web.archive.org.
+            isi, _, _ = unduh.coba(re.sub(r'(web\.archive\.org/web/\d{14})/', r'\1id_/', url), kali=2, jeda=5, tunggu=40)
             hasil = snpmb.urai_prodi(isi.decode('utf-8', 'replace'))
         except unduh.Gagal:
             gagal += 1
@@ -189,21 +213,23 @@ def _snpmb(paksa, berhenti=lambda: False, jeda=1.5):
         if not hasil:
             tolak.append(f'{nama_ptn}: susunan halamannya tidak dikenal')
             continue
-        ganti, alasan = kampus.terapkan(induk, kid, jalur, hasil, url, hari)
+        ganti, alasan = kampus.terapkan(induk, kid, jalur, hasil, url, tanggal)
         if alasan:
             tolak.append(f'{nama_ptn}: {alasan}')
         elif ganti:
             berubah.append(kid)
         sudah[tanda] = 1
         if len(sudah) % 20 == 0:
-            _tulis('snpmb.json', {'hari': hari, 'selesai': sudah})
+            _tulis('snpmb.json', {**catatan, 'hari': hari, 'selesai': sudah})
     if berubah:
         with _kunci:
             induk['dibuat'] = hari
             kampus.simpan(induk)
             kampus.ekspor(induk, _data_web())
-    _tulis('snpmb.json', {'hari': hari, 'selesai': sudah, 'tolak': tolak, 'baru': baru})
-    pesan = f"{len(sudah)} dari {len(antre)} halaman dibaca, {len(set(berubah))} kampus diperbarui."
+    # Tujuh hari dimundurkan karena salinan arsip kadang baru terdaftar beberapa hari kemudian.
+    sejak = f'{dt.date.today() - dt.timedelta(days=7):%Y%m%d}' if arsip and gagal < 8 else catatan.get('arsip', ARSIP_SEJAK)
+    _tulis('snpmb.json', {'hari': hari, 'selesai': sudah, 'tolak': tolak, 'baru': baru, 'arsip': max(sejak, ARSIP_SEJAK)})
+    pesan = f"{len(sudah)} dari {len(antre)} {'salinan arsip' if arsip else 'halaman'} dibaca, {len(set(berubah))} kampus diperbarui."
     if tolak:
         pesan += f' {len(tolak)} halaman ditolak karena janggal.'
     if baru:
@@ -287,7 +313,7 @@ def hidup():
         'berita': berita.untuk_web(_baca('berita.json')),
         'jadwal': r.get('jadwal', {}), 'unduhan': r.get('unduhan', {}),
         'pantau': {'terakhir': p.get('terakhir', ''), 'halaman': {
-            u: {'baru': h.get('baru', []), 'salah': h.get('salah', ''), 'dibaca': h.get('dibaca', '')}
+            u: {'baru': h.get('baru', []), 'kutipan': h.get('kutipan', {}), 'salah': h.get('salah', ''), 'dibaca': h.get('dibaca', '')}
             for u, h in p.get('halaman', {}).items() if h.get('baru') or not h.get('ok')}},
         'fakultasBerubah': _baca('fakultas.json').get('berubah', {}),
         'tugas': [{'id': t, 'judul': x['judul'], 'jeda': x['jeda'], **{k: st.get(t, {}).get(k, '') for k in ('dicoba', 'berhasil', 'ok', 'pesan')}} for t, x in TUGAS.items()],
