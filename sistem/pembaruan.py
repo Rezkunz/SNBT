@@ -163,7 +163,7 @@ def _snpmb(paksa, berhenti=lambda: False, jeda=1.5):
                 antre += [(jalur, b['id'], f"{dasar}{berkas}?ptn={b['id']}", b['nama']) for b in daftar]
                 time.sleep(jeda)
     if not antre:
-        return True, f"Halaman kursi SNPMB sedang ditutup ({tutup[0] if tutup else 'tidak ada jawaban'}). Data terakhir tetap dipakai, dicek lagi besok."
+        return True, f"Halaman kursi SNPMB sedang ditutup atau menolak dibaca otomatis ({tutup[0] if tutup else 'tidak ada jawaban'}). Data terakhir tetap dipakai, dicek lagi besok."
     catatan = _baca('snpmb.json')
     sudah = catatan.get('selesai', {}) if catatan.get('hari') == hari else {}
     berubah, tolak, baru, gagal = [], [], [], 0
