@@ -1,0 +1,1236 @@
+{
+ "diperiksa": "2026-12-27",
+ "nasional": {
+  "utbk": {
+   "tahun": 2025,
+   "penerbit": "SNPMB",
+   "tanggal": "2025-05-28",
+   "url": "https://files.snpmb.id/web2025/Paparan%20Konpers%20Hasil%20SNBT%202025.pdf",
+   "halaman": 9,
+   "baris": [
+    [
+     "S1",
+     200.0,
+     545.78,
+     819.85
+    ],
+    [
+     "D4",
+     284.16,
+     541.47,
+     774.38
+    ],
+    [
+     "D3",
+     293.92,
+     529.39,
+     731.21
+    ]
+   ]
+  },
+  "snbt": {
+   "tahun": 2026,
+   "penerbit": "SNPMB",
+   "tanggal": "2026-05-25",
+   "url": "https://files.snpmb.id/web2026/Paparan%20Konferensi%20Pers%20Hasil%20SNBT%202026.pdf",
+   "halaman": 8,
+   "pendaftar": 871496,
+   "kursi": 286864,
+   "diterima": 256369,
+   "pilihan": [
+    108488,
+    101584,
+    32025,
+    14272
+   ]
+  },
+  "snbp": {
+   "tahun": 2026,
+   "penerbit": "SNPMB",
+   "url": "https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf",
+   "halaman": 9,
+   "pendaftar": 806242,
+   "kursi": 189045,
+   "diterima": 178981
+  },
+  "prodiSnbt": {
+   "tahun": 2026,
+   "url": "https://files.snpmb.id/web2026/Paparan%20Konferensi%20Pers%20Hasil%20SNBT%202026.pdf",
+   "halaman": "13 dan 14",
+   "akademik": [
+    [
+     "Keselamatan dan Kesehatan Kerja",
+     "D4",
+     "353",
+     5582,
+     43
+    ],
+    [
+     "Keperawatan",
+     "D3",
+     "381",
+     5216,
+     60
+    ],
+    [
+     "Administrasi Bisnis",
+     "D3",
+     "372",
+     5059,
+     116
+    ],
+    [
+     "Keselamatan dan Kesehatan Kerja",
+     "D4",
+     "381",
+     4792,
+     60
+    ],
+    [
+     "Fakultas Teknik Pertambangan dan Perminyakan",
+     "S1",
+     "332",
+     4789,
+     115
+    ],
+    [
+     "Keperawatan Anestesiologi",
+     "D4",
+     "353",
+     4766,
+     23
+    ],
+    [
+     "Hukum",
+     "S1",
+     "355",
+     4685,
+     287
+    ],
+    [
+     "Perpajakan",
+     "D3",
+     "381",
+     4570,
+     60
+    ],
+    [
+     "Hubungan Masyarakat dan Komunikasi Digital",
+     "D4",
+     "323",
+     4346,
+     45
+    ],
+    [
+     "Ilmu Hukum",
+     "S1",
+     "321",
+     4187,
+     174
+    ]
+   ],
+   "vokasi": [
+    [
+     "Teknik Keselamatan dan Kesehatan Kerja",
+     "D4",
+     "481",
+     3615,
+     127
+    ],
+    [
+     "Administrasi Bisnis",
+     "D3",
+     "421",
+     3557,
+     62
+    ],
+    [
+     "Administrasi Bisnis",
+     "D3",
+     "431",
+     3055,
+     32
+    ],
+    [
+     "Teknik Informatika",
+     "D4",
+     "421",
+     2796,
+     45
+    ],
+    [
+     "Administrasi Bisnis",
+     "D3",
+     "222",
+     2620,
+     112
+    ],
+    [
+     "Teknik Informatika",
+     "D3",
+     "431",
+     2618,
+     32
+    ],
+    [
+     "Teknik Informatika",
+     "D4",
+     "431",
+     2577,
+     64
+    ],
+    [
+     "Manajemen Bisnis",
+     "D4",
+     "222",
+     2521,
+     69
+    ],
+    [
+     "Administrasi Bisnis",
+     "D3",
+     "474",
+     2389,
+     79
+    ],
+    [
+     "Teknik Mesin",
+     "D3",
+     "431",
+     2383,
+     48
+    ]
+   ]
+  },
+  "prodiSnbp": {
+   "tahun": 2026,
+   "url": "https://files.snpmb.id/web2026/Paparan%20Hasil%20SNBP%202026.pdf",
+   "halaman": "15 dan 16",
+   "akademik": [
+    [
+     "Fakultas Teknik Pertambangan dan Perminyakan (FTTM)",
+     "S1",
+     "332",
+     2022,
+     95
+    ],
+    [
+     "Pendidikan Dokter",
+     "S1",
+     "321",
+     1943,
+     60
+    ],
+    [
+     "Kedokteran",
+     "S1",
+     "361",
+     1899,
+     53
+    ],
+    [
+     "Sekolah Teknik Elektro dan Informatika - Komputasi (STEI-K)",
+     "S1",
+     "332",
+     1847,
+     52
+    ],
+    [
+     "Fakultas Teknik Mesin dan Dirgantara (FTMD)",
+     "S1",
+     "332",
+     1621,
+     76
+    ],
+    [
+     "Farmasi",
+     "S1",
+     "333",
+     1621,
+     50
+    ],
+    [
+     "Ilmu Keperawatan",
+     "S1",
+     "333",
+     1603,
+     58
+    ],
+    [
+     "Kedokteran",
+     "S1",
+     "381",
+     1546,
+     63
+    ],
+    [
+     "Hukum",
+     "S1",
+     "355",
+     1530,
+     184
+    ],
+    [
+     "Ilmu Hukum",
+     "S1",
+     "321",
+     1420,
+     114
+    ]
+   ],
+   "vokasi": [
+    [
+     "Teknik Keselamatan dan Kesehatan Kerja",
+     "",
+     "481",
+     599,
+     94
+    ],
+    [
+     "Teknik Informatika",
+     "",
+     "421",
+     527,
+     18
+    ],
+    [
+     "Administrasi Bisnis Terapan",
+     "",
+     "421",
+     492,
+     18
+    ],
+    [
+     "Administrasi Bisnis Terapan",
+     "",
+     "231",
+     480,
+     30
+    ],
+    [
+     "Teknik Informatika",
+     "",
+     "431",
+     474,
+     26
+    ],
+    [
+     "Akuntansi Keuangan",
+     "",
+     "421",
+     380,
+     12
+    ],
+    [
+     "Logistik Perdagangan Internasional",
+     "",
+     "231",
+     375,
+     30
+    ],
+    [
+     "Perkeretaapian",
+     "",
+     "473",
+     321,
+     36
+    ],
+    [
+     "Teknik Elektronika",
+     "",
+     "431",
+     315,
+     20
+    ],
+    [
+     "Administrasi Bisnis",
+     "",
+     "431",
+     308,
+     13
+    ]
+   ]
+  },
+  "peminatPtn": {
+   "tahun": 2026,
+   "url": "https://files.snpmb.id/web2026/Paparan%20Konferensi%20Pers%20Hasil%20SNBT%202026.pdf",
+   "halaman": 11,
+   "akademik": [
+    [
+     "321",
+     100253
+    ],
+    [
+     "353",
+     91611
+    ],
+    [
+     "361",
+     84637
+    ],
+    [
+     "355",
+     83373
+    ],
+    [
+     "372",
+     82613
+    ],
+    [
+     "333",
+     80541
+    ],
+    [
+     "381",
+     69260
+    ],
+    [
+     "383",
+     67952
+    ],
+    [
+     "341",
+     66401
+    ],
+    [
+     "323",
+     63003
+    ]
+   ],
+   "vokasi": [
+    [
+     "431",
+     48483
+    ],
+    [
+     "421",
+     35093
+    ],
+    [
+     "474",
+     28411
+    ],
+    [
+     "452",
+     24913
+    ],
+    [
+     "222",
+     23564
+    ],
+    [
+     "271",
+     23097
+    ],
+    [
+     "241",
+     18105
+    ],
+    [
+     "482",
+     15336
+    ],
+    [
+     "481",
+     12589
+    ],
+    [
+     "231",
+     10399
+    ]
+   ]
+  },
+  "aturan": {
+   "tahun": 2027,
+   "penerbit": "SNPMB",
+   "judul": "Informasi SNPMB 2027",
+   "url": "https://files.snpmb.id/web2027/Informasi%20SNPMB%202027.pdf",
+   "snbp": [
+    [
+     "Peserta",
+     "Siswa kelas terakhir SMA, SMK, atau MA tahun 2027 yang masuk kuota sekolah (eligible) dan punya nilai lengkap TKA. Pendaftarannya gratis.",
+     6
+    ],
+    [
+     "Kuota sekolah",
+     "Akreditasi A 40% siswa terbaik, B 30%, C dan lainnya 20%. Sekolah yang mengisi PDSS memakai e-Rapor lengkap mendapat tambahan kuota 5%.",
+     7
+    ],
+    [
+     "Peringkat siswa",
+     "Sekolah mengurutkan siswa dari rerata semua mata pelajaran di semua semester, kecuali semester terakhir. Sekolah boleh menambah kriteria prestasi.",
+     8
+    ],
+    [
+     "Pilihan prodi",
+     "Paling banyak dua prodi. Kalau memilih dua, salah satunya harus di PTN yang satu provinsi dengan sekolahmu. Kalau memilih satu, provinsinya bebas.",
+     12
+    ],
+    [
+     "Penilaian",
+     "Rerata rapor semua mata pelajaran minimal 50%. Sisanya nilai rapor maksimal dua mata pelajaran pendukung, portofolio, dan/atau prestasi. Pembagian persisnya ditentukan tiap PTN.",
+     14
+    ],
+    [
+     "Kalau diterima",
+     "Yang lulus SNBP 2027 tidak bisa mendaftar UTBK-SNBT dan jalur mandiri di PTN mana pun.",
+     6
+    ]
+   ],
+   "snbt": [
+    [
+     "Peserta",
+     "Lulusan SMA, MA, SMK, atau sederajat tahun 2025, 2026, dan 2027. Lulusan Paket C tahun yang sama paling tua 25 tahun per 1 Juli 2027.",
+     18
+    ],
+    [
+     "Yang tidak boleh ikut",
+     "Siswa yang sudah lulus SNBP 2025, 2026, atau 2027.",
+     18
+    ],
+    [
+     "Pilihan prodi",
+     "Paling banyak empat, dan urutannya menentukan prioritas. Satu atau dua pilihan: bebas. Tiga pilihan: satu atau dua S1 dan sisanya vokasi (D4 atau D3), atau tiga-tiganya vokasi dengan minimal satu D3. Empat pilihan: satu atau dua S1 dan sisanya vokasi dengan minimal satu D3. Jadi tiga atau empat prodi S1 sekaligus tidak diperbolehkan.",
+     20
+    ],
+    [
+     "Tes",
+     "Tes Potensi Skolastik dan Tes Literasi, 160 soal dalam 195 menit.",
+     23
+    ],
+    [
+     "Biaya",
+     "Rp200.000 lewat bank mitra.",
+     24
+    ],
+    [
+     "Portofolio",
+     "Wajib untuk prodi seni dan olahraga. Portofolio yang pernah diunggah di SNBP 2027 boleh dipakai lagi.",
+     21
+    ]
+   ],
+   "subtes": [
+    [
+     "Penalaran Umum",
+     30
+    ],
+    [
+     "Pengetahuan dan Pemahaman Umum",
+     20
+    ],
+    [
+     "Pemahaman Bacaan dan Menulis",
+     20
+    ],
+    [
+     "Pengetahuan Kuantitatif",
+     20
+    ],
+    [
+     "Literasi Ilmu Pengetahuan",
+     30
+    ],
+    [
+     "Literasi Bahasa Inggris",
+     20
+    ],
+    [
+     "Penalaran Matematika",
+     20
+    ]
+   ]
+  },
+  "rerataPtn": {
+   "tahun": 2024,
+   "penerbit": "SNPMB",
+   "akademik": {
+    "sumber": "Konferensi pers SNPMB, dikutip detikEdu",
+    "tanggal": "2024-06-13",
+    "url": "https://www.detik.com/edu/seleksi-masuk-pt/d-7388980/20-ptn-akademik-dengan-rerata-nilai-utbk-tertinggi-2024-itb-nomor-satu",
+    "baris": [
+     [
+      "332",
+      718.73
+     ],
+     [
+      "321",
+      704.83
+     ],
+     [
+      "361",
+      702.48
+     ],
+     [
+      "382",
+      673.47
+     ],
+     [
+      "381",
+      655.96
+     ],
+     [
+      "355",
+      653.26
+     ],
+     [
+      "341",
+      648.15
+     ],
+     [
+      "333",
+      645.28
+     ],
+     [
+      "324",
+      627.85
+     ],
+     [
+      "353",
+      626.25
+     ],
+     [
+      "372",
+      625.61
+     ],
+     [
+      "363",
+      622.38
+     ],
+     [
+      "362",
+      611.84
+     ],
+     [
+      "121",
+      599.2
+     ],
+     [
+      "351",
+      598.13
+     ],
+     [
+      "385",
+      587.27
+     ],
+     [
+      "356",
+      586.94
+     ],
+     [
+      "323",
+      581.74
+     ],
+     [
+      "611",
+      581.18
+     ],
+     [
+      "373",
+      574.53
+     ]
+    ]
+   },
+   "ptkin": {
+    "sumber": "Data SNPMB, dikutip Tirto",
+    "url": "https://tirto.id/daftar-nilai-rata-rata-utbk-tertinggi-ptkin-snbt-2025-g8J9",
+    "baris": [
+     [
+      "322",
+      568.69
+     ],
+     [
+      "365",
+      554.76
+     ],
+     [
+      "336",
+      551.93
+     ],
+     [
+      "374",
+      515.71
+     ],
+     [
+      "386",
+      513.91
+     ],
+     [
+      "368",
+      509.35
+     ],
+     [
+      "357",
+      509.18
+     ],
+     [
+      "367",
+      505.37
+     ],
+     [
+      "358",
+      503.7
+     ],
+     [
+      "124",
+      500.77
+     ],
+     [
+      "532",
+      496.4
+     ],
+     [
+      "713",
+      481.49
+     ],
+     [
+      "193",
+      476.04
+     ],
+     [
+      "123",
+      472.81
+     ],
+     [
+      "571",
+      469.28
+     ],
+     [
+      "132",
+      467.64
+     ],
+     [
+      "144",
+      467.19
+     ],
+     [
+      "312",
+      466.01
+     ],
+     [
+      "195",
+      463.14
+     ],
+     [
+      "366",
+      453.05
+     ]
+    ]
+   }
+  },
+  "penilaianSnbt": {
+   "isi": "Bobot tiap subtes bisa berbeda di tiap prodi dan PTN, dan kelulusan ditentukan PTN-nya. Jadi rata-rata nilai UTBK yang lebih tinggi belum tentu berarti lebih unggul.",
+   "penerbit": "Ketua SNPMB 2026, dikutip Merdeka.com",
+   "tanggal": "2025-09-16",
+   "url": "https://www.merdeka.com/peristiwa/read/8031534/bukan-rata-rata-ternyata-nilai-rata-rata-snbt-tidak-sepenuhnya-menentukan-kelulusan-ini-penjelasan-panitia-snpmb-2026"
+  }
+ },
+ "kampus": {
+  "321": [
+   {
+    "judul": "Pendaftar dan yang diterima SNBP dan SNBT 2026",
+    "penerbit": "SIMAK UI",
+    "url": "https://simak.ui.ac.id/keketatan-s1-vokasi-ui-2025/",
+    "angka": [
+     [
+      "Pendaftar SNBP",
+      "35.118"
+     ],
+     [
+      "Diterima SNBP",
+      "2.078"
+     ],
+     [
+      "Pendaftar SNBT",
+      "100.253"
+     ],
+     [
+      "Diterima SNBT",
+      "3.173"
+     ]
+    ],
+    "catatan": "Laman SIMAK UI menulis bahwa data SNPMB yang menjadi rujukan utama bila angkanya berbeda."
+   }
+  ],
+  "353": [
+   {
+    "judul": "Hasil SNBT 2026",
+    "penerbit": "Universitas Sebelas Maret",
+    "tanggal": "2026-05-25",
+    "url": "https://uns.ac.id/id/seleksi-masuk-uns/uns-terima-3-624-mahasiswa-baru-melalui-jalur-snbt.html",
+    "angka": [
+     [
+      "Peminat",
+      "91.611"
+     ],
+     [
+      "Diterima",
+      "3.624"
+     ],
+     [
+      "Diterima dari peminat",
+      "3,96%"
+     ],
+     [
+      "Diterima S1",
+      "2.961"
+     ],
+     [
+      "Diterima D4",
+      "363"
+     ],
+     [
+      "Diterima D3",
+      "300"
+     ]
+    ],
+    "prodi": {
+     "judul": "Prodi yang paling ketat",
+     "kolom": "Diterima dari peminat",
+     "baris": [
+      [
+       "D4 Keperawatan Anestesiologi",
+       "0,48%"
+      ],
+      [
+       "D4 Manajemen Bisnis",
+       "0,51%"
+      ],
+      [
+       "D3 Farmasi",
+       "0,64%"
+      ],
+      [
+       "D3 Manajemen Administrasi",
+       "0,76%"
+      ],
+      [
+       "D4 Keselamatan dan Kesehatan Kerja",
+       "0,77%"
+      ],
+      [
+       "S1 Farmasi",
+       "2,13%"
+      ],
+      [
+       "S1 Bisnis Digital",
+       "2,57%"
+      ],
+      [
+       "S1 Ilmu Komunikasi",
+       "2,95%"
+      ],
+      [
+       "S1 Teknik Industri",
+       "3,10%"
+      ],
+      [
+       "S1 Kedokteran",
+       "3,14%"
+      ],
+      [
+       "S1 Manajemen",
+       "3,14%"
+      ],
+      [
+       "S1 Teknik Elektro",
+       "3,39%"
+      ],
+      [
+       "S1 Akuntansi",
+       "3,52%"
+      ],
+      [
+       "S1 Informatika",
+       "3,69%"
+      ],
+      [
+       "S1 Ilmu Administrasi Negara",
+       "4,01%"
+      ]
+     ]
+    }
+   }
+  ],
+  "362": [
+   {
+    "judul": "Hasil SNBT 2026",
+    "penerbit": "Universitas Negeri Yogyakarta",
+    "tanggal": "2026-05-26",
+    "url": "https://www.uny.ac.id/index.php/id/berita/uny-terima-2497-mahasiswa-baru-jalur-snbt",
+    "angka": [
+     [
+      "Peminat",
+      "60.063"
+     ],
+     [
+      "Diterima",
+      "2.497"
+     ],
+     [
+      "Diterima S1",
+      "2.272"
+     ],
+     [
+      "Diterima D4",
+      "225"
+     ]
+    ],
+    "prodi": {
+     "judul": "Prodi yang paling ketat",
+     "kolom": "Perbandingan",
+     "baris": [
+      [
+       "D4 Teknik Sipil",
+       "1 dari 163,2"
+      ],
+      [
+       "D4 Teknik Mesin",
+       "1 dari 109,8"
+      ],
+      [
+       "D4 Teknik Elektro",
+       "1 dari 93,3"
+      ]
+     ]
+    }
+   }
+  ],
+  "383": [
+   {
+    "judul": "Hasil SNBT 2026",
+    "penerbit": "Universitas Negeri Surabaya",
+    "url": "https://unesa.ac.id/unesa-terima-8292-camaba-jalur-snbt-prodi-kesehatan-dan-vokasi-puncaki-daftar-prodi-terketat/",
+    "angka": [
+     [
+      "Pendaftar",
+      "67.952"
+     ],
+     [
+      "Diterima",
+      "8.292"
+     ],
+     [
+      "Diterima dari pendaftar",
+      "12,2%"
+     ],
+     [
+      "Diterima lewat KIP Kuliah",
+      "3.107"
+     ]
+    ],
+    "prodi": {
+     "judul": "Prodi yang paling ketat",
+     "kolom": "Diterima dari pendaftar",
+     "baris": [
+      [
+       "S1 Keperawatan",
+       "1,49%"
+      ],
+      [
+       "S1 Fisioterapi",
+       "1,54%"
+      ],
+      [
+       "D4 Administrasi Negara",
+       "1,8%"
+      ],
+      [
+       "S1 Kedokteran Gigi",
+       "1,82%"
+      ]
+     ]
+    }
+   }
+  ],
+  "381": [
+   {
+    "judul": "Hasil SNBT 2026",
+    "penerbit": "Rektor Unair, dikutip IDN Times",
+    "tanggal": "2026-05-25",
+    "url": "https://jatim.idntimes.com/news/jawa-timur/selamat-2-771-peserta-utbk-snbt-2026-diterima-di-unair-00-w15v1-5klf13",
+    "angka": [
+     [
+      "Diterima",
+      "2.771"
+     ],
+     [
+      "Rata-rata nilai UTBK Kedokteran (tertinggi saintek)",
+      "730,45"
+     ],
+     [
+      "Rata-rata nilai UTBK Akuntansi (tertinggi soshum)",
+      "684,33"
+     ]
+    ],
+    "prodi": {
+     "judul": "Peminat dan yang diterima",
+     "kolom": "Diterima dari peminat",
+     "baris": [
+      [
+       "D3 Keperawatan",
+       "60 dari 5.216"
+      ],
+      [
+       "S1 Kedokteran",
+       "90 dari 2.893"
+      ]
+     ]
+    }
+   },
+   {
+    "judul": "Hasil SNBT 2025",
+    "penerbit": "Rektor Unair, dikutip Koran Jakarta",
+    "tanggal": "2025-05-28",
+    "url": "https://koran-jakarta.com/2025-05-28/unair-terima-3162-calon-mahasiswa-melalui-jalur-snbt-2025",
+    "angka": [
+     [
+      "Pendaftar",
+      "76.238"
+     ],
+     [
+      "Diterima",
+      "3.162"
+     ]
+    ],
+    "prodi": {
+     "judul": "Rata-rata nilai UTBK yang diterima",
+     "kolom": "Rata-rata",
+     "baris": [
+      [
+       "Kedokteran",
+       "755,94"
+      ],
+      [
+       "Kedokteran Gigi",
+       "716,93"
+      ],
+      [
+       "Akuntansi",
+       "700,10"
+      ],
+      [
+       "Statistika",
+       "698,20"
+      ],
+      [
+       "Teknologi Sains Data",
+       "697,67"
+      ],
+      [
+       "Sistem Informasi",
+       "696,14"
+      ],
+      [
+       "Farmasi",
+       "695,20"
+      ],
+      [
+       "Psikologi",
+       "695,14"
+      ],
+      [
+       "Teknik Robotika dan Kecerdasan Buatan",
+       "695,03"
+      ],
+      [
+       "Teknik Biomedis",
+       "693,36"
+      ]
+     ]
+    },
+    "catatan": "Rektor menyebut nilainya disesuaikan dengan karakter tiap prodi, bukan rata-rata mentah."
+   }
+  ],
+  "382": [
+   {
+    "judul": "Hasil SNBT 2026",
+    "penerbit": "Institut Teknologi Sepuluh Nopember",
+    "url": "https://www.its.ac.id/news/its-resmi-loloskan-2-468-mahasiswa-baru-melalui-jalur-snbt-2026/",
+    "angka": [
+     [
+      "Pendaftar",
+      "32.254"
+     ],
+     [
+      "Kursi",
+      "2.468"
+     ],
+     [
+      "Keketatan rata-rata",
+      "7,42%"
+     ]
+    ]
+   },
+   {
+    "judul": "Rerata nilai UTBK peserta yang diterima",
+    "penerbit": "Institut Teknologi Sepuluh Nopember",
+    "url": "https://www.its.ac.id/news/its-sambut-2-211-mahasiswa-baru-jalur-snbt-2024-vokasi-banyak-diminati/",
+    "angka": [
+     [
+      "Rerata tahun 2024",
+      "673,74"
+     ]
+    ],
+    "catatan": "Untuk 2023, ITS menyebut rerata 656,70 pada S1 dan 590,22 pada vokasi.",
+    "url2": "https://www.its.ac.id/news/its-terima-peraih-nilai-utbk-tertinggi-di-indonesia/"
+   }
+  ],
+  "361": [
+   {
+    "judul": "Hasil SNBT 2026",
+    "penerbit": "Universitas Gadjah Mada",
+    "tanggal": "2026-05-25",
+    "url": "https://ugm.ac.id/id/berita/ugm-tetap-jadi-kampus-favorit-84-637-peminat-program-studi-di-ugm-mendaftar-melalui-jalur-snbt-2026/",
+    "angka": [
+     [
+      "Peminat",
+      "84.637"
+     ],
+     [
+      "Diterima",
+      "2.857"
+     ]
+    ],
+    "prodi": {
+     "judul": "Fakultas dengan peminat terbanyak",
+     "kolom": "Peminat",
+     "baris": [
+      [
+       "Sekolah Vokasi",
+       "21.730"
+      ],
+      [
+       "Fakultas Teknik",
+       "10.702"
+      ],
+      [
+       "Fakultas Ilmu Sosial dan Ilmu Politik",
+       "5.463"
+      ]
+     ]
+    }
+   },
+   {
+    "judul": "Hasil SNBP 2026",
+    "penerbit": "Universitas Gadjah Mada",
+    "tanggal": "2026-04-01",
+    "url": "https://ugm.ac.id/id/berita/ugm-terima-2-836-mahasiswa-baru-dari-jalur-snbp/",
+    "angka": [
+     [
+      "Pendaftar",
+      "29.456"
+     ],
+     [
+      "Diterima",
+      "2.836"
+     ]
+    ],
+    "prodi": {
+     "judul": "Perbandingan yang diterima dan pendaftar",
+     "kolom": "Perbandingan",
+     "baris": [
+      [
+       "Kedokteran",
+       "1:37"
+      ],
+      [
+       "Akuntansi",
+       "1:25"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "nilaiProdi": {
+  "381": {
+   "sumber": [
+    {
+     "penerbit": "Rektor Unair, dikutip IDN Times",
+     "tanggal": "2026-05-25",
+     "url": "https://jatim.idntimes.com/news/jawa-timur/selamat-2-771-peserta-utbk-snbt-2026-diterima-di-unair-00-w15v1-5klf13"
+    },
+    {
+     "penerbit": "Rektor Unair, dikutip Koran Jakarta",
+     "tanggal": "2025-05-28",
+     "url": "https://koran-jakarta.com/2025-05-28/unair-terima-3162-calon-mahasiswa-melalui-jalur-snbt-2025",
+     "catatan": "Rektor menyebut nilainya disesuaikan dengan karakter tiap prodi, bukan rata-rata mentah."
+    }
+   ],
+   "baris": [
+    [
+     "Kedokteran",
+     730.45,
+     2026,
+     0
+    ],
+    [
+     "Akuntansi",
+     684.33,
+     2026,
+     0
+    ],
+    [
+     "Kedokteran",
+     755.94,
+     2025,
+     1
+    ],
+    [
+     "Kedokteran Gigi",
+     716.93,
+     2025,
+     1
+    ],
+    [
+     "Akuntansi",
+     700.1,
+     2025,
+     1
+    ],
+    [
+     "Statistika",
+     698.2,
+     2025,
+     1
+    ],
+    [
+     "Teknologi Sains Data",
+     697.67,
+     2025,
+     1
+    ],
+    [
+     "Sistem Informasi",
+     696.14,
+     2025,
+     1
+    ],
+    [
+     "Farmasi",
+     695.2,
+     2025,
+     1
+    ],
+    [
+     "Psikologi",
+     695.14,
+     2025,
+     1
+    ],
+    [
+     "Teknik Robotika dan Kecerdasan Buatan",
+     695.03,
+     2025,
+     1
+    ],
+    [
+     "Teknik Biomedis",
+     693.36,
+     2025,
+     1
+    ]
+   ]
+  }
+ }
+}

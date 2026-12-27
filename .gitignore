@@ -1,0 +1,12 @@
+.env
+.env.*
+kerja/
+public/
+.vercel
+data/cadangan/
+data/tanya.json
+data/*.rusak-*
+__pycache__/
+*.log
+*.tmp
+~$*

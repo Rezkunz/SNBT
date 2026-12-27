@@ -1,0 +1,38 @@
+{
+ "berita": {
+  "dicoba": "2026-12-27T23:08:28+07:00",
+  "ok": true,
+  "pesan": "112 berita dari 16 sumber.",
+  "berhasil": "2026-12-27T23:08:32+07:00"
+ },
+ "resmi": {
+  "dicoba": "2026-12-27T22:41:11+07:00",
+  "ok": true,
+  "pesan": "Tidak ada perubahan.",
+  "berhasil": "2026-12-27T22:41:11+07:00"
+ },
+ "snpmb": {
+  "dicoba": "2026-12-27T20:38:31+07:00",
+  "ok": true,
+  "pesan": "Halaman kursi SNPMB sedang ditutup (situsnya menjawab kode 404). Data terakhir tetap dipakai, dicek lagi besok.",
+  "berhasil": "2026-12-27T20:38:33+07:00"
+ },
+ "fakultas": {
+  "dicoba": "2026-12-27T20:38:56+07:00",
+  "ok": true,
+  "pesan": "146 artikel dicek, tidak ada yang berubah.",
+  "berhasil": "2026-12-27T20:39:01+07:00"
+ },
+ "lembar": {
+  "dicoba": "2026-12-27T23:14:26+07:00",
+  "ok": true,
+  "pesan": "34 beasiswa, 17 jalur mandiri, 575 patokan skor (562 tersambung ke daftar prodi resmi). Isinya sama dengan sebelumnya. 2 hal perlu diperiksa: Link di sheet sudah mati, web memakai alamat baru: NTU Singapore - ASEAN Undergraduate Scholarship: https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/asean-undergraduate-scholarship; Link di sheet sudah mati, web memakai alamat baru: Institut Teknologi Bandung (ITB) - Seleksi Siswa Unggul (SSU): https://admission.itb.ac.id/sarjana/ssu",
+  "berhasil": "2026-12-27T23:14:30+07:00"
+ },
+ "pantau": {
+  "dicoba": "2026-12-27T20:38:33+07:00",
+  "ok": true,
+  "pesan": "38 dari 44 halaman bisa dibuka, 20 memuat tanggal yang bisa dibaca mesin. Belum ada tanggal baru sejak sheet terakhir dicek.",
+  "berhasil": "2026-12-27T20:38:56+07:00"
+ }
+}

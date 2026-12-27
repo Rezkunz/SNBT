@@ -1,0 +1,36 @@
+name: Perbarui data
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    paths: ["*.xlsx"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: perbarui-data
+
+jobs:
+  perbarui:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      # Sumber yang gagal dibaca dicatat di data/status.json dan data lamanya tetap dipakai.
+      - run: python perbarui-data.py --jadwal || echo "::warning::Ada sumber yang gagal dicek."
+      - name: Simpan perubahan
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data web
+          git diff --cached --quiet && exit 0
+          git commit -m "Perbarui data"
+          git pull --rebase
+          git push

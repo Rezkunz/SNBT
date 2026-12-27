@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Tracker Beasiswa dan PTN</title>
+  <meta name="claude:search" content="Kampus, prodi, dan beasiswa untuk siswa Indonesia. Pengunjung mencari di 146 PTN beserta fakultas, prodi, kursi, dan peminatnya, melihat beasiswa S1 dan S2 menurut tenggat, membaca berita TKA, UTBK-SNBT, dan SNBP, menghitung skor UTBK, dan mengecek kuota SNBP. Tampilannya biru tua dan putih dengan bulatan lembar jawaban komputer.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Fakultas, prodi, kursi, dan peminat 146 PTN, beasiswa S1 dan S2 urut tenggat, berita seleksi masuk kuliah, simulasi skor UTBK, dan cek kuota SNBP 2027.">
+  <meta name="theme-color" content="#002a69">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="gaya.css">
+  <script src="tema.js"></script>
+</head>
+<body>
+<a class="lompat" href="#isi">Langsung ke isi utama</a>
+
+<header class="atas">
+  <div class="lebar">
+    <a class="merek" href="#beranda">Tracker Beasiswa &amp; PTN</a>
+    <nav class="cepat" aria-label="Pintasan">
+      <ul>
+        <li><a href="#cari"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 5 5"/></svg>Cari</a></li>
+        <li><a href="#tanya"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 4h18v13H11l-5 4v-4H3z"/></svg>Tanya</a></li>
+      </ul>
+    </nav>
+    <nav id="menu" aria-label="Menu utama">
+      <ul>
+        <li><a href="#beranda"><span class="ikon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg></span>Beranda</a></li>
+        <li><a href="#kampus"><span class="ikon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 9l9-5 9 5zM6 9v8M10 9v8M14 9v8M18 9v8M3 20h18"/></svg></span>Kampus</a></li>
+        <li><a href="#beasiswa"><span class="ikon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="5.5"/><path d="m8.5 13.5-1.5 7 5-2.5 5 2.5-1.5-7"/></svg></span>Beasiswa</a></li>
+        <li><a href="#simulasi"><span class="ikon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 3h14v18H5zM13 9h3M13 15h3"/><circle cx="9" cy="9" r="1.25"/><circle cx="9" cy="15" r="1.25"/></svg></span>Simulasi</a></li>
+        <li class="lipat">
+          <button type="button" id="tombol-menu" aria-expanded="false" aria-controls="menu-lain"><span class="ikon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>Menu</button>
+          <ul id="menu-lain">
+            <li><a href="#snbp"><span class="ikon"></span>SNBP</a></li>
+            <li><a href="#berita"><span class="ikon"></span>Berita</a></li>
+            <li><a href="#panduan"><span class="ikon"></span>Panduan</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="isi" tabindex="-1">
+  <noscript><div class="lebar pesan-besar"><h1>JavaScript belum aktif</h1><p>Web ini butuh JavaScript untuk menampilkan data. Aktifkan JavaScript di browsermu, lalu muat ulang halaman.</p></div></noscript>
+
+  <div role="status">
+    <div class="lebar data-baru" id="data-baru" hidden>
+      <p><strong>Data situs ini baru saja diperbarui.</strong> Isian dan posisimu tetap sama setelah dimuat ulang.</p>
+      <button type="button" class="tombol" id="muat-data-baru">Muat ulang data</button>
+    </div>
+  </div>
+
+  <!-- Beranda -->
+  <section id="beranda" data-halaman="beranda" data-judul="Beranda" aria-labelledby="j-beranda">
+    <div class="kepala">
+      <div class="lebar hero">
+        <div>
+          <h1 id="j-beranda" tabindex="-1">Cari kampus, prodi, dan beasiswa</h1>
+          <p class="pengantar"><span data-jumlah="kampus">146</span> PTN, <span data-jumlah="prodi">5.096</span> prodi, dan <span data-jumlah="beasiswa">34</span> beasiswa S1 dan S2. Setiap angka ditulis dengan tahun dan sumbernya.</p>
+          <form class="cari-besar" id="cari-depan" role="search" aria-label="Cari di seluruh situs">
+            <label for="q-depan">Nama kampus, prodi, atau beasiswa</label>
+            <div class="cari-kotak"><input type="search" id="q-depan" autocomplete="off" aria-describedby="petunjuk-q-depan"><button type="submit" class="tombol">Cari</button></div>
+            <p class="petunjuk" id="petunjuk-q-depan">Contoh: informatika Undip, kedokteran gigi, beasiswa Jepang.</p>
+          </form>
+        </div>
+        <div class="lembar">
+          <div class="berikutnya" id="berikutnya"><p>Memuat tanggal terdekat…</p></div>
+          <figure id="kalender" hidden>
+            <div id="kalender-isi" aria-hidden="true"></div>
+            <figcaption id="kalender-teks"></figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+    <div class="lebar">
+      <section aria-labelledby="j-tugas">
+        <h2 id="j-tugas">Mau mengerjakan apa?</h2>
+        <ul class="tugas">
+          <li><h3><a href="#kampus">Lihat fakultas dan prodi tiap kampus</a></h3><p><span data-jumlah="kampus">146</span> PTN akademik, vokasi, dan keagamaan Islam.</p></li>
+          <li><h3><a href="#prodi">Bandingkan persaingan antarprodi</a></h3><p>Kursi, peminat, dan peminat per kursi di SNBT dan SNBP.</p></li>
+          <li><h3><a href="#beasiswa-s1">Cari beasiswa S1</a></h3><p id="tugas-s1">Dalam dan luar negeri, lengkap dengan syarat dan cara daftar.</p></li>
+          <li><h3><a href="#beasiswa-s2">Cari beasiswa S2</a></h3><p id="tugas-s2">Dalam dan luar negeri, lengkap dengan syarat dan cara daftar.</p></li>
+          <li><h3><a href="#simulasi">Hitung skor UTBK</a></h3><p>Isi nilai try out, lalu bandingkan dengan sampai 4 pilihan prodi.</p></li>
+          <li><h3><a href="#snbp-kuota">Cek kuota SNBP di sekolahmu</a></h3><p>Perkirakan apakah peringkat rapormu masuk daftar siswa eligible.</p></li>
+        </ul>
+      </section>
+
+      <section id="blok-simpanan" aria-labelledby="j-simpanan" hidden>
+        <h2 id="j-simpanan">Yang kamu simpan</h2>
+        <ul class="daftar" id="simpanan"></ul>
+      </section>
+
+      <div class="dua-kolom depan">
+        <section aria-labelledby="tanggal">
+          <h2 id="tanggal" tabindex="-1">Tanggal terdekat</h2>
+          <fieldset class="bulatan-grup">
+            <legend>Tampilkan untuk</legend>
+            <label><input type="radio" name="untuk" value="semua" checked> Semua</label>
+            <label><input type="radio" name="untuk" value="S1"> Masuk S1</label>
+            <label><input type="radio" name="untuk" value="S2"> Lanjut S2</label>
+          </fieldset>
+          <ol class="agenda" id="agenda"><li>Memuat tanggal…</li></ol>
+          <p class="lanjut"><button type="button" class="tombol-garis" id="semua-tanggal" hidden></button></p>
+        </section>
+
+        <section aria-labelledby="berita-terbaru">
+          <h2 id="berita-terbaru" tabindex="-1">Berita terbaru</h2>
+          <fieldset class="bulatan-grup">
+            <legend>Topik</legend>
+            <label><input type="radio" name="topik-depan" value="semua" checked> Semua</label>
+            <label><input type="radio" name="topik-depan" value="tka"> TKA</label>
+            <label><input type="radio" name="topik-depan" value="utbk"> UTBK-SNBT</label>
+            <label><input type="radio" name="topik-depan" value="snbp"> SNBP</label>
+            <label><input type="radio" name="topik-depan" value="beasiswa"> Beasiswa</label>
+            <label><input type="radio" name="topik-depan" value="kuliah"> Kuliah</label>
+          </fieldset>
+          <button type="button" class="tombol-garis berita-baru" data-berita-baru hidden></button>
+          <div id="berita-depan"></div>
+          <p class="lanjut"><a href="#berita">Lihat semua berita</a></p>
+          <p class="petunjuk" id="ket-berita-depan"></p>
+        </section>
+      </div>
+
+      <section aria-labelledby="j-persaingan">
+        <h2 id="j-persaingan">Seketat apa persaingannya?</h2>
+        <p class="lebar-teks">Satu bulatan mewakili satu dari 100 pendaftar. Yang terisi diterima.</p>
+        <div class="dua-kolom persaingan" id="persaingan"></div>
+      </section>
+    </div>
+  </section>
+
+  <!-- Pencarian di seluruh situs -->
+  <section id="cari" data-halaman="cari" data-judul="Cari" aria-labelledby="j-cari" hidden>
+    <div class="kepala">
+      <div class="lebar">
+        <h1 id="j-cari" tabindex="-1">Cari di seluruh situs</h1>
+        <form class="cari-besar" id="form-cari" role="search" aria-label="Cari di seluruh situs">
+          <label for="cari-semua">Nama kampus, prodi, beasiswa, atau istilah</label>
+          <div class="cari-kotak"><input type="search" id="cari-semua" autocomplete="off"><button type="submit" class="tombol">Cari</button></div>
+        </form>
+      </div>
+    </div>
+    <div class="lebar">
+      <div id="contoh-cari">
+        <h2>Contoh pencarian</h2>
+        <ul class="contoh">
+          <li><button type="button" class="tombol-garis" data-contoh="informatika Undip">informatika Undip</button></li>
+          <li><button type="button" class="tombol-garis" data-contoh="keperawatan">keperawatan</button></li>
+          <li><button type="button" class="tombol-garis" data-contoh="Makassar">Makassar</button></li>
+          <li><button type="button" class="tombol-garis" data-contoh="beasiswa S2">beasiswa S2</button></li>
+          <li><button type="button" class="tombol-garis" data-contoh="jadwal SNBP">jadwal SNBP</button></li>
+        </ul>
+      </div>
+      <p class="jumlah" role="status" id="jumlah-cari"></p>
+      <div id="hasil-cari"></div>
+    </div>
+  </section>
+
+  <!-- Daftar kampus -->
+  <section id="kampus" data-halaman="kampus" data-judul="Kampus" aria-labelledby="j-kampus" hidden>
+    <div class="kepala">
+      <div class="lebar">
+        <h1 id="j-kampus" tabindex="-1"><span data-jumlah="kampus">146</span> perguruan tinggi negeri</h1>
+        <p class="pengantar">Pilih satu kampus untuk melihat fakultas, prodi, kursi, dan peminatnya.</p>
+        <nav class="sub-menu" aria-label="Bagian Kampus" data-sub="kampus"></nav>
+      </div>
+    </div>
+    <div class="lebar">
+      <form class="filter" role="search" aria-label="Cari dan filter kampus" id="filter-kampus">
+        <div class="isian isian-lebar">
+          <label for="cari-kampus">Cari kampus</label>
+          <input type="search" id="cari-kampus" autocomplete="off" aria-describedby="petunjuk-cari-kampus">
+          <p class="petunjuk" id="petunjuk-cari-kampus">Nama, singkatan, atau kota. Contoh: ITS, Semarang.</p>
+        </div>
+        <div class="filter-lain" id="lain-kampus">
+          <div class="isian">
+            <label for="jenis-kampus">Jenis</label>
+            <select id="jenis-kampus"><option value="">Semua jenis</option><option value="0">Akademik</option><option value="1">Vokasi (politeknik)</option><option value="2">PTKIN (UIN)</option></select>
+          </div>
+          <div class="isian">
+            <label for="provinsi-kampus">Provinsi</label>
+            <select id="provinsi-kampus"></select>
+          </div>
+          <div class="isian">
+            <label for="urut-kampus">Urutkan</label>
+            <select id="urut-kampus" data-tetap>
+              <option value="peminat">Peminat terbanyak</option>
+              <option value="kursi">Kursi terbanyak</option>
+              <option value="rerata">Rerata nilai tertinggi</option>
+              <option value="prodi">Prodi terbanyak</option>
+              <option value="nama">Nama A sampai Z</option>
+            </select>
+          </div>
+          <label class="centang"><input type="checkbox" id="disimpan-kampus"> Hanya yang saya simpan</label>
+        </div>
+      </form>
+      <div class="hasil-filter">
+        <p role="status" id="jumlah-kampus">Memuat daftar kampus…</p>
+        <button type="button" class="tombol-garis" id="hapus-filter-kampus" hidden>Hapus semua filter</button>
+      </div>
+      <p class="petunjuk lebar-teks">Tahun data berbeda antarkampus dan tertulis di bawah tiap angka, jadi urutannya perkiraan. Rerata nilai UTBK terakhir diterbitkan untuk 2024. <a href="#panduan-data">Lihat asal datanya</a>.</p>
+      <div class="wadah-tabel" id="tabel-kampus"></div>
+    </div>
+  </section>
+
+  <!-- Semua prodi -->
+  <section id="prodi" data-halaman="prodi" data-menu="kampus" data-judul="Cari prodi" aria-labelledby="j-prodi" hidden>
+    <div class="kepala">
+      <div class="lebar">
+        <h1 id="j-prodi" tabindex="-1">Cari di <span data-jumlah="prodi">5.096</span> prodi</h1>
+        <p class="pengantar">Bandingkan kursi dan peminat prodi yang sama di banyak kampus.</p>
+        <nav class="sub-menu" aria-label="Bagian Kampus" data-sub="kampus"></nav>
+      </div>
+    </div>
+    <div class="lebar">
+      <form class="filter" role="search" aria-label="Cari dan filter prodi" id="filter-prodi">
+        <div class="isian isian-lebar">
+          <label for="cari-prodi">Cari prodi</label>
+          <input type="search" id="cari-prodi" autocomplete="off" aria-describedby="petunjuk-cari-prodi">
+          <p class="petunjuk" id="petunjuk-cari-prodi">Nama prodi, boleh ditambah kampus atau kota. Contoh: akuntansi Undip, keperawatan Malang.</p>
+        </div>
+        <fieldset class="bulatan-grup">
+          <legend>Jalur</legend>
+          <label><input type="radio" name="jalur-prodi" value="snbt" data-tetap checked> UTBK-SNBT</label>
+          <label><input type="radio" name="jalur-prodi" value="snbp" data-tetap> SNBP</label>
+        </fieldset>
+        <div class="filter-lain" id="lain-prodi">
+          <div class="isian">
+            <label for="jenjang-prodi">Jenjang</label>
+            <select id="jenjang-prodi"><option value="">Semua jenjang</option><option>S1</option><option>D4</option><option>D3</option></select>
+          </div>
+          <div class="isian">
+            <label for="jenis-prodi">Jenis kampus</label>
+            <select id="jenis-prodi"><option value="">Semua jenis</option><option value="0">Akademik</option><option value="1">Vokasi (politeknik)</option><option value="2">PTKIN (UIN)</option></select>
+          </div>
+          <div class="isian">
+            <label for="provinsi-prodi">Provinsi</label>
+            <select id="provinsi-prodi"></select>
+          </div>
+          <div class="isian">
+            <label for="urut-prodi">Urutkan</label>
+            <select id="urut-prodi" data-tetap>
+              <option value="peminat">Peminat terbanyak</option>
+              <option value="ketat">Paling ketat</option>
+              <option value="longgar">Paling longgar</option>
+              <option value="kursi">Kursi terbanyak</option>
+              <option value="nama">Nama A sampai Z</option>
+            </select>
+          </div>
+        </div>
+      </form>
+      <div class="hasil-filter">
+        <p role="status" id="jumlah-prodi">Memuat daftar prodi…</p>
+        <button type="button" class="tombol-garis" id="hapus-filter-prodi" hidden>Hapus semua filter</button>
+      </div>
+      <p class="petunjuk lebar-teks">Pilih nama prodi untuk melihat kedua jalurnya. Kursi dan peminat bisa berasal dari tahun yang berbeda, jadi peminat per kursi adalah perkiraan.</p>
+      <div class="wadah-tabel" id="tabel-prodi"></div>
+    </div>
+  </section>
+
+  <!-- Satu kampus, diisi oleh jelajah.js -->
+  <article id="kampus-rinci" data-halaman="kampus-rinci" data-menu="kampus" aria-labelledby="j-kampus-rinci" hidden>
+    <div class="kepala">
+      <div class="lebar">
+        <p class="kembali"><a href="#kampus" data-kembali>Kembali ke daftar kampus</a></p>
+        <h1 id="j-kampus-rinci" tabindex="-1">Kampus</h1>
+        <p class="pengantar" id="ket-kampus"></p>
+      </div>
+    </div>
+    <div class="lebar rincian rincian-kampus">
+      <section class="lembar ringkasan" aria-labelledby="j-ringkasan-kampus">
+        <h2 class="sr" id="j-ringkasan-kampus">Ringkasan</h2>
+        <div id="ringkasan-kampus"></div>
+      </section>
+      <div class="isi-rincian">
+        <div id="catatan-kampus"></div>
+        <section aria-labelledby="kampus-prodi">
+          <h2 id="kampus-prodi" tabindex="-1">Fakultas dan prodi</h2>
+          <div id="muat-prodik"></div>
+          <div id="blok-prodik" hidden>
+            <form class="filter" role="search" aria-label="Cari dan filter prodi di kampus ini" id="filter-prodik">
+              <div class="isian isian-lebar"><label for="cari-prodik">Cari prodi di kampus ini</label><input type="search" id="cari-prodik" autocomplete="off"></div>
+              <fieldset class="bulatan-grup">
+                <legend>Jalur</legend>
+                <label><input type="radio" name="jalur-prodik" value="snbt" data-tetap checked> UTBK-SNBT</label>
+                <label><input type="radio" name="jalur-prodik" value="snbp" data-tetap> SNBP</label>
+              </fieldset>
+              <div class="filter-lain" id="lain-prodik">
+                <div class="isian isian-lebar" id="isian-fak-prodik"><label for="fak-prodik" id="label-fak-prodik">Fakultas</label><select id="fak-prodik"></select></div>
+                <div class="isian"><label for="jenjang-prodik">Jenjang</label><select id="jenjang-prodik"></select></div>
+                <div class="isian"><label for="urut-prodik">Urutkan</label><select id="urut-prodik" data-tetap></select></div>
+              </div>
+            </form>
+            <div class="hasil-filter">
+              <p role="status" id="jumlah-prodik"></p>
+              <button type="button" class="tombol-garis" id="hapus-filter-prodik" hidden>Hapus semua filter</button>
+            </div>
+            <p class="petunjuk">Pilih nama prodi untuk melihat kedua jalurnya dan memasukkannya ke simulasi.</p>
+            <div class="wadah-tabel" id="tabel-prodik"></div>
+          </div>
+        </section>
+        <div id="lanjutan-kampus"></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Jalur mandiri -->
+  <section id="mandiri" data-halaman="mandiri" data-menu="kampus" data-judul="Jalur mandiri" aria-labelledby="j-mandiri" hidden>
+    <div class="kepala">
+      <div class="lebar">
+        <h1 id="j-mandiri" tabindex="-1">Jalur mandiri S1 di <span data-jumlah="mandiri">17</span> PTN</h1>
+        <p class="pengantar" id="intro-mandiri">Jadwal 2026 dipakai sebagai acuan. Jadwal 2027 biasanya keluar Maret sampai Mei.</p>
+        <nav class="sub-menu" aria-label="Bagian Kampus" data-sub="kampus"></nav>
+      </div>
+    </div>
+    <div class="lebar">
+      <form class="filter" role="search" aria-label="Cari dan filter jalur mandiri" id="filter-mandiri">
+        <div class="isian isian-lebar">
+          <label for="cari-mandiri">Cari PTN atau jalur</label>
+          <input type="search" id="cari-mandiri" autocomplete="off" aria-describedby="petunjuk-cari-mandiri">
+          <p class="petunjuk" id="petunjuk-cari-mandiri">Nama PTN, kota, atau cara seleksi. Contoh: Malang, rapor, UTBK.</p>
+        </div>
+        <div class="filter-lain" id="lain-mandiri">
+          <div class="isian">
+            <label for="wilayah-mandiri">Wilayah</label>
+            <select id="wilayah-mandiri"><option value="">Semua wilayah</option></select>
+          </div>
+          <label class="centang"><input type="checkbox" id="disimpan-mandiri"> Hanya yang saya simpan</label>
+        </div>
+      </form>
+      <div class="hasil-filter">
+        <p role="status" id="jumlah-mandiri">Memuat daftar PTN…</p>
+        <button type="button" class="tombol-garis" id="hapus-filter-mandiri" hidden>Hapus semua filter</button>
+      </div>
+      <div id="daftar-mandiri"></div>
+    </div>
+  </section>
+
+  <!-- Beasiswa -->
+  <section id="beasiswa" data-halaman="beasiswa" data-judul="Beasiswa" aria-labelledby="j-beasiswa" hidden>
+    <div class="kepala">
+      <div class="lebar">
+        <h1 id="j-beasiswa" tabindex="-1">Beasiswa S1 dan S2</h1>
+        <p class="pengantar">Dikelompokkan menurut status, lalu diurutkan dari tenggat terdekat.</p>
+      </div>
+    </div>
+    <div class="lebar">
+      <form class="filter" role="search" aria-label="Cari dan filter beasiswa" id="filter-beasiswa">
+        <div class="isian isian-lebar">
+          <label for="cari-beasiswa">Cari beasiswa</label>
+          <input type="search" id="cari-beasiswa" autocomplete="off" aria-describedby="petunjuk-cari-beasiswa">
+          <p class="petunjuk" id="petunjuk-cari-beasiswa">Nama, negara, atau syarat. Contoh: Korea, IELTS, semester 5.</p>
+        </div>
+        <fieldset class="bulatan-grup">
+          <legend>Jenjang</legend>
+          <label><input type="radio" name="jenjang" value="" checked> Semua</label>
+          <label><input type="radio" name="jenjang" value="S1"> S1</label>
+          <label><input type="radio" name="jenjang" value="S2"> S2</label>
+        </fieldset>
+        <div class="filter-lain" id="lain-beasiswa">
+          <div class="isian">
+            <label for="di-beasiswa">Tempat kuliah</label>
+            <select id="di-beasiswa"><option value="">Dalam dan luar negeri</option><option value="dalam">Dalam negeri</option><option value="luar">Luar negeri</option></select>
+          </div>
+          <div class="isian">
+            <label for="status-beasiswa">Status</label>
+            <select id="status-beasiswa">
+              <option value="">Semua status</option>
+              <option value="buka">Sedang buka</option>
+              <option value="akan">Akan buka atau cek tanggal</option>
+              <option value="belum">Belum diumumkan</option>
+              <option value="tutup">Tutup</option>
+            </select>
+          </div>
+          <label class="centang"><input type="checkbox" id="disimpan-beasiswa"> Hanya yang saya simpan</label>
+        </div>
+      </form>
+      <div class="hasil-filter">
+        <p role="status" id="jumlah-beasiswa">Memuat daftar beasiswa…</p>
+        <button type="button" class="tombol-garis" id="hapus-filter-beasiswa" hidden>Hapus semua filter</button>
+      </div>
+      <div id="daftar-beasiswa"></div>
+    </div>
+  </section>
+
+  <!-- Rincian satu beasiswa atau satu jalur mandiri, diisi oleh beasiswa.js -->
+  <article id="rincian" data-halaman="rincian" hidden></article>
+
+  <!-- Simulasi UTBK -->
+  <section id="simulasi" data-halaman="simulasi" data-judul="Simulasi UTBK" aria-labelledby="j-simulasi" hidden>
+    <div class="kepala">
+      <div class="lebar">
+        <h1 id="j-simulasi" tabindex="-1">Simulasi skor UTBK-SNBT</h1>
+        <p class="pengantar">Isi nilai try out, lalu bandingkan dengan sampai 4 prodi. Patokan skornya perkiraan, karena SNPMB dan PTN tidak menerbitkan nilai minimum per prodi.</p>
+        <nav class="sub-menu" aria-label="Bagian Simulasi" data-sub="simulasi"></nav>
+      </div>
+    </div>
+    <div class="lebar">
+      <div class="dua-kolom">
+        <section aria-labelledby="simulasi-nilai">
+          <h2 id="simulasi-nilai" tabindex="-1">Langkah 1: isi nilai subtes</h2>
+          <p>Pakai nilai UTBK atau try out, skala 0 sampai 1000. Subtes yang tidak ada nilainya boleh dikosongkan.</p>
+          <form id="form-nilai" novalidate></form>
+          <div class="aksi">
+            <button type="button" class="tombol-garis" id="isi-contoh">Isi dengan angka contoh</button>
+            <button type="button" class="tombol-garis" id="kosongkan-nilai">Kosongkan nilai</button>
+          </div>
+          <div class="pesan" id="pesan-nilai" role="status"></div>
+        </section>
+        <section class="lembar skor" aria-labelledby="j-skor">
+          <h2 id="j-skor">Skor rata-rata kamu</h2>
+          <div id="skor"></div>
+        </section>
+      </div>
+
+      <section aria-labelledby="simulasi-pilihan">
+        <h2 id="simulasi-pilihan" tabindex="-1">Langkah 2: pilih sampai 4 prodi</h2>
+        <p class="lebar-teks" id="petunjuk-pilih">Ketik nama prodi, boleh ditambah kampusnya, lalu pilih dari daftar. Contoh: akuntansi Undip.</p>
+        <div id="susunan"></div>
+        <ol class="pilihan" id="pilihan"></ol>
+        <details class="rinci">
+          <summary>Ubah batas kategori</summary>
+          <p id="arti-batas"></p>
+          <div class="baris-isian">
+            <div class="isian">
+              <label for="batas-aman">Aman kalau minimal sekian poin di atas patokan</label>
+              <input type="text" inputmode="decimal" id="batas-aman" autocomplete="off" aria-describedby="galat-batas-aman">
+              <p class="galat" id="galat-batas-aman"></p>
+            </div>
+            <div class="isian">
+              <label for="batas-berat">Masih Berat kalau paling jauh sekian poin di bawah patokan</label>
+              <input type="text" inputmode="decimal" id="batas-berat" autocomplete="off" aria-describedby="galat-batas-berat">
+              <p class="galat" id="galat-batas-berat"></p>
+            </div>
+          </div>
+          <p><button type="button" class="tombol-garis" id="batas-awal">Kembalikan ke 25</button></p>
+        </details>
+      </section>
+
+      <section aria-labelledby="simulasi-subtes">
+        <h2 id="simulasi-subtes" tabindex="-1">Langkah 3: lihat subtes yang perlu dikejar</h2>
+        <div class="wadah-tabel" id="tabel-subtes"></div>
+      </section>
+
+      <section aria-labelledby="simulasi-ketentuan">
+        <h2 id="simulasi-ketentuan" tabindex="-1">Jadwal dan aturan UTBK-SNBT 2027</h2>
+        <div class="wadah-tabel" id="jadwal-utbk"></div>
+        <h3 class="jarak-atas">Aturan resmi</h3>
+        <dl class="aturan" id="aturan-utbk"></dl>
+        <p class="petunjuk" id="sumber-aturan-utbk"></p>
+        <div class="wadah-tabel tabel-pendek" id="subtes-resmi"></div>
+        <details class="rinci">
+          <summary>Catatan dari sheet tracker</summary>
+          <dl class="aturan" id="catatan-utbk"></dl>
+          <h3>Sumber catatan</h3>
+          <ul class="sumber" id="sumber-utbk"></ul>
+        </details>
+      </section>
+    </div>
+  </section>
+
+  <!-- Patokan: angka resmi dan perbandingan PTN -->
+  <section id="patokan" data-halaman="patokan" data-menu="simulasi" data-judul="Bandingkan PTN" aria-labelledby="j-patokan" hidden>
+    <div class="kepala">
+      <div class="lebar">
+        <h1 id="j-patokan" tabindex="-1">Bandingkan nilai UTBK antar-PTN</h1>
+        <p class="pengantar">Angka resmi lebih dulu, lalu patokan perkiraan untuk <span data-jumlah="patokan">575</span> pilihan prodi di <span data-jumlah="ptn">10</span> PTN.</p>
+        <nav class="sub-menu" aria-label="Bagian Simulasi" data-sub="simulasi"></nav>
+      </div>
+    </div>
+    <div class="lebar">
+      <section aria-labelledby="patokan-resmi">
+        <h2 id="patokan-resmi" tabindex="-1">Angka resmi nilai UTBK</h2>
+        <div class="dua-kolom">
+          <div class="wadah-tabel" id="tabel-nasional"></div>
+          <div>
+            <fieldset class="bulatan-grup">
+              <legend>Rerata per PTN</legend>
+              <label><input type="radio" name="kelompok-rerata" value="akademik" checked> Akademik</label>
+              <label><input type="radio" name="kelompok-rerata" value="ptkin"> PTKIN</label>
+            </fieldset>
+            <div class="wadah-tabel" id="tabel-rerata"></div>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="j-sebaran">
+        <h2 id="j-sebaran">Sebaran patokan perkiraan dan skor kamu</h2>
+        <p class="lebar-teks">Satu bulatan adalah satu pilihan prodi, dari patokan rendah di kiri ke tinggi di kanan. Semua angkanya perkiraan dari bimbel dan media.</p>
+        <div class="baris-isian banding">
+          <div class="isian">
+            <label for="skor-banding">Skor yang dibandingkan</label>
+            <input type="text" inputmode="decimal" id="skor-banding" autocomplete="off" aria-describedby="petunjuk-banding galat-skor-banding">
+            <p class="galat" id="galat-skor-banding"></p>
+          </div>
+          <div class="isian isian-geser">
+            <label for="geser-banding">Geser untuk mencoba skor lain</label>
+            <input type="range" id="geser-banding" step="1">
+          </div>
+        </div>
+        <p class="petunjuk" id="petunjuk-banding"></p>
+        <div class="wadah-tabel" id="tabel-ptn"></div>
+        <p class="petunjuk lebar-teks">Data ITB per fakultas dan dari sumber lain (Mamikos) yang angkanya cenderung lebih tinggi, jadi perbandingan ITB dengan PTN lain kurang setara.</p>
+      </section>
+
+      <section aria-labelledby="j-teratas">
+        <h2 id="j-teratas">15 pilihan dengan patokan tertinggi</h2>
+        <div class="isian isian-pendek">
+          <label for="ptn-teratas">PTN</label>
+          <select id="ptn-teratas"></select>
+        </div>
+        <div class="wadah-tabel" id="tabel-teratas"></div>
+      </section>
+    </div>
+  </section>
+
+  <!-- Patokan: semua prodi -->
+  <section id="patokan-utbk" data-halaman="patokan-utbk" data-menu="simulasi" data-judul="Semua patokan UTBK" aria-labelledby="j-patokan-utbk" hidden>
+    <div class="kepala">
+      <div class="lebar">
+        <h1 id="j-patokan-utbk" tabindex="-1">Semua patokan skor UTBK</h1>
+        <p class="pengantar"><span data-jumlah="patokan">575</span> pilihan prodi di <span data-jumlah="ptn">10</span> PTN. Semuanya perkiraan dari bimbel dan media, bukan angka resmi.</p>
+        <nav class="sub-menu" aria-label="Bagian Simulasi" data-sub="simulasi"></nav>
+      </div>
+    </div>
+    <div class="lebar">
+      <form class="filter" role="search" aria-label="Cari dan filter patokan UTBK" id="filter-utbk">
+        <div class="isian isian-lebar">
+          <label for="cari-utbk">Cari prodi atau fakultas</label>
+          <input type="search" id="cari-utbk" autocomplete="off" aria-describedby="petunjuk-cari-utbk">
+          <p class="petunjuk" id="petunjuk-cari-utbk">Contoh: Kedokteran, Informatika, Hukum.</p>
+        </div>
+        <div class="filter-lain" id="lain-utbk">
+          <div class="isian isian-lebar">
+            <label for="ptn-utbk">PTN</label>
+            <select id="ptn-utbk"><option value="">Semua PTN</option></select>
+          </div>
+          <div class="isian isian-lebar">
+            <label for="maks-utbk">Patokan paling tinggi</label>
+            <input type="text" inputmode="decimal" id="maks-utbk" autocomplete="off" aria-describedby="petunjuk-maks-utbk galat-maks-utbk">
+            <p class="petunjuk" id="petunjuk-maks-utbk">Isi skormu untuk melihat prodi yang terjangkau.</p>
+            <p class="galat" id="galat-maks-utbk"></p>
+          </div>
+          <div class="isian isian-lebar">
+            <label for="urut-utbk">Urutkan</label>
+            <select id="urut-utbk" data-tetap>
+              <option value="tinggi">Patokan tertinggi</option>
+              <option value="rendah">Patokan terendah</option>
+              <option value="nama">Nama A sampai Z</option>
+              <option value="kursi">Kursi terbanyak</option>
+              <option value="longgar">Persaingan paling longgar</option>
+            </select>
+          </div>
+        </div>
+      </form>
+      <div class="hasil-filter">
+        <p role="status" id="jumlah-utbk">Memuat patokan…</p>
+        <button type="button" class="tombol-garis" id="hapus-filter-utbk" hidden>Hapus semua filter</button>
+      </div>
+      <p class="petunjuk lebar-teks">Keketatan adalah kursi dibanding jumlah peminat. Makin kecil angkanya, makin ketat persaingannya. Pilih nama prodi untuk melihat sumbernya.</p>
+      <div class="wadah-tabel" id="tabel-utbk"></div>
+    </div>
+  </section>
+
+  <!-- SNBP -->
+  <section id="snbp" data-halaman="snbp" data-judul="SNBP" aria-labelledby="j-snbp" hidden>
+    <div class="kepala">
+      <div class="lebar">
+        <h1 id="j-snbp" tabindex="-1">SNBP 2027</h1>
+        <p class="pengantar">Masuk PTN dengan nilai rapor dan prestasi, tanpa tes tertulis. Jadwal dan aturannya bersumber dari SNPMB.</p>
+        <nav class="sub-menu" aria-label="Bagian SNBP" data-sub="snbp"></nav>
+      </div>
+    </div>
+    <div class="lebar">
+      <nav class="daftar-isi" aria-label="Isi halaman SNBP">
+        <ul>
+          <li><a href="#snbp-jadwal">Jadwal</a></li>
+          <li><a href="#snbp-kuota">Cek kuota sekolah</a></li>
+          <li><a href="#snbp-rapor">Bandingkan rapor</a></li>
+          <li><a href="#snbp-aturan">Aturan resmi</a></li>
+        </ul>
+      </nav>
+
+      <section aria-labelledby="snbp-jadwal">
+        <h2 id="snbp-jadwal" tabindex="-1">Jadwal SNBP 2027</h2>
+        <div class="wadah-tabel" id="jadwal-snbp"></div>
+      </section>
+
+      <section aria-labelledby="snbp-kuota">
+        <h2 id="snbp-kuota" tabindex="-1">Cek apakah kamu masuk kuota sekolah</h2>
+        <div class="dua-kolom">
+          <form id="form-kuota" novalidate>
+            <fieldset class="bulatan-grup">
+              <legend>Akreditasi sekolah</legend>
+              <label><input type="radio" name="akreditasi" value="A"> A</label>
+              <label><input type="radio" name="akreditasi" value="B"> B</label>
+              <label><input type="radio" name="akreditasi" value="C"> C dan lainnya</label>
+              <p class="petunjuk">Lihat sertifikat sekolah atau tanya guru BK.</p>
+            </fieldset>
+            <fieldset class="bulatan-grup">
+              <legend>Sekolah mengisi e-Rapor lengkap di <a href="#istilah-pdss">PDSS</a>?</legend>
+              <label><input type="radio" name="erapor" value="Ya"> Ya</label>
+              <label><input type="radio" name="erapor" value="Tidak"> Tidak</label>
+              <p class="petunjuk">Tanya guru BK atau operator sekolah. Kalau ragu, pilih Tidak.</p>
+            </fieldset>
+            <div class="isian">
+              <label for="siswa">Jumlah siswa kelas 12 di sekolahmu</label>
+              <input type="text" inputmode="numeric" id="siswa" autocomplete="off" aria-describedby="petunjuk-siswa galat-siswa">
+              <p class="petunjuk" id="petunjuk-siswa">Seluruh siswa kelas 12, contoh: 300.</p>
+              <p class="galat" id="galat-siswa"></p>
+            </div>
+            <div class="isian">
+              <label for="peringkat">Peringkat rapor kamu di sekolah</label>
+              <input type="text" inputmode="numeric" id="peringkat" autocomplete="off" aria-describedby="petunjuk-peringkat galat-peringkat">
+              <p class="petunjuk" id="petunjuk-peringkat">1 berarti terbaik.</p>
+              <p class="galat" id="galat-peringkat"></p>
+            </div>
+            <fieldset class="bulatan-grup">
+              <legend>Nilai <a href="#istilah-tka">TKA</a> kamu lengkap?</legend>
+              <label><input type="radio" name="tka" value="Ya"> Ya</label>
+              <label><input type="radio" name="tka" value="Tidak"> Tidak</label>
+            </fieldset>
+            <div class="aksi"><button type="button" class="tombol-garis" id="kosongkan-kuota">Kosongkan isian kuota</button></div>
+            <div class="pesan" id="pesan-kuota" role="status"></div>
+          </form>
+          <section class="lembar" aria-labelledby="j-hasil-kuota">
+            <h3 id="j-hasil-kuota">Hasil perkiraan</h3>
+            <div id="hasil-kuota"></div>
+            <p class="petunjuk" id="catatan-kuota"></p>
+          </section>
+        </div>
+      </section>
+
+      <section aria-labelledby="snbp-rapor">
+        <h2 id="snbp-rapor" tabindex="-1">Bandingkan rata-rata rapor</h2>
+        <div class="dua-kolom">
+          <form id="form-rapor" novalidate>
+            <div class="isian">
+              <label for="rapor-nilai">Rata-rata rapor kamu</label>
+              <input type="text" inputmode="decimal" id="rapor-nilai" autocomplete="off" aria-describedby="petunjuk-rapor galat-rapor-nilai">
+              <p class="petunjuk" id="petunjuk-rapor">Skala 0 sampai 100, contoh: 90,5.</p>
+              <p class="galat" id="galat-rapor-nilai"></p>
+            </div>
+            <div class="isian">
+              <label for="rapor-ptn">PTN</label>
+              <select id="rapor-ptn"><option value="">Pilih PTN</option></select>
+            </div>
+            <div class="isian">
+              <label for="rapor-prodi">Prodi</label>
+              <select id="rapor-prodi"></select>
+            </div>
+          </form>
+          <section class="lembar" aria-labelledby="j-hasil-rapor">
+            <h3 id="j-hasil-rapor">Posisi kamu</h3>
+            <div id="hasil-rapor"></div>
+            <p class="lanjut"><a href="#patokan-rapor">Lihat semua patokan rapor</a></p>
+          </section>
+        </div>
+        <p class="petunjuk lebar-teks" id="catatan-rapor"></p>
+      </section>
+
+      <section aria-labelledby="snbp-aturan">
+        <h2 id="snbp-aturan" tabindex="-1">Aturan resmi SNBP 2027</h2>
+        <dl class="aturan" id="aturan-snbp"></dl>
+        <p class="petunjuk" id="sumber-aturan-snbp"></p>
+        <details class="rinci">
+          <summary>Catatan dari sheet tracker</summary>
+          <dl class="aturan" id="catatan-snbp"></dl>
+          <h3>Sumber catatan</h3>
+          <ul class="sumber" id="sumber-snbp"></ul>
+        </details>
+      </section>
+    </div>
+  </section>
+
+  <!-- Patokan rapor -->
+  <section id="patokan-rapor" data-halaman="patokan-rapor" data-menu="snbp" data-judul="Patokan rapor SNBP" aria-labelledby="j-patokan-rapor" hidden>
+    <div class="kepala">
+      <div class="lebar">
+        <h1 id="j-patokan-rapor" tabindex="-1">Patokan rapor SNBP</h1>
+        <p class="pengantar">Perkiraan rata-rata rapor untuk prodi S1 di UGM dan Undip. Bukan angka resmi.</p>
+        <nav class="sub-menu" aria-label="Bagian SNBP" data-sub="snbp"></nav>
+      </div>
+    </div>
+    <div class="lebar">
+      <form class="filter" role="search" aria-label="Cari dan filter patokan rapor" id="filter-rapor">
+        <div class="isian isian-lebar"><label for="cari-rapor">Cari prodi</label><input type="search" id="cari-rapor" autocomplete="off"></div>
+        <div class="filter-lain" id="lain-rapor">
+          <div class="isian"><label for="ptn-rapor">PTN</label><select id="ptn-rapor"><option value="">UGM dan Undip</option></select></div>
+          <div class="isian">
+            <label for="urut-rapor">Urutkan</label>
+            <select id="urut-rapor" data-tetap><option value="nama">Nama A sampai Z</option><option value="tinggi">Patokan tertinggi</option><option value="rendah">Patokan terendah</option></select>
+          </div>
+        </div>
+      </form>
+      <div class="hasil-filter">
+        <p role="status" id="jumlah-rapor">Memuat patokan…</p>
+        <button type="button" class="tombol-garis" id="hapus-filter-rapor" hidden>Hapus semua filter</button>
+      </div>
+      <div class="wadah-tabel" id="tabel-rapor"></div>
+      <p class="petunjuk lebar-teks" id="sumber-tabel-rapor"></p>
+    </div>
+  </section>
+
+  <!-- Berita -->
+  <section id="berita" data-halaman="berita" data-judul="Berita" aria-labelledby="j-berita" hidden>
+    <div class="kepala">
+      <div class="lebar">
+        <h1 id="j-berita" tabindex="-1">Berita TKA, UTBK, SNBP, dan kuliah</h1>
+        <p class="pengantar">Judul dari media, kementerian, dan kampus. Artikelnya dibuka di situs penerbitnya.</p>
+      </div>
+    </div>
+    <div class="lebar">
+      <form class="filter" role="search" aria-label="Cari dan filter berita" id="filter-berita">
+        <div class="isian isian-lebar"><label for="cari-berita">Cari judul berita</label><input type="search" id="cari-berita" autocomplete="off"></div>
+        <div class="isian isian-lebar"><label for="sumber-berita">Sumber</label><select id="sumber-berita"><option value="">Semua sumber</option></select></div>
+        <fieldset class="bulatan-grup baris-penuh">
+          <legend>Topik</legend>
+          <label><input type="radio" name="topik-berita" value="" checked> Semua</label>
+          <label><input type="radio" name="topik-berita" value="tka"> TKA</label>
+          <label><input type="radio" name="topik-berita" value="utbk"> UTBK-SNBT</label>
+          <label><input type="radio" name="topik-berita" value="snbp"> SNBP</label>
+          <label><input type="radio" name="topik-berita" value="beasiswa"> Beasiswa</label>
+          <label><input type="radio" name="topik-berita" value="kuliah"> Kuliah</label>
+        </fieldset>
+      </form>
+      <div class="hasil-filter">
+        <p role="status" id="jumlah-berita">Memuat berita…</p>
+        <button type="button" class="tombol-garis" id="hapus-filter-berita" hidden>Hapus semua filter</button>
+        <button type="button" class="tombol-garis berita-baru" data-berita-baru hidden></button>
+      </div>
+      <p class="petunjuk" id="ket-berita"></p>
+      <div id="daftar-berita"></div>
+      <section class="jarak-besar" aria-labelledby="berita-sumber">
+        <h2 id="berita-sumber" tabindex="-1">Sumber berita</h2>
+        <p class="lebar-teks">Yang ditampilkan hanya judul dan tautan dari umpan RSS yang disediakan penerbitnya. Topiknya dipilih otomatis dari kata di judul.</p>
+        <dl class="aturan" id="daftar-sumber-berita"></dl>
+      </section>
+    </div>
+  </section>
+
+  <!-- Tanya -->
+  <section id="tanya" data-halaman="tanya" data-judul="Tanya" aria-labelledby="j-tanya" hidden>
+    <div class="kepala">
+      <div class="lebar">
+        <h1 id="j-tanya" tabindex="-1">Tanya soal kampus dan beasiswa</h1>
+        <p class="pengantar">Gemini mencari jawabannya di data situs ini, lalu menyebutkan sumbernya. Jawabannya tetap bisa keliru, jadi cek sumbernya untuk keputusan penting.</p>
+      </div>
+    </div>
+    <div class="lebar">
+      <div id="tanya-mati" class="lebar-teks" hidden></div>
+      <div id="blok-tanya" class="tanya" hidden>
+        <div id="contoh-tanya">
+          <h2>Contoh pertanyaan</h2>
+          <ul class="contoh">
+            <li><button type="button" class="tombol-garis" data-contoh="Bandingkan peminat Ilmu Komputer di UI, UGM, dan ITS">Bandingkan peminat Ilmu Komputer di UI, UGM, dan ITS</button></li>
+            <li><button type="button" class="tombol-garis" data-contoh="Beasiswa S1 apa yang masih buka?">Beasiswa S1 apa yang masih buka?</button></li>
+            <li><button type="button" class="tombol-garis" data-contoh="Boleh pilih 3 prodi S1 di UTBK-SNBT 2027?">Boleh pilih 3 prodi S1 di UTBK-SNBT 2027?</button></li>
+            <li><button type="button" class="tombol-garis" data-contoh="Kapan pendaftaran SNBP 2027?">Kapan pendaftaran SNBP 2027?</button></li>
+          </ul>
+        </div>
+        <div id="percakapan" role="log" aria-label="Percakapan"></div>
+        <div role="status"><p class="langkah" id="langkah-tanya" hidden><span class="putar" aria-hidden="true"></span><span id="teks-langkah"></span></p></div>
+        <form id="form-tanya" novalidate>
+          <div class="isian">
+            <label for="pertanyaan">Pertanyaanmu</label>
+            <textarea id="pertanyaan" rows="3" aria-describedby="petunjuk-tanya galat-pertanyaan"></textarea>
+            <p class="galat" id="galat-pertanyaan"></p>
+            <p class="petunjuk" id="petunjuk-tanya">Pertanyaan ini dikirim ke Google untuk diolah Gemini, jadi jangan menulis data pribadi.</p>
+            <p class="petunjuk" id="hitung-huruf"></p>
+          </div>
+          <div class="aksi">
+            <button type="submit" class="tombol" id="kirim-tanya">Kirim pertanyaan</button>
+            <button type="button" class="tombol-garis" id="henti-tanya" hidden>Hentikan</button>
+            <button type="button" class="tombol-garis" id="hapus-percakapan" hidden>Hapus percakapan</button>
+          </div>
+          <div class="pesan" id="pesan-tanya" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Panduan -->
+  <section id="panduan" data-halaman="panduan" data-judul="Panduan" aria-labelledby="j-panduan" hidden>
+    <div class="kepala">
+      <div class="lebar">
+        <h1 id="j-panduan" tabindex="-1">Panduan</h1>
+        <p class="pengantar">Asal datanya, cara pakai, dan hal yang perlu kamu tahu sebelum mengandalkan angka di sini.</p>
+      </div>
+    </div>
+    <div class="lebar">
+      <nav class="daftar-isi" aria-label="Isi halaman panduan">
+        <ul>
+          <li><a href="#panduan-penting">Penting dibaca</a></li>
+          <li><a href="#panduan-data">Dari mana datanya</a></li>
+          <li><a href="#panduan-dokumen">Dokumen resmi</a></li>
+          <li><a href="#panduan-cara">Cara pakai</a></li>
+          <li><a href="#panduan-tanda">Arti tanda</a></li>
+          <li><a href="#panduan-istilah">Istilah</a></li>
+          <li><a href="#panduan-isian">Isian tersimpan</a></li>
+          <li><a href="#panduan-akses">Aksesibilitas</a></li>
+        </ul>
+      </nav>
+
+      <section aria-labelledby="panduan-penting">
+        <h2 id="panduan-penting" tabindex="-1">Penting dibaca</h2>
+        <dl class="aturan" id="penting">
+          <div><dt>Bukan situs resmi</dt><dd>Situs ini tidak dikelola SNPMB, kementerian, kampus, atau pemberi beasiswa mana pun.</dd></div>
+          <div><dt>Catatan penyusun</dt><dd>Kata "saya" di catatan data berarti penyusun sheet, bukan SNPMB, PTN, atau pemberi beasiswa.</dd></div>
+        </dl>
+      </section>
+
+      <section aria-labelledby="panduan-data">
+        <h2 id="panduan-data" tabindex="-1">Dari mana datanya</h2>
+        <div class="lebar-teks" id="cakupan"></div>
+        <div id="status-server"></div>
+        <div class="wadah-tabel" id="tabel-data"></div>
+        <div class="pesan" id="pesan-data" role="status"></div>
+      </section>
+
+      <section aria-labelledby="panduan-dokumen">
+        <h2 id="panduan-dokumen" tabindex="-1">Dokumen resmi SNPMB</h2>
+        <div id="dokumen-resmi"></div>
+      </section>
+
+      <section aria-labelledby="panduan-cara">
+        <h2 id="panduan-cara" tabindex="-1">Cara pakai</h2>
+        <div class="dua-kolom">
+          <div>
+            <h3>Memilih kampus dan prodi</h3>
+            <ol>
+              <li>Buka <a href="#kampus">Kampus</a>, lalu saring menurut provinsi atau jenis.</li>
+              <li>Pilih satu kampus untuk melihat fakultas dan prodinya. Centang Simpan supaya muncul di Beranda.</li>
+              <li>Untuk membandingkan prodi yang sama di banyak kampus, pakai <a href="#prodi">Cari prodi</a>.</li>
+            </ol>
+          </div>
+          <div>
+            <h3>Menghitung skor UTBK</h3>
+            <ol>
+              <li>Buka <a href="#simulasi">Simulasi</a> dan isi nilai tiap subtes seperti urutan di lembar hasil try out. Rata-ratanya dihitung otomatis.</li>
+              <li>Pilih sampai 4 prodi. Susunan pilihannya langsung dicek dengan aturan 2027.</li>
+              <li>Lihat tabel subtes. Yang bertanda "Paling rendah" sebaiknya kamu kejar lebih dulu.</li>
+            </ol>
+          </div>
+          <div>
+            <h3>Mengecek SNBP</h3>
+            <ol>
+              <li>Baca <a href="#snbp-aturan">aturan resmi SNBP</a>.</li>
+              <li>Isi <a href="#snbp-kuota">cek kuota sekolah</a>: akreditasi, jumlah siswa kelas 12, peringkat rapor, dan status nilai TKA.</li>
+              <li>Isi rata-rata rapor, lalu <a href="#snbp-rapor">bandingkan</a> dengan patokan prodi di UGM atau Undip.</li>
+            </ol>
+          </div>
+          <div>
+            <h3>Bertanya ke Gemini</h3>
+            <ol>
+              <li>Buka <a href="#tanya">Tanya</a> dan tulis satu pertanyaan, misalnya tentang satu kampus atau satu beasiswa.</li>
+              <li>Buka sumber datanya di bawah jawaban.</li>
+              <li>Kalau ada peringatan angka, jangan dipakai sebelum kamu cek sendiri.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="panduan-tanda">
+        <h2 id="panduan-tanda" tabindex="-1">Arti tanda</h2>
+        <div class="dua-kolom">
+          <div>
+            <h3>Status pendaftaran</h3>
+            <dl class="tanda" id="arti-status"></dl>
+          </div>
+          <div>
+            <h3>Kategori skor UTBK</h3>
+            <dl class="tanda" id="arti-kategori"></dl>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="panduan-istilah">
+        <h2 id="panduan-istilah" tabindex="-1">Istilah</h2>
+        <dl class="aturan" id="istilah"></dl>
+      </section>
+
+      <section aria-labelledby="panduan-isian">
+        <h2 id="panduan-isian" tabindex="-1">Isian tersimpan</h2>
+        <p class="lebar-teks" id="info-simpan"></p>
+        <p><button type="button" class="tombol-garis" id="hapus-semua">Hapus semua isian dan simpanan</button></p>
+        <div class="pesan" id="pesan-hapus" role="status"></div>
+      </section>
+
+      <section aria-labelledby="panduan-akses">
+        <h2 id="panduan-akses" tabindex="-1">Aksesibilitas</h2>
+        <div class="lebar-teks">
+          <p>Web ini dirancang mengikuti WCAG 2.2 tingkat AA dan panduan <a href="https://design.inadigital.go.id/">INA Digital Design System</a>.</p>
+          <ul>
+            <li>Semua bisa dipakai dengan keyboard: Tab untuk pindah, Enter atau Spasi untuk memilih, Esc untuk menutup menu dan daftar pilihan.</li>
+            <li>Status dan kategori selalu ditulis dengan teks dan bentuk, tidak hanya warna.</li>
+            <li>Grafik selalu didampingi tabel atau teks dengan angka yang sama.</li>
+            <li>Tampilan tetap utuh saat diperbesar sampai 400%, serta mengikuti mode gelap, kontras tinggi, dan pengaturan kurangi gerakan di perangkatmu.</li>
+          </ul>
+          <p>Per 27 Desember 2026, web ini baru diuji dengan alat otomatis (axe-core, hitungan kontras, dan penelusuran keyboard di Chrome). Uji dengan pembaca layar sungguhan dan bersama penyandang disabilitas belum dilakukan.</p>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <!-- Alamat tidak dikenal -->
+  <section id="tidak-ketemu" data-halaman="tidak-ketemu" data-judul="Halaman tidak ditemukan" aria-labelledby="j-tidak-ketemu" hidden>
+    <div class="kepala">
+      <div class="lebar">
+        <h1 id="j-tidak-ketemu" tabindex="-1">Halaman tidak ditemukan</h1>
+        <p class="pengantar">Alamatnya mungkin salah ketik, atau programnya sudah berganti nama setelah data diperbarui.</p>
+      </div>
+    </div>
+    <div class="lebar">
+      <p>Coba <a href="#cari">cari di seluruh situs</a>, lihat <a href="#beasiswa">daftar beasiswa</a> atau <a href="#kampus">daftar kampus</a>, atau kembali ke <a href="#beranda">beranda</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="bawah">
+  <div class="lebar">
+    <div>
+      <p><strong>Bukan situs resmi SNPMB, kementerian, atau kampus.</strong></p>
+      <p id="umur-data"></p>
+      <p>Jadwal dan syarat bisa berubah, jadi buka situs resminya sebelum mendaftar.</p>
+    </div>
+    <ul class="tautan-bawah">
+      <li><a href="#panduan-data">Dari mana datanya</a></li>
+      <li><a href="#panduan-tanda">Arti tanda</a></li>
+      <li><a href="#panduan-istilah">Istilah</a></li>
+      <li><a href="#panduan-akses">Aksesibilitas</a></li>
+      <li><a href="#isi" id="ke-atas">Kembali ke atas</a></li>
+    </ul>
+    <div class="isian">
+      <label for="tampilan">Tampilan</label>
+      <select id="tampilan">
+        <option value="auto">Ikuti perangkat</option>
+        <option value="light">Terang</option>
+        <option value="dark">Gelap</option>
+      </select>
+    </div>
+  </div>
+</footer>
+
+<div class="sr" id="pengumuman" role="status"></div>
+
+<script src="data.js"></script>
+<script src="kampus.js"></script>
+<script src="hidup.js"></script>
+<script src="hitung.js"></script>
+<script src="alat.js"></script>
+<script src="beranda.js"></script>
+<script src="beasiswa.js"></script>
+<script src="jelajah.js"></script>
+<script src="simulasi.js"></script>
+<script src="snbp.js"></script>
+<script src="patokan.js"></script>
+<script src="berita.js"></script>
+<script src="tanya.js"></script>
+<script src="panduan.js"></script>
+<script src="aplikasi.js"></script>
+</body>
+</html>

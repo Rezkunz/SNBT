@@ -1,0 +1,129 @@
+{
+ "jadwal": {
+  "url": "https://snpmb.id/jadwal-penting",
+  "diambil": "2026-12-27T22:41:11+07:00",
+  "butir": [
+   {
+    "jalur": "SNBP 2027",
+    "nama": "Pengumuman Kuota Sekolah",
+    "akhir": "2026-12-29"
+   },
+   {
+    "jalur": "SNBP 2027",
+    "nama": "Sanggah",
+    "akhir": "2027-01-15",
+    "mulai": "2026-12-29"
+   },
+   {
+    "jalur": "SNBP 2027",
+    "nama": "Registrasi Akun SNPMB Sekolah",
+    "akhir": "2027-01-22",
+    "mulai": "2027-01-04"
+   },
+   {
+    "jalur": "SNBP 2027",
+    "nama": "Pengisian PDSS oleh Sekolah",
+    "akhir": "2027-02-01",
+    "mulai": "2027-01-04"
+   },
+   {
+    "jalur": "SNBP 2027",
+    "nama": "Registrasi Akun SNPMB Siswa",
+    "akhir": "2027-02-16",
+    "mulai": "2027-01-13"
+   },
+   {
+    "jalur": "SNBP 2027",
+    "nama": "Pendaftaran SNBP",
+    "akhir": "2027-02-16",
+    "mulai": "2027-02-02"
+   },
+   {
+    "jalur": "SNBP 2027",
+    "nama": "Pengumuman Hasil SNBP",
+    "akhir": "2027-03-30"
+   },
+   {
+    "jalur": "SNBP 2027",
+    "nama": "Unduh Kartu Peserta SNBP",
+    "akhir": "2027-04-30",
+    "mulai": "2027-02-02"
+   },
+   {
+    "jalur": "UTBK-SNBT 2027",
+    "nama": "Registrasi Akun SNPMB Siswa",
+    "akhir": "2027-04-05",
+    "mulai": "2027-01-13"
+   },
+   {
+    "jalur": "UTBK-SNBT 2027",
+    "nama": "Pendaftaran UTBK-SNBT",
+    "akhir": "2027-04-05",
+    "mulai": "2027-03-29"
+   },
+   {
+    "jalur": "UTBK-SNBT 2027",
+    "nama": "Pembayaran Biaya UTBK",
+    "akhir": "2027-04-06",
+    "mulai": "2027-03-29"
+   },
+   {
+    "jalur": "UTBK-SNBT 2027",
+    "nama": "Unduh Kartu Peserta UTBK-SNBT",
+    "akhir": "2027-04-14",
+    "mulai": "2027-04-11"
+   },
+   {
+    "jalur": "UTBK-SNBT 2027",
+    "nama": "Pelaksanaan UTBK",
+    "akhir": "2027-04-29",
+    "mulai": "2027-04-20"
+   },
+   {
+    "jalur": "UTBK-SNBT 2027",
+    "nama": "Sanggah Keikutsertaan UTBK",
+    "akhir": "2027-05-11",
+    "mulai": "2027-05-07"
+   },
+   {
+    "jalur": "UTBK-SNBT 2027",
+    "nama": "Pengumuman Hasil SNBT",
+    "akhir": "2027-06-01"
+   },
+   {
+    "jalur": "UTBK-SNBT 2027",
+    "nama": "Unduh Sertifikat UTBK",
+    "akhir": "2027-07-23",
+    "mulai": "2027-06-01"
+   }
+  ],
+  "berubah": []
+ },
+ "unduhan": {
+  "url": "https://snpmb.id/unduhan",
+  "diambil": "2026-12-27T22:41:11+07:00",
+  "butir": [
+   {
+    "judul": "Paparan Informasi Peluncuran SNPMB Tahun 2027",
+    "url": "https://files.snpmb.id/web2027/Informasi%20SNPMB%202027.pdf",
+    "bagian": "Umum",
+    "baru": true,
+    "sejak": "2026-12-27"
+   },
+   {
+    "judul": "Siaran Pers Peluncuran SNPMB Tahun 2027",
+    "url": "https://files.snpmb.id/web2027/Sipers%20Peluncuran%20SNPMB%20Tahun%202027.pdf",
+    "bagian": "Umum",
+    "baru": true,
+    "sejak": "2026-12-27"
+   },
+   {
+    "judul": "Kebijakan Pendaftaran KIP Kuliah 2027",
+    "url": "https://files.snpmb.id/web2027/Kebijakan%20Pendaftaran%20KIP%20Kuliah%202027.pdf",
+    "bagian": "Umum",
+    "baru": true,
+    "sejak": "2026-12-27"
+   }
+  ]
+ }
+}
