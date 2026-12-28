@@ -1,21 +1,21 @@
 {
  "berita": {
-  "dicoba": "2026-12-28T15:05:07+07:00",
+  "dicoba": "2026-12-29T01:59:15+07:00",
   "ok": true,
-  "pesan": "127 berita dari 16 sumber. Tidak terbaca: LLDikti Wilayah III, Unpad.",
-  "berhasil": "2026-12-28T15:05:13+07:00"
+  "pesan": "137 berita dari 16 sumber. Tidak terbaca: LLDikti Wilayah III, Unpad.",
+  "berhasil": "2026-12-29T01:59:28+07:00"
  },
  "resmi": {
-  "dicoba": "2026-12-28T15:05:13+07:00",
+  "dicoba": "2026-12-29T01:59:28+07:00",
   "ok": true,
   "pesan": "Tidak ada perubahan.",
-  "berhasil": "2026-12-28T15:05:15+07:00"
+  "berhasil": "2026-12-29T01:59:30+07:00"
  },
  "snpmb": {
-  "dicoba": "2026-12-28T00:08:41+07:00",
+  "dicoba": "2026-12-29T01:59:30+07:00",
   "ok": true,
   "pesan": "Halaman kursi SNPMB sedang ditutup atau menolak dibaca otomatis (situsnya menjawab kode 403). Belum ada salinan arsip yang lebih baru, jadi data terakhir tetap dipakai.",
-  "berhasil": "2026-12-28T00:08:54+07:00"
+  "berhasil": "2026-12-29T01:59:38+07:00"
  },
  "fakultas": {
   "dicoba": "2026-12-28T00:09:30+07:00",
@@ -24,15 +24,15 @@
   "berhasil": "2026-12-28T00:09:34+07:00"
  },
  "lembar": {
-  "dicoba": "2026-12-28T15:05:15+07:00",
+  "dicoba": "2026-12-29T01:59:30+07:00",
   "ok": true,
   "pesan": "34 beasiswa, 17 jalur mandiri, 575 patokan skor (562 tersambung ke daftar prodi resmi). Isinya sama dengan sebelumnya. 2 hal perlu diperiksa: Link di sheet sudah mati, web memakai alamat baru: NTU Singapore - ASEAN Undergraduate Scholarship: https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/asean-undergraduate-scholarship; Link di sheet sudah mati, web memakai alamat baru: Institut Teknologi Bandung (ITB) - Seleksi Siswa Unggul (SSU): https://admission.itb.ac.id/sarjana/ssu",
-  "berhasil": "2026-12-28T15:05:15+07:00"
+  "berhasil": "2026-12-29T01:59:30+07:00"
  },
  "pantau": {
-  "dicoba": "2026-12-28T00:08:54+07:00",
+  "dicoba": "2026-12-29T01:59:38+07:00",
   "ok": true,
-  "pesan": "33 dari 44 halaman bisa dibuka, 21 memuat tanggal yang bisa dibaca mesin. 1 halaman memuat tanggal baru sejak sheet terakhir dicek.",
-  "berhasil": "2026-12-28T00:09:30+07:00"
+  "pesan": "36 dari 44 halaman bisa dibuka, 22 memuat tanggal yang bisa dibaca mesin. 2 halaman memuat tanggal baru sejak sheet terakhir dicek.",
+  "berhasil": "2026-12-29T02:00:10+07:00"
  }
 }

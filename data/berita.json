@@ -1,99 +1,99 @@
 {
- "diambil": "2026-12-28T15:05:07+07:00",
- "dicoba": "2026-12-28T15:05:07+07:00",
+ "diambil": "2026-12-29T01:59:15+07:00",
+ "dicoba": "2026-12-29T01:59:15+07:00",
  "status": {
   "detik": {
-   "coba": "2026-12-28T15:05:07+07:00",
+   "coba": "2026-12-29T01:59:15+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T15:05:07+07:00",
-   "jumlah": 38,
+   "diambil": "2026-12-29T01:59:15+07:00",
+   "jumlah": 33,
    "etag": "",
    "ubah": ""
   },
   "cnn": {
-   "coba": "2026-12-28T15:05:07+07:00",
+   "coba": "2026-12-29T01:59:15+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T15:05:07+07:00",
+   "diambil": "2026-12-29T01:59:15+07:00",
    "jumlah": 14,
    "etag": "",
-   "ubah": "Mon, 28 Dec 2026 08:05:08 GMT"
+   "ubah": "Mon, 28 Dec 2026 18:59:16 GMT"
   },
   "sindo": {
-   "coba": "2026-12-28T15:05:07+07:00",
+   "coba": "2026-12-29T01:59:15+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T15:05:07+07:00",
-   "jumlah": 14,
+   "diambil": "2026-12-29T01:59:15+07:00",
+   "jumlah": 15,
    "etag": "",
-   "ubah": "Mon, 28 Dec 2026 08:03:54 GMT"
+   "ubah": "Mon, 28 Dec 2026 18:57:50 GMT"
   },
   "antara": {
-   "coba": "2026-12-28T15:05:07+07:00",
+   "coba": "2026-12-29T01:59:15+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T15:05:07+07:00",
+   "diambil": "2026-12-29T01:59:15+07:00",
    "jumlah": 4,
-   "etag": "W/\"6b321831-7ae7\"",
-   "ubah": "Mon, 28 Dec 2026 08:05:05 GMT"
+   "etag": "W/\"6b32b179-7ae7\"",
+   "ubah": "Mon, 28 Dec 2026 18:59:05 GMT"
   },
   "republika": {
-   "coba": "2026-12-28T15:05:07+07:00",
+   "coba": "2026-12-29T01:59:15+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T15:05:07+07:00",
+   "diambil": "2026-12-29T01:59:15+07:00",
    "jumlah": 4,
    "etag": "",
    "ubah": ""
   },
   "okezone": {
-   "coba": "2026-12-28T15:05:07+07:00",
+   "coba": "2026-12-29T01:59:15+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T15:05:07+07:00",
+   "diambil": "2026-12-29T01:59:15+07:00",
    "jumlah": 19,
    "etag": "",
    "ubah": ""
   },
   "medcom": {
-   "coba": "2026-12-28T15:05:07+07:00",
+   "coba": "2026-12-29T01:59:15+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T15:05:07+07:00",
-   "jumlah": 14,
+   "diambil": "2026-12-29T01:59:15+07:00",
+   "jumlah": 13,
    "etag": "",
-   "ubah": "Mon, 28 Dec 2026 08:03:11 GMT"
+   "ubah": "Mon, 28 Dec 2026 18:57:21 GMT"
   },
   "conversation": {
-   "coba": "2026-12-28T15:05:07+07:00",
+   "coba": "2026-12-29T01:59:15+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T15:05:07+07:00",
+   "diambil": "2026-12-29T01:59:15+07:00",
    "jumlah": 1,
    "etag": "",
    "ubah": ""
   },
   "puslapdik": {
-   "coba": "2026-12-28T15:05:07+07:00",
+   "coba": "2026-12-29T01:59:15+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T15:05:07+07:00",
+   "diambil": "2026-12-29T01:59:15+07:00",
    "jumlah": 1,
-   "etag": "\"ce91cd5461fadf02ad91f03e9545350e-gzip\"",
-   "ubah": "Mon, 21 Dec 2026 04:48:07 GMT"
+   "etag": "\"fd5972efd5103256a59eefc224a46a20-gzip\"",
+   "ubah": "Mon, 28 Dec 2026 09:19:02 GMT"
   },
   "lldikti2": {
-   "coba": "2026-12-28T15:05:07+07:00",
+   "coba": "2026-12-29T01:59:15+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T15:05:07+07:00",
+   "diambil": "2026-12-29T01:59:15+07:00",
    "jumlah": 2,
    "etag": "\"a8c1b27d03c1bea70eeaf679b2e4e6ab-gzip\"",
    "ubah": "Sun, 27 Dec 2026 08:14:01 GMT"
   },
   "lldikti3": {
-   "coba": "2026-12-28T15:05:07+07:00",
+   "coba": "2026-12-29T01:59:15+07:00",
    "ok": false,
    "salah": "situsnya menjawab kode 403",
    "diambil": "2026-12-27T22:41:11+07:00",
@@ -102,25 +102,25 @@
    "ubah": ""
   },
   "lldikti4": {
-   "coba": "2026-12-28T15:05:07+07:00",
+   "coba": "2026-12-29T01:59:15+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T15:05:07+07:00",
+   "diambil": "2026-12-29T01:59:15+07:00",
    "jumlah": 3,
    "etag": "\"2e48da9f14479c92ef150791022f3d07\"",
    "ubah": "Mon, 21 Dec 2026 08:06:42 GMT"
   },
   "ugm": {
-   "coba": "2026-12-28T15:05:07+07:00",
+   "coba": "2026-12-29T01:59:15+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T15:05:07+07:00",
+   "diambil": "2026-12-29T01:59:15+07:00",
    "jumlah": 0,
-   "etag": "\"8dd57cc8413e790a4f8d98dd93d317ab\"",
-   "ubah": "Mon, 28 Dec 2026 07:49:19 GMT"
+   "etag": "\"2d50098ebfa8c1bef40444f29de812d6\"",
+   "ubah": "Mon, 28 Dec 2026 08:46:35 GMT"
   },
   "unpad": {
-   "coba": "2026-12-28T15:05:07+07:00",
+   "coba": "2026-12-29T01:59:15+07:00",
    "ok": false,
    "salah": "situsnya menjawab kode 403",
    "diambil": "2026-12-27T22:41:11+07:00",
@@ -129,43 +129,145 @@
    "ubah": "Sat, 26 Dec 2026 06:38:38 GMT"
   },
   "ub": {
-   "coba": "2026-12-28T15:05:07+07:00",
+   "coba": "2026-12-29T01:59:15+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T15:05:07+07:00",
+   "diambil": "2026-12-29T01:59:15+07:00",
    "jumlah": 1,
-   "etag": "\"34f072cecf4e6f7954b6361eabebacad-gzip\"",
-   "ubah": "Mon, 28 Dec 2026 03:39:07 GMT"
+   "etag": "\"1e9de20a44269a949655397a8bb6c8ad-gzip\"",
+   "ubah": "Mon, 28 Dec 2026 09:04:36 GMT"
   },
   "undip": {
-   "coba": "2026-12-28T15:05:07+07:00",
+   "coba": "2026-12-29T01:59:15+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T15:05:07+07:00",
+   "diambil": "2026-12-29T01:59:15+07:00",
    "jumlah": 0,
    "etag": "\"e7ca41ba149c97de4d739c615e350050\"",
    "ubah": "Wed, 23 Dec 2026 04:10:07 GMT"
   },
   "uns": {
-   "coba": "2026-12-28T15:05:07+07:00",
+   "coba": "2026-12-29T01:59:15+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T15:05:07+07:00",
+   "diambil": "2026-12-29T01:59:15+07:00",
    "jumlah": 0,
-   "etag": "\"0d4a04c1d16dd8d6c4bedb7cffa70d68-gzip\"",
-   "ubah": "Mon, 28 Dec 2026 04:56:55 GMT"
+   "etag": "\"e674879286c38d538a09c358e7bf439c-gzip\"",
+   "ubah": "Mon, 28 Dec 2026 14:08:26 GMT"
   },
   "unhas": {
-   "coba": "2026-12-28T15:05:07+07:00",
+   "coba": "2026-12-29T01:59:15+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T15:05:07+07:00",
+   "diambil": "2026-12-29T01:59:15+07:00",
    "jumlah": 0,
    "etag": "W/\"4f73da981ea318fea5c44aab3e4d07ae\"",
    "ubah": "Thu, 24 Dec 2026 08:05:17 GMT"
   }
  },
  "butir": [
+  {
+   "judul": "Ini Prospek Karier Program Studi Informatika Terakreditasi Unggul di Universitas Nusa Mandiri",
+   "url": "https://news.republika.co.id/berita/tqrff9490/ini-prospek-karier-program-studi-informatika-terakreditasi-unggul-di-universitas-nusa-mandiri",
+   "sumber": "republika",
+   "waktu": "2026-12-28T21:40:21+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Kemdiktisaintek Buka Opsi Merger Perguruan Tinggi, Sediakan Fasilitas",
+   "url": "https://www.detik.com/edu/detikpedia/d-8817253/kemdiktisaintek-buka-opsi-merger-perguruan-tinggi-sediakan-fasilitas",
+   "sumber": "detik",
+   "waktu": "2026-12-28T20:00:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Kuliah Gratis Dicetuskan Prabowo, 3 Skema Disodorkan Kemdiktisaintek",
+   "url": "https://www.detik.com/edu/perguruan-tinggi/d-8817115/kuliah-gratis-dicetuskan-prabowo-3-skema-disodorkan-kemdiktisaintek",
+   "sumber": "detik",
+   "waktu": "2026-12-28T18:30:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Dirjen Dikti: Penggabungan Prodi Bukan Wajib, Ini 4 Manfaatnya bagi Kampus",
+   "url": "https://www.medcom.id/pendidikan/news-pendidikan/VNxAYL1b-dirjen-dikti-penggabungan-prodi-bukan-wajib-ini-4-manfaatnya-bagi-kampus",
+   "sumber": "medcom",
+   "waktu": "2026-12-28T17:11:45+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Kuota Sekolah SNBP 2027 Diumumkan Besok, Simak Ketentuannya",
+   "url": "https://edukasi.sindonews.com/read/1787975/211/kuota-sekolah-snbp-2027-diumumkan-besok-simak-ketentuannya-1798449142",
+   "sumber": "sindo",
+   "waktu": "2026-12-28T17:07:05+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "snbp"
+   ]
+  },
+  {
+   "judul": "Aturan Penggabungan Prodi: Nasib Akreditasi, Izin, dan SKS Mahasiswa",
+   "url": "https://www.medcom.id/pendidikan/news-pendidikan/Rkj1xn9b-aturan-penggabungan-prodi-nasib-akreditasi-izin-dan-sks-mahasiswa",
+   "sumber": "medcom",
+   "waktu": "2026-12-28T15:59:36+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "REBUTAN KURSI! INI 10 PTN VOKASI PALING DIBURU, INCARANMU MASUK?",
+   "url": "https://video.medcom.id/medcom-hiburan/0kpqj1qK-rebutan-kursi-ini-10-ptn-vokasi-paling-diburu-incaranmu-masuk",
+   "sumber": "medcom",
+   "waktu": "2026-12-28T15:56:09+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Kuota Sekolah SNBP 2027 Diumumkan 29 Desember Pukul 15.00, Begini Cara Cek",
+   "url": "https://www.medcom.id/pendidikan/news-pendidikan/8N0Xn9wN-kuota-sekolah-snbp-2027-diumumkan-29-desember-pukul-15-00-begini-cara-cek",
+   "sumber": "medcom",
+   "waktu": "2026-12-28T15:15:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "snbp"
+   ]
+  },
+  {
+   "judul": "8 PTN yang Punya Jurusan AI, Bisa Jadi Pilihan SNBP dan SNBT 2027",
+   "url": "https://edukasi.sindonews.com/read/1787937/211/8-ptn-yang-punya-jurusan-ai-bisa-jadi-pilihan-snbp-dan-snbt-2027-1798445549",
+   "sumber": "sindo",
+   "waktu": "2026-12-28T15:07:17+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "utbk",
+    "snbp",
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Ditjen Dikti Siapkan 2 Skema Penggabungan Prodi, Cek Mekanismenya!",
+   "url": "https://www.medcom.id/pendidikan/news-pendidikan/dN6y19rK-ditjen-dikti-siapkan-2-skema-penggabungan-prodi-cek-mekanismenya",
+   "sumber": "medcom",
+   "waktu": "2026-12-28T14:54:44+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "kuliah"
+   ]
+  },
   {
    "judul": "Ramai Ranking Sekolah Berdasarkan Nilai TKA 2026, Kemendikdasmen: Hoax",
    "url": "https://www.detik.com/edu/sekolah/d-8816682/ramai-ranking-sekolah-berdasarkan-nilai-tka-2026-kemendikdasmen-hoax",
