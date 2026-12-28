@@ -1,99 +1,99 @@
 {
- "diambil": "2026-12-28T03:42:10+07:00",
- "dicoba": "2026-12-28T03:42:10+07:00",
+ "diambil": "2026-12-28T08:03:43+07:00",
+ "dicoba": "2026-12-28T08:03:43+07:00",
  "status": {
   "detik": {
-   "coba": "2026-12-28T03:42:10+07:00",
+   "coba": "2026-12-28T08:03:43+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T03:42:10+07:00",
-   "jumlah": 36,
+   "diambil": "2026-12-28T08:03:43+07:00",
+   "jumlah": 37,
    "etag": "",
    "ubah": ""
   },
   "cnn": {
-   "coba": "2026-12-28T03:42:10+07:00",
+   "coba": "2026-12-28T08:03:43+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T03:42:10+07:00",
+   "diambil": "2026-12-28T08:03:43+07:00",
    "jumlah": 13,
    "etag": "",
-   "ubah": "Sun, 27 Dec 2026 20:42:11 GMT"
+   "ubah": "Mon, 28 Dec 2026 01:03:43 GMT"
   },
   "sindo": {
-   "coba": "2026-12-28T03:42:10+07:00",
+   "coba": "2026-12-28T08:03:43+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T03:42:10+07:00",
+   "diambil": "2026-12-28T08:03:43+07:00",
    "jumlah": 15,
    "etag": "",
-   "ubah": "Sun, 27 Dec 2026 20:32:58 GMT"
+   "ubah": "Mon, 28 Dec 2026 01:03:08 GMT"
   },
   "antara": {
-   "coba": "2026-12-28T03:42:10+07:00",
+   "coba": "2026-12-28T08:03:43+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T03:42:10+07:00",
-   "jumlah": 2,
-   "etag": "W/\"6b3177e2-7a03\"",
-   "ubah": "Sun, 27 Dec 2026 20:41:06 GMT"
+   "diambil": "2026-12-28T08:03:43+07:00",
+   "jumlah": 3,
+   "etag": "W/\"6b31b549-7ae6\"",
+   "ubah": "Mon, 28 Dec 2026 01:03:05 GMT"
   },
   "republika": {
-   "coba": "2026-12-28T03:42:10+07:00",
+   "coba": "2026-12-28T08:03:43+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T03:42:10+07:00",
+   "diambil": "2026-12-28T08:03:43+07:00",
    "jumlah": 6,
    "etag": "",
    "ubah": ""
   },
   "okezone": {
-   "coba": "2026-12-28T03:42:10+07:00",
+   "coba": "2026-12-28T08:03:43+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T03:42:10+07:00",
+   "diambil": "2026-12-28T08:03:43+07:00",
    "jumlah": 19,
    "etag": "",
    "ubah": ""
   },
   "medcom": {
-   "coba": "2026-12-28T03:42:10+07:00",
+   "coba": "2026-12-28T08:03:43+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T03:42:10+07:00",
-   "jumlah": 15,
+   "diambil": "2026-12-28T08:03:43+07:00",
+   "jumlah": 14,
    "etag": "",
-   "ubah": "Sun, 27 Dec 2026 20:40:15 GMT"
+   "ubah": "Mon, 28 Dec 2026 01:01:47 GMT"
   },
   "conversation": {
-   "coba": "2026-12-28T03:42:10+07:00",
+   "coba": "2026-12-28T08:03:43+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T03:42:10+07:00",
+   "diambil": "2026-12-28T08:03:43+07:00",
    "jumlah": 1,
    "etag": "",
    "ubah": ""
   },
   "puslapdik": {
-   "coba": "2026-12-28T03:42:10+07:00",
+   "coba": "2026-12-28T08:03:43+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T03:42:10+07:00",
+   "diambil": "2026-12-28T08:03:43+07:00",
    "jumlah": 1,
    "etag": "\"ce91cd5461fadf02ad91f03e9545350e-gzip\"",
    "ubah": "Mon, 21 Dec 2026 04:48:07 GMT"
   },
   "lldikti2": {
-   "coba": "2026-12-28T03:42:10+07:00",
+   "coba": "2026-12-28T08:03:43+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T03:42:10+07:00",
+   "diambil": "2026-12-28T08:03:43+07:00",
    "jumlah": 2,
    "etag": "\"a8c1b27d03c1bea70eeaf679b2e4e6ab-gzip\"",
    "ubah": "Sun, 27 Dec 2026 08:14:01 GMT"
   },
   "lldikti3": {
-   "coba": "2026-12-28T03:42:10+07:00",
+   "coba": "2026-12-28T08:03:43+07:00",
    "ok": false,
    "salah": "situsnya menjawab kode 403",
    "diambil": "2026-12-27T22:41:11+07:00",
@@ -102,25 +102,25 @@
    "ubah": ""
   },
   "lldikti4": {
-   "coba": "2026-12-28T03:42:10+07:00",
+   "coba": "2026-12-28T08:03:43+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T03:42:10+07:00",
+   "diambil": "2026-12-28T08:03:43+07:00",
    "jumlah": 3,
    "etag": "\"2e48da9f14479c92ef150791022f3d07\"",
    "ubah": "Mon, 21 Dec 2026 08:06:42 GMT"
   },
   "ugm": {
-   "coba": "2026-12-28T03:42:10+07:00",
+   "coba": "2026-12-28T08:03:43+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T03:42:10+07:00",
+   "diambil": "2026-12-28T08:03:43+07:00",
    "jumlah": 0,
-   "etag": "\"d6ab00af49bfbe9c40fb41ab8ff0a9f9\"",
-   "ubah": "Sun, 27 Dec 2026 07:43:22 GMT"
+   "etag": "\"d45570777394a3531e45aaf8c472ecbb\"",
+   "ubah": "Mon, 28 Dec 2026 01:01:38 GMT"
   },
   "unpad": {
-   "coba": "2026-12-28T03:42:10+07:00",
+   "coba": "2026-12-28T08:03:43+07:00",
    "ok": false,
    "salah": "situsnya menjawab kode 403",
    "diambil": "2026-12-27T22:41:11+07:00",
@@ -129,43 +129,74 @@
    "ubah": "Sat, 26 Dec 2026 06:38:38 GMT"
   },
   "ub": {
-   "coba": "2026-12-28T03:42:10+07:00",
+   "coba": "2026-12-28T08:03:43+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T03:42:10+07:00",
+   "diambil": "2026-12-28T08:03:43+07:00",
    "jumlah": 1,
    "etag": "\"3602686f7529a5c74bf63435ecc8bc44-gzip\"",
    "ubah": "Fri, 25 Dec 2026 14:51:29 GMT"
   },
   "undip": {
-   "coba": "2026-12-28T03:42:10+07:00",
+   "coba": "2026-12-28T08:03:43+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T03:42:10+07:00",
+   "diambil": "2026-12-28T08:03:43+07:00",
    "jumlah": 0,
    "etag": "\"e7ca41ba149c97de4d739c615e350050\"",
    "ubah": "Wed, 23 Dec 2026 04:10:07 GMT"
   },
   "uns": {
-   "coba": "2026-12-28T03:42:10+07:00",
+   "coba": "2026-12-28T08:03:43+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T03:42:10+07:00",
+   "diambil": "2026-12-28T08:03:43+07:00",
    "jumlah": 0,
    "etag": "\"a4e5c221c5760e92a356ac161cfc49b8-gzip\"",
    "ubah": "Fri, 25 Dec 2026 09:42:10 GMT"
   },
   "unhas": {
-   "coba": "2026-12-28T03:42:10+07:00",
+   "coba": "2026-12-28T08:03:43+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-28T03:42:10+07:00",
+   "diambil": "2026-12-28T08:03:43+07:00",
    "jumlah": 0,
    "etag": "W/\"4f73da981ea318fea5c44aab3e4d07ae\"",
    "ubah": "Thu, 24 Dec 2026 08:05:17 GMT"
   }
  },
  "butir": [
+  {
+   "judul": "Beasiswa Pemerintah Brunei Diploma-S1-S2 Dibuka, Ada Uang Saku-Asrama",
+   "url": "https://www.detik.com/edu/beasiswa/d-8815812/beasiswa-pemerintah-brunei-diploma-s1-s2-dibuka-ada-uang-saku-asrama",
+   "sumber": "detik",
+   "waktu": "2026-12-28T08:00:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "beasiswa"
+   ]
+  },
+  {
+   "judul": "Pendaftar SNBP 2027 Harus Punya Nilai TKA Lengkap 5 Mapel, Bagaimana Kalau Tidak?",
+   "url": "https://www.detik.com/edu/seleksi-masuk-pt/d-8815579/pendaftar-snbp-2027-harus-punya-nilai-tka-lengkap-5-mapel-bagaimana-kalau-tidak",
+   "sumber": "detik",
+   "waktu": "2026-12-28T07:30:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "tka",
+    "snbp"
+   ]
+  },
+  {
+   "judul": "Ini hal yang membuat mahasiswa sering alami stres saat skripsi",
+   "url": "https://www.antaranews.com/berita/5939165/ini-hal-yang-membuat-mahasiswa-sering-alami-stres-saat-skripsi",
+   "sumber": "antara",
+   "waktu": "2026-12-28T06:08:45+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "kuliah"
+   ]
+  },
   {
    "judul": "Sempat Ragu Kuliah Karena Biaya, Senja Kini Jadi Wisudawan Terbaik FH UB",
    "url": "https://www.detik.com/edu/edutainment/d-8814267/sempat-ragu-kuliah-karena-biaya-senja-kini-jadi-wisudawan-terbaik-fh-ub",
