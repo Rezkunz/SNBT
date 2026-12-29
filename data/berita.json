@@ -1,99 +1,99 @@
 {
- "diambil": "2026-12-29T09:23:48+07:00",
- "dicoba": "2026-12-29T09:23:48+07:00",
+ "diambil": "2026-12-29T17:54:13+07:00",
+ "dicoba": "2026-12-29T17:54:13+07:00",
  "status": {
   "detik": {
-   "coba": "2026-12-29T09:23:48+07:00",
-   "ok": true,
-   "salah": "",
+   "coba": "2026-12-29T17:54:13+07:00",
+   "ok": false,
+   "salah": "situsnya terlalu lama menjawab",
    "diambil": "2026-12-29T09:23:48+07:00",
    "jumlah": 32,
    "etag": "",
    "ubah": ""
   },
   "cnn": {
-   "coba": "2026-12-29T09:23:48+07:00",
+   "coba": "2026-12-29T17:54:13+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-29T09:23:48+07:00",
+   "diambil": "2026-12-29T17:54:13+07:00",
    "jumlah": 15,
    "etag": "",
-   "ubah": "Tue, 29 Dec 2026 02:23:49 GMT"
+   "ubah": "Tue, 29 Dec 2026 10:54:14 GMT"
   },
   "sindo": {
-   "coba": "2026-12-29T09:23:48+07:00",
+   "coba": "2026-12-29T17:54:13+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-29T09:23:48+07:00",
-   "jumlah": 14,
+   "diambil": "2026-12-29T17:54:13+07:00",
+   "jumlah": 13,
    "etag": "",
-   "ubah": "Tue, 29 Dec 2026 02:23:49 GMT"
+   "ubah": "Tue, 29 Dec 2026 10:54:13 GMT"
   },
   "antara": {
-   "coba": "2026-12-29T09:23:48+07:00",
+   "coba": "2026-12-29T17:54:13+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-29T09:23:48+07:00",
+   "diambil": "2026-12-29T17:54:13+07:00",
    "jumlah": 7,
-   "etag": "W/\"6b331989-7a03\"",
-   "ubah": "Tue, 29 Dec 2026 02:23:05 GMT"
+   "etag": "W/\"6b33914d-7a03\"",
+   "ubah": "Tue, 29 Dec 2026 10:54:05 GMT"
   },
   "republika": {
-   "coba": "2026-12-29T09:23:48+07:00",
+   "coba": "2026-12-29T17:54:13+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-29T09:23:48+07:00",
-   "jumlah": 4,
+   "diambil": "2026-12-29T17:54:13+07:00",
+   "jumlah": 3,
    "etag": "",
    "ubah": ""
   },
   "okezone": {
-   "coba": "2026-12-29T09:23:48+07:00",
+   "coba": "2026-12-29T17:54:13+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-29T09:23:48+07:00",
+   "diambil": "2026-12-29T17:54:13+07:00",
    "jumlah": 19,
    "etag": "",
    "ubah": ""
   },
   "medcom": {
-   "coba": "2026-12-29T09:23:48+07:00",
+   "coba": "2026-12-29T17:54:13+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-29T09:23:48+07:00",
-   "jumlah": 12,
+   "diambil": "2026-12-29T17:54:13+07:00",
+   "jumlah": 21,
    "etag": "",
-   "ubah": "Tue, 29 Dec 2026 02:22:04 GMT"
+   "ubah": "Tue, 29 Dec 2026 10:52:19 GMT"
   },
   "conversation": {
-   "coba": "2026-12-29T09:23:48+07:00",
+   "coba": "2026-12-29T17:54:13+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-29T09:23:48+07:00",
+   "diambil": "2026-12-29T17:54:13+07:00",
    "jumlah": 1,
    "etag": "",
    "ubah": ""
   },
   "puslapdik": {
-   "coba": "2026-12-29T09:23:48+07:00",
+   "coba": "2026-12-29T17:54:13+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-29T09:23:48+07:00",
+   "diambil": "2026-12-29T17:54:13+07:00",
    "jumlah": 1,
    "etag": "\"fd5972efd5103256a59eefc224a46a20-gzip\"",
    "ubah": "Mon, 28 Dec 2026 09:19:02 GMT"
   },
   "lldikti2": {
-   "coba": "2026-12-29T09:23:48+07:00",
+   "coba": "2026-12-29T17:54:13+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-29T09:23:48+07:00",
+   "diambil": "2026-12-29T17:54:13+07:00",
    "jumlah": 2,
-   "etag": "\"a8c1b27d03c1bea70eeaf679b2e4e6ab-gzip\"",
-   "ubah": "Sun, 27 Dec 2026 08:14:01 GMT"
+   "etag": "\"f8cdd31d8747a57e1b7473a899c227a9-gzip\"",
+   "ubah": "Tue, 29 Dec 2026 08:00:57 GMT"
   },
   "lldikti3": {
-   "coba": "2026-12-29T09:23:48+07:00",
+   "coba": "2026-12-29T17:54:13+07:00",
    "ok": false,
    "salah": "situsnya menjawab kode 403",
    "diambil": "2026-12-27T22:41:11+07:00",
@@ -102,25 +102,25 @@
    "ubah": ""
   },
   "lldikti4": {
-   "coba": "2026-12-29T09:23:48+07:00",
+   "coba": "2026-12-29T17:54:13+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-29T09:23:48+07:00",
+   "diambil": "2026-12-29T17:54:13+07:00",
    "jumlah": 2,
    "etag": "\"3d766efb2db3f23783ea8b7dd49a8eda\"",
    "ubah": "Tue, 29 Dec 2026 02:04:02 GMT"
   },
   "ugm": {
-   "coba": "2026-12-29T09:23:48+07:00",
+   "coba": "2026-12-29T17:54:13+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-29T09:23:48+07:00",
+   "diambil": "2026-12-29T17:54:13+07:00",
    "jumlah": 0,
-   "etag": "\"c40a5ebe800f42037fd9ff30ec9b8dd3\"",
-   "ubah": "Tue, 29 Dec 2026 00:17:10 GMT"
+   "etag": "\"3c723663f93331480829f4da7b40f4bc\"",
+   "ubah": "Tue, 29 Dec 2026 04:09:42 GMT"
   },
   "unpad": {
-   "coba": "2026-12-29T09:23:48+07:00",
+   "coba": "2026-12-29T17:54:13+07:00",
    "ok": false,
    "salah": "situsnya menjawab kode 403",
    "diambil": "2026-12-27T22:41:11+07:00",
@@ -129,43 +129,204 @@
    "ubah": "Sat, 26 Dec 2026 06:38:38 GMT"
   },
   "ub": {
-   "coba": "2026-12-29T09:23:48+07:00",
+   "coba": "2026-12-29T17:54:13+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-29T09:23:48+07:00",
+   "diambil": "2026-12-29T17:54:13+07:00",
    "jumlah": 1,
-   "etag": "\"ef363ed75e1af9fddb05ce6b4eeeeb0b-gzip\"",
-   "ubah": "Tue, 29 Dec 2026 01:31:25 GMT"
+   "etag": "\"f04bdc803aa593ad08160286ebfff2b9-gzip\"",
+   "ubah": "Tue, 29 Dec 2026 02:27:04 GMT"
   },
   "undip": {
-   "coba": "2026-12-29T09:23:48+07:00",
+   "coba": "2026-12-29T17:54:13+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-29T09:23:48+07:00",
+   "diambil": "2026-12-29T17:54:13+07:00",
    "jumlah": 0,
-   "etag": "\"0fdf076117417163fff1a853061e1a90\"",
-   "ubah": "Tue, 29 Dec 2026 01:31:42 GMT"
+   "etag": "\"81f7bcb0b43241c063e2a41e3037ee93\"",
+   "ubah": "Tue, 29 Dec 2026 10:52:52 GMT"
   },
   "uns": {
-   "coba": "2026-12-29T09:23:48+07:00",
+   "coba": "2026-12-29T17:54:13+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-29T09:23:48+07:00",
+   "diambil": "2026-12-29T17:54:13+07:00",
    "jumlah": 0,
    "etag": "\"e674879286c38d538a09c358e7bf439c-gzip\"",
    "ubah": "Mon, 28 Dec 2026 14:08:26 GMT"
   },
   "unhas": {
-   "coba": "2026-12-29T09:23:48+07:00",
+   "coba": "2026-12-29T17:54:13+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-29T09:23:48+07:00",
+   "diambil": "2026-12-29T17:54:13+07:00",
    "jumlah": 0,
    "etag": "W/\"4f73da981ea318fea5c44aab3e4d07ae\"",
    "ubah": "Thu, 24 Dec 2026 08:05:17 GMT"
   }
  },
  "butir": [
+  {
+   "judul": "Apa Itu Siswa Eligible SNBP 2027? Syarat, Cara Menentukan, dan Kuotanya",
+   "url": "https://www.medcom.id/pendidikan/news-pendidikan/GNGG2OLN-apa-itu-siswa-eligible-snbp-2027-syarat-cara-menentukan-dan-kuotanya",
+   "sumber": "medcom",
+   "waktu": "2026-12-29T17:04:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "snbp"
+   ]
+  },
+  {
+   "judul": "Universitas Nusa Mandiri Dorong Tugas Akhir Mahasiswa Jadi Produk Digital",
+   "url": "https://news.republika.co.id/berita/tqsqrf416/universitas-nusa-mandiri-dorong-tugas-akhir-mahasiswa-jadi-produk-digital",
+   "sumber": "republika",
+   "waktu": "2026-12-29T16:00:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Masa Sanggah Kuota Sekolah SNBP 2027 Dibuka, Ini Cara dan Syaratnya",
+   "url": "https://www.medcom.id/pendidikan/news-pendidikan/wkBd5OvN-masa-sanggah-kuota-sekolah-snbp-2027-dibuka-ini-cara-dan-syaratnya",
+   "sumber": "medcom",
+   "waktu": "2026-12-29T15:57:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "snbp"
+   ]
+  },
+  {
+   "judul": "Siswa Eligible SNBP 2027: Pengertian, Syarat, dan Cara Penentuannya",
+   "url": "https://www.medcom.id/pendidikan/news-pendidikan/aNr1mP1K-siswa-eligible-snbp-2027-pengertian-syarat-dan-cara-penentuannya",
+   "sumber": "medcom",
+   "waktu": "2026-12-29T15:54:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "snbp"
+   ]
+  },
+  {
+   "judul": "Kisah Inspiratif Mahasiswa i3L, Tembus 8 Riset di 6 Negara hingga Jadi Research Assistant di NUS",
+   "url": "https://edukasi.sindonews.com/read/1788281/211/kisah-inspiratif-mahasiswa-i3l-tembus-8-riset-di-6-negara-hingga-jadi-research-assistant-di-nus-1798531936",
+   "sumber": "sindo",
+   "waktu": "2026-12-29T15:45:45+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Viral Percakapan Bernuansa Seksual Oknum Mahasiswa soal Anak, Kok Bisa & Harus Gimana?",
+   "url": "https://www.medcom.id/gaya/fitness-health/0k8d629k-viral-percakapan-bernuansa-seksual-oknum-mahasiswa-soal-anak-kok-bisa-harus-gimana",
+   "sumber": "medcom",
+   "waktu": "2026-12-29T15:27:15+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Aturan Terbaru BAN-PT! Syarat Akreditasi Kampus dan Layanan SAPTO 2.0",
+   "url": "https://www.medcom.id/pendidikan/news-pendidikan/VNn7L1Eb-aturan-terbaru-ban-pt-syarat-akreditasi-kampus-dan-layanan-sapto-2-0",
+   "sumber": "medcom",
+   "waktu": "2026-12-29T15:15:24+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Pengumuman Kuota Sekolah untuk SNBP 2027 Hari Ini, Jumlah dan Cara Ceknya",
+   "url": "https://www.medcom.id/pendidikan/news-pendidikan/JKR2YMyK-pengumuman-kuota-sekolah-untuk-snbp-2027-hari-ini-jumlah-dan-cara-ceknya",
+   "sumber": "medcom",
+   "waktu": "2026-12-29T14:11:04+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "snbp"
+   ]
+  },
+  {
+   "judul": "Catat! Ini Jadwal Lengkap Pendaftaran Beasiswa LPDP Tahap 1 2027",
+   "url": "https://edukasi.sindonews.com/read/1788201/213/catat-ini-jadwal-lengkap-pendaftaran-beasiswa-lpdp-tahap-1-2027-1798517548",
+   "sumber": "sindo",
+   "waktu": "2026-12-29T11:58:08+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "beasiswa"
+   ]
+  },
+  {
+   "judul": "Beasiswa LPDP 2027 Dibuka 6 Januari, Kuota Mencapai 6.000 Penerima",
+   "url": "https://edukasi.sindonews.com/read/1788175/213/beasiswa-lpdp-2027-dibuka-6-januari-kuota-mencapai-6000-penerima-1798513977",
+   "sumber": "sindo",
+   "waktu": "2026-12-29T10:59:12+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "beasiswa"
+   ]
+  },
+  {
+   "judul": "Hari Ini Pengumuman Kuota Sekolah untuk SNBP 2027, Cek Jamnya!",
+   "url": "https://www.medcom.id/pendidikan/news-pendidikan/5b2yaRVN-hari-ini-pengumuman-kuota-sekolah-untuk-snbp-2027-cek-jamnya",
+   "sumber": "medcom",
+   "waktu": "2026-12-29T10:55:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "snbp"
+   ]
+  },
+  {
+   "judul": "LPDP 2027 Tambah 63 Pusat Bahasa untuk Afirmasi, Ini 20 Daftarnya!",
+   "url": "https://www.medcom.id/pendidikan/beasiswa/4KZQ8BYk-lpdp-2027-tambah-63-pusat-bahasa-untuk-afirmasi-ini-20-daftarnya",
+   "sumber": "medcom",
+   "waktu": "2026-12-29T10:34:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "beasiswa"
+   ]
+  },
+  {
+   "judul": "LPDP 2027 Perluas Kampus Dalam Negeri Jadi 54 PTN, 26 di Luar Jawa!",
+   "url": "https://www.medcom.id/pendidikan/beasiswa/yKXea37N-lpdp-2027-perluas-kampus-dalam-negeri-jadi-54-ptn-26-di-luar-jawa",
+   "sumber": "medcom",
+   "waktu": "2026-12-29T10:25:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "beasiswa",
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Hanya 0,53 Persen Penduduk RI Bergelar S2-S3, Ini Strategi LPDP di 2027!",
+   "url": "https://www.medcom.id/pendidikan/news-pendidikan/xkEdRPpb-hanya-0-53-persen-penduduk-ri-bergelar-s2-s3-ini-strategi-lpdp-di-2027",
+   "sumber": "medcom",
+   "waktu": "2026-12-29T10:03:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "beasiswa"
+   ]
+  },
+  {
+   "judul": "Anggaran Beasiswa LPDP 2027 Rp10,7 Triliun, Target Minimal 6.000 Penerima",
+   "url": "https://www.medcom.id/pendidikan/beasiswa/zNPRBrgk-anggaran-beasiswa-lpdp-2027-rp10-7-triliun-target-minimal-6-000-penerima",
+   "sumber": "medcom",
+   "waktu": "2026-12-29T09:39:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "beasiswa"
+   ]
+  },
+  {
+   "judul": "Siap-Siap! Beasiswa LPDP 2027 Dibuka 6 Januari, Cek Jadwal dan Fokusnya",
+   "url": "https://www.medcom.id/pendidikan/news-pendidikan/4ba1Mj3b-siap-siap-beasiswa-lpdp-2027-dibuka-6-januari-cek-jadwal-dan-fokusnya",
+   "sumber": "medcom",
+   "waktu": "2026-12-29T09:26:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "beasiswa"
+   ]
+  },
   {
    "judul": "Ini Prioritas Penerima KIP Kuliah 2027 dan Syarat yang Perlu Diketahui",
    "url": "https://www.cnnindonesia.com/edukasi/20261221120307-561-1441306/ini-prioritas-penerima-kip-kuliah-2027-dan-syarat-yang-perlu-diketahui",
