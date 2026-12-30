@@ -1,99 +1,99 @@
 {
- "diambil": "2026-12-30T07:36:35+07:00",
- "dicoba": "2026-12-30T07:36:35+07:00",
+ "diambil": "2026-12-30T14:53:37+07:00",
+ "dicoba": "2026-12-30T14:53:37+07:00",
  "status": {
   "detik": {
-   "coba": "2026-12-30T07:36:35+07:00",
-   "ok": true,
-   "salah": "",
+   "coba": "2026-12-30T14:53:37+07:00",
+   "ok": false,
+   "salah": "situsnya terlalu lama menjawab",
    "diambil": "2026-12-30T07:36:35+07:00",
    "jumlah": 42,
    "etag": "",
    "ubah": ""
   },
   "cnn": {
-   "coba": "2026-12-30T07:36:35+07:00",
+   "coba": "2026-12-30T14:53:37+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T07:36:35+07:00",
+   "diambil": "2026-12-30T14:53:37+07:00",
    "jumlah": 15,
    "etag": "",
-   "ubah": "Wed, 30 Dec 2026 00:36:35 GMT"
+   "ubah": "Wed, 30 Dec 2026 07:53:37 GMT"
   },
   "sindo": {
-   "coba": "2026-12-30T07:36:35+07:00",
+   "coba": "2026-12-30T14:53:37+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T07:36:35+07:00",
-   "jumlah": 12,
+   "diambil": "2026-12-30T14:53:37+07:00",
+   "jumlah": 11,
    "etag": "",
-   "ubah": "Wed, 30 Dec 2026 00:27:11 GMT"
+   "ubah": "Wed, 30 Dec 2026 07:50:45 GMT"
   },
   "antara": {
-   "coba": "2026-12-30T07:36:35+07:00",
+   "coba": "2026-12-30T14:53:37+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T07:36:35+07:00",
-   "jumlah": 7,
-   "etag": "W/\"6b3451f4-7a03\"",
-   "ubah": "Wed, 30 Dec 2026 00:36:04 GMT"
+   "diambil": "2026-12-30T14:53:37+07:00",
+   "jumlah": 9,
+   "etag": "W/\"6b34b860-7af0\"",
+   "ubah": "Wed, 30 Dec 2026 07:53:04 GMT"
   },
   "republika": {
-   "coba": "2026-12-30T07:36:35+07:00",
+   "coba": "2026-12-30T14:53:37+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T07:36:35+07:00",
-   "jumlah": 3,
+   "diambil": "2026-12-30T14:53:37+07:00",
+   "jumlah": 4,
    "etag": "",
    "ubah": ""
   },
   "okezone": {
-   "coba": "2026-12-30T07:36:35+07:00",
+   "coba": "2026-12-30T14:53:37+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T07:36:35+07:00",
+   "diambil": "2026-12-30T14:53:37+07:00",
    "jumlah": 19,
    "etag": "",
    "ubah": ""
   },
   "medcom": {
-   "coba": "2026-12-30T07:36:35+07:00",
+   "coba": "2026-12-30T14:53:37+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T07:36:35+07:00",
-   "jumlah": 22,
+   "diambil": "2026-12-30T14:53:37+07:00",
+   "jumlah": 28,
    "etag": "",
-   "ubah": "Wed, 30 Dec 2026 00:34:40 GMT"
+   "ubah": "Wed, 30 Dec 2026 07:51:41 GMT"
   },
   "conversation": {
-   "coba": "2026-12-30T07:36:35+07:00",
+   "coba": "2026-12-30T14:53:37+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T07:36:35+07:00",
+   "diambil": "2026-12-30T14:53:37+07:00",
    "jumlah": 1,
    "etag": "",
    "ubah": ""
   },
   "puslapdik": {
-   "coba": "2026-12-30T07:36:35+07:00",
+   "coba": "2026-12-30T14:53:37+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T07:36:35+07:00",
+   "diambil": "2026-12-30T14:53:37+07:00",
    "jumlah": 1,
    "etag": "\"fd5972efd5103256a59eefc224a46a20-gzip\"",
    "ubah": "Mon, 28 Dec 2026 09:19:02 GMT"
   },
   "lldikti2": {
-   "coba": "2026-12-30T07:36:35+07:00",
+   "coba": "2026-12-30T14:53:37+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T07:36:35+07:00",
+   "diambil": "2026-12-30T14:53:37+07:00",
    "jumlah": 2,
    "etag": "\"f8cdd31d8747a57e1b7473a899c227a9-gzip\"",
    "ubah": "Tue, 29 Dec 2026 08:00:57 GMT"
   },
   "lldikti3": {
-   "coba": "2026-12-30T07:36:35+07:00",
+   "coba": "2026-12-30T14:53:37+07:00",
    "ok": false,
    "salah": "situsnya menjawab kode 403",
    "diambil": "2026-12-27T22:41:11+07:00",
@@ -102,25 +102,25 @@
    "ubah": ""
   },
   "lldikti4": {
-   "coba": "2026-12-30T07:36:35+07:00",
+   "coba": "2026-12-30T14:53:37+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T07:36:35+07:00",
+   "diambil": "2026-12-30T14:53:37+07:00",
    "jumlah": 2,
    "etag": "\"3d766efb2db3f23783ea8b7dd49a8eda\"",
    "ubah": "Tue, 29 Dec 2026 02:04:02 GMT"
   },
   "ugm": {
-   "coba": "2026-12-30T07:36:35+07:00",
+   "coba": "2026-12-30T14:53:37+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T07:36:35+07:00",
+   "diambil": "2026-12-30T14:53:37+07:00",
    "jumlah": 0,
-   "etag": "\"9f63432b08ace906c27a7f5f4bd7bde6\"",
-   "ubah": "Tue, 29 Dec 2026 20:02:18 GMT"
+   "etag": "\"ebe7ed9cd53c5c214ac3cf9ed1076df3\"",
+   "ubah": "Wed, 30 Dec 2026 05:03:21 GMT"
   },
   "unpad": {
-   "coba": "2026-12-30T07:36:35+07:00",
+   "coba": "2026-12-30T14:53:37+07:00",
    "ok": false,
    "salah": "situsnya menjawab kode 403",
    "diambil": "2026-12-27T22:41:11+07:00",
@@ -129,43 +129,160 @@
    "ubah": "Sat, 26 Dec 2026 06:38:38 GMT"
   },
   "ub": {
-   "coba": "2026-12-30T07:36:35+07:00",
+   "coba": "2026-12-30T14:53:37+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T07:36:35+07:00",
-   "jumlah": 1,
-   "etag": "\"e352fa793bbd2e0e050d4b3e0694bcb2-gzip\"",
-   "ubah": "Tue, 29 Dec 2026 22:51:26 GMT"
+   "diambil": "2026-12-30T14:53:37+07:00",
+   "jumlah": 0,
+   "etag": "\"014903a6c543064e47fd0f6a1cfa4663-gzip\"",
+   "ubah": "Wed, 30 Dec 2026 06:09:33 GMT"
   },
   "undip": {
-   "coba": "2026-12-30T07:36:35+07:00",
+   "coba": "2026-12-30T14:53:37+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T07:36:35+07:00",
+   "diambil": "2026-12-30T14:53:37+07:00",
    "jumlah": 0,
-   "etag": "\"44d9351bedc53f70a2b8e8196ef199ab\"",
-   "ubah": "Tue, 29 Dec 2026 11:34:39 GMT"
+   "etag": "\"427753054e500e35bf30ca283d9a86f9\"",
+   "ubah": "Wed, 30 Dec 2026 07:53:04 GMT"
   },
   "uns": {
-   "coba": "2026-12-30T07:36:35+07:00",
+   "coba": "2026-12-30T14:53:37+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T07:36:35+07:00",
+   "diambil": "2026-12-30T14:53:37+07:00",
    "jumlah": 0,
    "etag": "\"e674879286c38d538a09c358e7bf439c-gzip\"",
    "ubah": "Mon, 28 Dec 2026 14:08:26 GMT"
   },
   "unhas": {
-   "coba": "2026-12-30T07:36:35+07:00",
+   "coba": "2026-12-30T14:53:37+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T07:36:35+07:00",
+   "diambil": "2026-12-30T14:53:37+07:00",
    "jumlah": 0,
    "etag": "W/\"ac3c6decd3917b76534ebe51821c5a99\"",
    "ubah": "Tue, 29 Dec 2026 12:13:18 GMT"
   }
  },
  "butir": [
+  {
+   "judul": "Program RPL UNM Konversi Pengalaman Kerja Jadi SKS, Bantu Pekerja Raih Gelar Sarjana Lebih Cepat",
+   "url": "https://news.republika.co.id/berita/tqultb370/program-rpl-unm-konversi-pengalaman-kerja-jadi-sks-bantu-pekerja-raih-gelar-sarjana-lebih-cepat",
+   "sumber": "republika",
+   "waktu": "2026-12-30T14:51:11+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Beasiswa LPDP 2027, Ini Daftar Lengkap 54 Kampus Dalam Negeri yang Bisa Dipilih",
+   "url": "https://edukasi.sindonews.com/read/1788559/213/beasiswa-lpdp-2027-ini-daftar-lengkap-54-kampus-dalam-negeri-yang-bisa-dipilih-1798611156",
+   "sumber": "sindo",
+   "waktu": "2026-12-30T13:45:18+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "beasiswa",
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Spill 8 Hal yang Baru dan Beda di Beasiswa LPDP 2027",
+   "url": "https://www.medcom.id/pendidikan/beasiswa/3NOxQ8Xb-spill-8-hal-yang-baru-dan-beda-di-beasiswa-lpdp-2027",
+   "sumber": "medcom",
+   "waktu": "2026-12-30T13:17:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "beasiswa"
+   ]
+  },
+  {
+   "judul": "Daftar 54 Kampus Tujuan Beasiswa LPDP 2027 di Dalam Negeri, Tersebar di 24 Provinsi",
+   "url": "https://www.medcom.id/pendidikan/beasiswa/akWmWWXN-daftar-54-kampus-tujuan-beasiswa-lpdp-2027-di-dalam-negeri-tersebar-di-24-provinsi",
+   "sumber": "medcom",
+   "waktu": "2026-12-30T12:23:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "beasiswa",
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Aturan Baru SNPMB 2027: Ini Daftar Lengkap Perubahan yang Wajib Kamu Tahu",
+   "url": "https://www.medcom.id/pendidikan/news-pendidikan/ybDyxxqk-aturan-baru-snpmb-2027-ini-daftar-lengkap-perubahan-yang-wajib-kamu-tahu",
+   "sumber": "medcom",
+   "waktu": "2026-12-30T11:22:06+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "utbk",
+    "snbp",
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "UNS Tanggapi Video Viral Mahasiswa, Sanksi Etik Berujung Pengunduran Diri",
+   "url": "https://www.medcom.id/gaya/community/4ba1Mgrb-uns-tanggapi-video-viral-mahasiswa-sanksi-etik-berujung-pengunduran-diri",
+   "sumber": "medcom",
+   "waktu": "2026-12-30T11:10:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Syarat dan Ketentuan Daftar KIP Kuliah 2027, Calon Mahasiswa Wajib Tahu!",
+   "url": "https://www.medcom.id/pendidikan/news-pendidikan/ObzRlElb-syarat-dan-ketentuan-daftar-kip-kuliah-2027-calon-mahasiswa-wajib-tahu",
+   "sumber": "medcom",
+   "waktu": "2026-12-30T10:50:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "beasiswa",
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Kamu Masuk Daftar Siswa Eligible SNBP 2027? Cek Step Selanjutnya!",
+   "url": "https://www.medcom.id/pendidikan/news-pendidikan/Rkj1x0wb-kamu-masuk-daftar-siswa-eligible-snbp-2027-cek-step-selanjutnya",
+   "sumber": "medcom",
+   "waktu": "2026-12-30T10:11:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "snbp"
+   ]
+  },
+  {
+   "judul": "Perbedaan KIP Kuliah dan beasiswa prestasi, ini syaratnya",
+   "url": "https://www.antaranews.com/berita/5942222/perbedaan-kip-kuliah-dan-beasiswa-prestasi-ini-syaratnya",
+   "sumber": "antara",
+   "waktu": "2026-12-30T07:43:02+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "beasiswa",
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Cara memperbarui desil DTSEN untuk pendaftar KIP Kuliah 2027",
+   "url": "https://www.antaranews.com/berita/5942219/cara-memperbarui-desil-dtsen-untuk-pendaftar-kip-kuliah-2027",
+   "sumber": "antara",
+   "waktu": "2026-12-30T07:41:05+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "beasiswa",
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Cara cek kuota sekolah SNBP 2027 secara online, ini link resminya",
+   "url": "https://www.antaranews.com/berita/5942213/cara-cek-kuota-sekolah-snbp-2027-secara-online-ini-link-resminya",
+   "sumber": "antara",
+   "waktu": "2026-12-30T07:38:56+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "snbp"
+   ]
+  },
   {
    "judul": "Data di Sertifikat TKA Keliru atau SHTKA Rusak-Hilang? Begini Cara Urusnya!",
    "url": "https://www.detik.com/edu/sekolah/d-8818988/data-di-sertifikat-tka-keliru-atau-shtka-rusak-hilang-begini-cara-urusnya",
