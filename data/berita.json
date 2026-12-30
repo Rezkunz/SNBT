@@ -1,99 +1,99 @@
 {
- "diambil": "2026-12-30T01:48:40+07:00",
- "dicoba": "2026-12-30T01:48:40+07:00",
+ "diambil": "2026-12-30T07:36:35+07:00",
+ "dicoba": "2026-12-30T07:36:35+07:00",
  "status": {
   "detik": {
-   "coba": "2026-12-30T01:48:40+07:00",
+   "coba": "2026-12-30T07:36:35+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T01:48:40+07:00",
-   "jumlah": 40,
+   "diambil": "2026-12-30T07:36:35+07:00",
+   "jumlah": 42,
    "etag": "",
    "ubah": ""
   },
   "cnn": {
-   "coba": "2026-12-30T01:48:40+07:00",
+   "coba": "2026-12-30T07:36:35+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T01:48:40+07:00",
+   "diambil": "2026-12-30T07:36:35+07:00",
    "jumlah": 15,
    "etag": "",
-   "ubah": "Tue, 29 Dec 2026 18:48:40 GMT"
+   "ubah": "Wed, 30 Dec 2026 00:36:35 GMT"
   },
   "sindo": {
-   "coba": "2026-12-30T01:48:40+07:00",
+   "coba": "2026-12-30T07:36:35+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T01:48:40+07:00",
+   "diambil": "2026-12-30T07:36:35+07:00",
    "jumlah": 12,
    "etag": "",
-   "ubah": "Tue, 29 Dec 2026 18:48:40 GMT"
+   "ubah": "Wed, 30 Dec 2026 00:27:11 GMT"
   },
   "antara": {
-   "coba": "2026-12-30T01:48:40+07:00",
-   "ok": false,
-   "salah": "situsnya terlalu lama menjawab",
-   "diambil": "2026-12-29T17:54:13+07:00",
-   "jumlah": 7,
-   "etag": "W/\"6b33914d-7a03\"",
-   "ubah": "Tue, 29 Dec 2026 10:54:05 GMT"
-  },
-  "republika": {
-   "coba": "2026-12-30T01:48:40+07:00",
+   "coba": "2026-12-30T07:36:35+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T01:48:40+07:00",
+   "diambil": "2026-12-30T07:36:35+07:00",
+   "jumlah": 7,
+   "etag": "W/\"6b3451f4-7a03\"",
+   "ubah": "Wed, 30 Dec 2026 00:36:04 GMT"
+  },
+  "republika": {
+   "coba": "2026-12-30T07:36:35+07:00",
+   "ok": true,
+   "salah": "",
+   "diambil": "2026-12-30T07:36:35+07:00",
    "jumlah": 3,
    "etag": "",
    "ubah": ""
   },
   "okezone": {
-   "coba": "2026-12-30T01:48:40+07:00",
+   "coba": "2026-12-30T07:36:35+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T01:48:40+07:00",
+   "diambil": "2026-12-30T07:36:35+07:00",
    "jumlah": 19,
    "etag": "",
    "ubah": ""
   },
   "medcom": {
-   "coba": "2026-12-30T01:48:40+07:00",
+   "coba": "2026-12-30T07:36:35+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T01:48:40+07:00",
+   "diambil": "2026-12-30T07:36:35+07:00",
    "jumlah": 22,
    "etag": "",
-   "ubah": "Tue, 29 Dec 2026 18:46:45 GMT"
+   "ubah": "Wed, 30 Dec 2026 00:34:40 GMT"
   },
   "conversation": {
-   "coba": "2026-12-30T01:48:40+07:00",
+   "coba": "2026-12-30T07:36:35+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T01:48:40+07:00",
+   "diambil": "2026-12-30T07:36:35+07:00",
    "jumlah": 1,
    "etag": "",
    "ubah": ""
   },
   "puslapdik": {
-   "coba": "2026-12-30T01:48:40+07:00",
+   "coba": "2026-12-30T07:36:35+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T01:48:40+07:00",
+   "diambil": "2026-12-30T07:36:35+07:00",
    "jumlah": 1,
    "etag": "\"fd5972efd5103256a59eefc224a46a20-gzip\"",
    "ubah": "Mon, 28 Dec 2026 09:19:02 GMT"
   },
   "lldikti2": {
-   "coba": "2026-12-30T01:48:40+07:00",
+   "coba": "2026-12-30T07:36:35+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T01:48:40+07:00",
+   "diambil": "2026-12-30T07:36:35+07:00",
    "jumlah": 2,
    "etag": "\"f8cdd31d8747a57e1b7473a899c227a9-gzip\"",
    "ubah": "Tue, 29 Dec 2026 08:00:57 GMT"
   },
   "lldikti3": {
-   "coba": "2026-12-30T01:48:40+07:00",
+   "coba": "2026-12-30T07:36:35+07:00",
    "ok": false,
    "salah": "situsnya menjawab kode 403",
    "diambil": "2026-12-27T22:41:11+07:00",
@@ -102,25 +102,25 @@
    "ubah": ""
   },
   "lldikti4": {
-   "coba": "2026-12-30T01:48:40+07:00",
+   "coba": "2026-12-30T07:36:35+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T01:48:40+07:00",
+   "diambil": "2026-12-30T07:36:35+07:00",
    "jumlah": 2,
    "etag": "\"3d766efb2db3f23783ea8b7dd49a8eda\"",
    "ubah": "Tue, 29 Dec 2026 02:04:02 GMT"
   },
   "ugm": {
-   "coba": "2026-12-30T01:48:40+07:00",
+   "coba": "2026-12-30T07:36:35+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T01:48:40+07:00",
+   "diambil": "2026-12-30T07:36:35+07:00",
    "jumlah": 0,
-   "etag": "\"3c723663f93331480829f4da7b40f4bc\"",
-   "ubah": "Tue, 29 Dec 2026 04:09:42 GMT"
+   "etag": "\"9f63432b08ace906c27a7f5f4bd7bde6\"",
+   "ubah": "Tue, 29 Dec 2026 20:02:18 GMT"
   },
   "unpad": {
-   "coba": "2026-12-30T01:48:40+07:00",
+   "coba": "2026-12-30T07:36:35+07:00",
    "ok": false,
    "salah": "situsnya menjawab kode 403",
    "diambil": "2026-12-27T22:41:11+07:00",
@@ -129,43 +129,73 @@
    "ubah": "Sat, 26 Dec 2026 06:38:38 GMT"
   },
   "ub": {
-   "coba": "2026-12-30T01:48:40+07:00",
+   "coba": "2026-12-30T07:36:35+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T01:48:40+07:00",
+   "diambil": "2026-12-30T07:36:35+07:00",
    "jumlah": 1,
-   "etag": "\"2acad37bac469a1bd4f8db2207f0dd99-gzip\"",
-   "ubah": "Tue, 29 Dec 2026 13:46:08 GMT"
+   "etag": "\"e352fa793bbd2e0e050d4b3e0694bcb2-gzip\"",
+   "ubah": "Tue, 29 Dec 2026 22:51:26 GMT"
   },
   "undip": {
-   "coba": "2026-12-30T01:48:40+07:00",
+   "coba": "2026-12-30T07:36:35+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T01:48:40+07:00",
+   "diambil": "2026-12-30T07:36:35+07:00",
    "jumlah": 0,
    "etag": "\"44d9351bedc53f70a2b8e8196ef199ab\"",
    "ubah": "Tue, 29 Dec 2026 11:34:39 GMT"
   },
   "uns": {
-   "coba": "2026-12-30T01:48:40+07:00",
+   "coba": "2026-12-30T07:36:35+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2026-12-30T01:48:40+07:00",
+   "diambil": "2026-12-30T07:36:35+07:00",
    "jumlah": 0,
    "etag": "\"e674879286c38d538a09c358e7bf439c-gzip\"",
    "ubah": "Mon, 28 Dec 2026 14:08:26 GMT"
   },
   "unhas": {
-   "coba": "2026-12-30T01:48:40+07:00",
-   "ok": false,
-   "salah": "situsnya terlalu lama menjawab",
-   "diambil": "2026-12-29T17:54:13+07:00",
+   "coba": "2026-12-30T07:36:35+07:00",
+   "ok": true,
+   "salah": "",
+   "diambil": "2026-12-30T07:36:35+07:00",
    "jumlah": 0,
-   "etag": "W/\"4f73da981ea318fea5c44aab3e4d07ae\"",
-   "ubah": "Thu, 24 Dec 2026 08:05:17 GMT"
+   "etag": "W/\"ac3c6decd3917b76534ebe51821c5a99\"",
+   "ubah": "Tue, 29 Dec 2026 12:13:18 GMT"
   }
  },
  "butir": [
+  {
+   "judul": "Data di Sertifikat TKA Keliru atau SHTKA Rusak-Hilang? Begini Cara Urusnya!",
+   "url": "https://www.detik.com/edu/sekolah/d-8818988/data-di-sertifikat-tka-keliru-atau-shtka-rusak-hilang-begini-cara-urusnya",
+   "sumber": "detik",
+   "waktu": "2026-12-30T07:00:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "tka"
+   ]
+  },
+  {
+   "judul": "Kuliah di UI Bisa Masuk Jalur Internasional, Ini Biaya UKT dan Uang Pangkalnya",
+   "url": "https://www.detik.com/edu/seleksi-masuk-pt/d-8818852/kuliah-di-ui-bisa-masuk-jalur-internasional-ini-biaya-ukt-dan-uang-pangkalnya",
+   "sumber": "detik",
+   "waktu": "2026-12-30T06:30:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "5 Dasar Penilaian SNBP 2027 di ITB, Sudah Siap Ikut Seleksi?",
+   "url": "https://www.detik.com/edu/seleksi-masuk-pt/d-8818849/5-dasar-penilaian-snbp-2027-di-itb-sudah-siap-ikut-seleksi",
+   "sumber": "detik",
+   "waktu": "2026-12-30T06:00:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "snbp"
+   ]
+  },
   {
    "judul": "Tes Bahasa Inggris di 63 Pusat Bahasa Ini Bisa buat Daftar Beasiswa LPDP 2027",
    "url": "https://www.detik.com/edu/beasiswa/d-8819068/tes-bahasa-inggris-di-63-pusat-bahasa-ini-bisa-buat-daftar-beasiswa-lpdp-2027",
@@ -371,16 +401,6 @@
    ]
   },
   {
-   "judul": "Catat! Ini Jadwal Lengkap Pendaftaran dan Pengumuman SNBP 2027",
-   "url": "https://www.medcom.id/pendidikan/news-pendidikan/ObzRlaZb-catat-ini-jadwal-lengkap-pendaftaran-dan-pengumuman-snbp-2027",
-   "sumber": "medcom",
-   "waktu": "2026-12-29T13:12:00+07:00",
-   "tanggalSaja": false,
-   "topik": [
-    "snbp"
-   ]
-  },
-  {
    "judul": "Ada Kesempatan Sanggah Kuota Sekolah SNBP 2027, Begini Caranya",
    "url": "https://www.detik.com/edu/seleksi-masuk-pt/d-8817977/ada-kesempatan-sanggah-kuota-sekolah-snbp-2027-begini-caranya",
    "sumber": "detik",
@@ -551,6 +571,16 @@
    "url": "https://www.antaranews.com/berita/5940611/pendaftaran-snbp-2027-dibuka-februari-ini-tahapan-seleksinya",
    "sumber": "antara",
    "waktu": "2026-12-29T06:43:38+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "snbp"
+   ]
+  },
+  {
+   "judul": "Catat! Ini jadwal lengkap pendaftaran dan pengumuman SNBP 2027",
+   "url": "https://www.antaranews.com/berita/5940608/catat-ini-jadwal-lengkap-pendaftaran-dan-pengumuman-snbp-2027",
+   "sumber": "antara",
+   "waktu": "2026-12-29T06:42:11+07:00",
    "tanggalSaja": false,
    "topik": [
     "snbp"
