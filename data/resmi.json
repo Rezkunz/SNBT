@@ -1,7 +1,7 @@
 {
  "jadwal": {
   "url": "https://snpmb.id/jadwal-penting",
-  "diambil": "2026-12-31T10:48:46+00:00",
+  "diambil": "2026-12-31T18:43:02+00:00",
   "butir": [
    {
     "jalur": "SNBP 2027",
@@ -101,7 +101,7 @@
  },
  "unduhan": {
   "url": "https://snpmb.id/unduhan",
-  "diambil": "2026-12-31T10:48:46+00:00",
+  "diambil": "2026-12-31T18:43:02+00:00",
   "butir": [
    {
     "judul": "Paparan Informasi Peluncuran SNPMB Tahun 2027",
