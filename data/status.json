@@ -1,15 +1,15 @@
 {
  "berita": {
-  "dicoba": "2027-01-01T23:42:30+07:00",
+  "dicoba": "2027-01-02T05:43:52+07:00",
   "ok": true,
-  "pesan": "244 berita dari 15 sumber. Tidak terbaca: detikEdu, LLDikti Wilayah III, Unpad.",
-  "berhasil": "2027-01-01T23:43:13+07:00"
+  "pesan": "246 berita dari 16 sumber. Tidak terbaca: LLDikti Wilayah III, Unpad.",
+  "berhasil": "2027-01-02T05:44:15+07:00"
  },
  "resmi": {
-  "dicoba": "2027-01-01T23:43:13+07:00",
+  "dicoba": "2027-01-02T05:44:15+07:00",
   "ok": true,
   "pesan": "Tidak ada perubahan.",
-  "berhasil": "2027-01-01T23:43:16+07:00"
+  "berhasil": "2027-01-02T05:44:17+07:00"
  },
  "snpmb": {
   "dicoba": "2027-01-01T15:14:39+07:00",
@@ -24,10 +24,10 @@
   "berhasil": "2026-12-28T00:09:34+07:00"
  },
  "lembar": {
-  "dicoba": "2027-01-01T23:43:16+07:00",
+  "dicoba": "2027-01-02T05:44:17+07:00",
   "ok": true,
   "pesan": "34 beasiswa, 17 jalur mandiri, 575 patokan skor (562 tersambung ke daftar prodi resmi). Isinya sama dengan sebelumnya. 2 hal perlu diperiksa: Link di sheet sudah mati, web memakai alamat baru: NTU Singapore - ASEAN Undergraduate Scholarship: https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/asean-undergraduate-scholarship; Link di sheet sudah mati, web memakai alamat baru: Institut Teknologi Bandung (ITB) - Seleksi Siswa Unggul (SSU): https://admission.itb.ac.id/sarjana/ssu",
-  "berhasil": "2027-01-01T23:43:16+07:00"
+  "berhasil": "2027-01-02T05:44:17+07:00"
  },
  "pantau": {
   "dicoba": "2027-01-01T15:14:46+07:00",
