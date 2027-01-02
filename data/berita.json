@@ -1,99 +1,99 @@
 {
- "diambil": "2027-01-02T10:27:41+07:00",
- "dicoba": "2027-01-02T10:27:41+07:00",
+ "diambil": "2027-01-02T18:26:38+07:00",
+ "dicoba": "2027-01-02T18:26:38+07:00",
  "status": {
   "detik": {
-   "coba": "2027-01-02T10:27:41+07:00",
+   "coba": "2027-01-02T18:26:38+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2027-01-02T10:27:41+07:00",
-   "jumlah": 33,
+   "diambil": "2027-01-02T18:26:38+07:00",
+   "jumlah": 31,
    "etag": "",
    "ubah": ""
   },
   "cnn": {
-   "coba": "2027-01-02T10:27:41+07:00",
+   "coba": "2027-01-02T18:26:38+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2027-01-02T10:27:41+07:00",
+   "diambil": "2027-01-02T18:26:38+07:00",
    "jumlah": 15,
    "etag": "",
-   "ubah": "Sat, 02 Jan 2027 03:27:42 GMT"
+   "ubah": "Sat, 02 Jan 2027 11:26:38 GMT"
   },
   "sindo": {
-   "coba": "2027-01-02T10:27:41+07:00",
+   "coba": "2027-01-02T18:26:38+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2027-01-02T10:27:41+07:00",
-   "jumlah": 10,
+   "diambil": "2027-01-02T18:26:38+07:00",
+   "jumlah": 11,
    "etag": "",
-   "ubah": "Sat, 02 Jan 2027 03:27:42 GMT"
+   "ubah": "Sat, 02 Jan 2027 11:22:40 GMT"
   },
   "antara": {
-   "coba": "2027-01-02T10:27:41+07:00",
+   "coba": "2027-01-02T18:26:38+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2027-01-02T10:27:41+07:00",
-   "jumlah": 17,
-   "etag": "W/\"6b384819-79d3\"",
-   "ubah": "Sat, 02 Jan 2027 00:43:05 GMT"
+   "diambil": "2027-01-02T18:26:38+07:00",
+   "jumlah": 13,
+   "etag": "W/\"6b38decd-7ab1\"",
+   "ubah": "Sat, 02 Jan 2027 11:26:05 GMT"
   },
   "republika": {
-   "coba": "2027-01-02T10:27:41+07:00",
+   "coba": "2027-01-02T18:26:38+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2027-01-02T10:27:41+07:00",
-   "jumlah": 4,
+   "diambil": "2027-01-02T18:26:38+07:00",
+   "jumlah": 5,
    "etag": "",
    "ubah": ""
   },
   "okezone": {
-   "coba": "2027-01-02T10:27:41+07:00",
+   "coba": "2027-01-02T18:26:38+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2027-01-02T10:27:41+07:00",
+   "diambil": "2027-01-02T18:26:38+07:00",
    "jumlah": 19,
    "etag": "",
    "ubah": ""
   },
   "medcom": {
-   "coba": "2027-01-02T10:27:41+07:00",
+   "coba": "2027-01-02T18:26:38+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2027-01-02T10:27:41+07:00",
-   "jumlah": 14,
+   "diambil": "2027-01-02T18:26:38+07:00",
+   "jumlah": 16,
    "etag": "",
-   "ubah": "Sat, 02 Jan 2027 03:25:44 GMT"
+   "ubah": "Sat, 02 Jan 2027 11:24:45 GMT"
   },
   "conversation": {
-   "coba": "2027-01-02T10:27:41+07:00",
+   "coba": "2027-01-02T18:26:38+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2027-01-02T10:27:41+07:00",
+   "diambil": "2027-01-02T18:26:38+07:00",
    "jumlah": 1,
    "etag": "",
    "ubah": ""
   },
   "puslapdik": {
-   "coba": "2027-01-02T10:27:41+07:00",
+   "coba": "2027-01-02T18:26:38+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2027-01-02T10:27:41+07:00",
+   "diambil": "2027-01-02T18:26:38+07:00",
    "jumlah": 1,
    "etag": "\"fd5972efd5103256a59eefc224a46a20-gzip\"",
    "ubah": "Mon, 28 Dec 2026 09:19:02 GMT"
   },
   "lldikti2": {
-   "coba": "2027-01-02T10:27:41+07:00",
+   "coba": "2027-01-02T18:26:38+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2027-01-02T10:27:41+07:00",
+   "diambil": "2027-01-02T18:26:38+07:00",
    "jumlah": 2,
    "etag": "\"2f1ef82dd71cf0cec73ca92960355a57-gzip\"",
    "ubah": "Thu, 31 Dec 2026 04:02:30 GMT"
   },
   "lldikti3": {
-   "coba": "2027-01-02T10:27:41+07:00",
+   "coba": "2027-01-02T18:26:38+07:00",
    "ok": false,
    "salah": "situsnya menjawab kode 403",
    "diambil": "2026-12-27T22:41:11+07:00",
@@ -102,25 +102,25 @@
    "ubah": ""
   },
   "lldikti4": {
-   "coba": "2027-01-02T10:27:41+07:00",
+   "coba": "2027-01-02T18:26:38+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2027-01-02T10:27:41+07:00",
+   "diambil": "2027-01-02T18:26:38+07:00",
    "jumlah": 2,
    "etag": "\"3d766efb2db3f23783ea8b7dd49a8eda\"",
    "ubah": "Tue, 29 Dec 2026 02:04:02 GMT"
   },
   "ugm": {
-   "coba": "2027-01-02T10:27:41+07:00",
+   "coba": "2027-01-02T18:26:38+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2027-01-02T10:27:41+07:00",
+   "diambil": "2027-01-02T18:26:38+07:00",
    "jumlah": 0,
    "etag": "\"c638be5abdef58d7a4a5655fed59d8e6\"",
    "ubah": "Thu, 31 Dec 2026 09:36:29 GMT"
   },
   "unpad": {
-   "coba": "2027-01-02T10:27:41+07:00",
+   "coba": "2027-01-02T18:26:38+07:00",
    "ok": false,
    "salah": "situsnya menjawab kode 403",
    "diambil": "2026-12-31T09:39:42+07:00",
@@ -129,43 +129,188 @@
    "ubah": "Sat, 26 Dec 2026 06:38:38 GMT"
   },
   "ub": {
-   "coba": "2027-01-02T10:27:41+07:00",
+   "coba": "2027-01-02T18:26:38+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2027-01-02T10:27:41+07:00",
+   "diambil": "2027-01-02T18:26:38+07:00",
    "jumlah": 0,
    "etag": "\"80f2502d2ac404af2142afd15053be26-gzip\"",
    "ubah": "Thu, 31 Dec 2026 04:26:31 GMT"
   },
   "undip": {
-   "coba": "2027-01-02T10:27:41+07:00",
+   "coba": "2027-01-02T18:26:38+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2027-01-02T10:27:41+07:00",
+   "diambil": "2027-01-02T18:26:38+07:00",
    "jumlah": 0,
    "etag": "\"0261eb785988ccfaba49172938042582\"",
    "ubah": "Thu, 31 Dec 2026 07:59:47 GMT"
   },
   "uns": {
-   "coba": "2027-01-02T10:27:41+07:00",
+   "coba": "2027-01-02T18:26:38+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2027-01-02T10:27:41+07:00",
+   "diambil": "2027-01-02T18:26:38+07:00",
    "jumlah": 0,
    "etag": "\"57b652770f91110ed8d026a7e35563aa-gzip\"",
    "ubah": "Fri, 01 Jan 2027 08:27:14 GMT"
   },
   "unhas": {
-   "coba": "2027-01-02T10:27:41+07:00",
+   "coba": "2027-01-02T18:26:38+07:00",
    "ok": true,
    "salah": "",
-   "diambil": "2027-01-02T10:27:41+07:00",
+   "diambil": "2027-01-02T18:26:38+07:00",
    "jumlah": 0,
    "etag": "W/\"f682f363f2f2bd2d262e14b4af81ebcb\"",
    "ubah": "Thu, 31 Dec 2026 05:09:50 GMT"
   }
  },
  "butir": [
+  {
+   "judul": "UIN Jakarta Raih Peringkat Pertama SINTA PTKIN 2026",
+   "url": "https://edukasi.sindonews.com/read/1789449/211/uin-jakarta-raih-peringkat-pertama-sinta-ptkin-2026-1798880466",
+   "sumber": "sindo",
+   "waktu": "2027-01-02T16:40:18+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Kesalahan pengisian PDSS yang bisa menghambat pendaftaran SNBP 2027",
+   "url": "https://www.antaranews.com/berita/5947207/kesalahan-pengisian-pdss-yang-bisa-menghambat-pendaftaran-snbp-2027",
+   "sumber": "antara",
+   "waktu": "2027-01-02T15:04:43+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "snbp"
+   ]
+  },
+  {
+   "judul": "Ini 6 penyebab siswa tidak masuk daftar eligible SNBP 2027",
+   "url": "https://www.antaranews.com/berita/5947203/ini-6-penyebab-siswa-tidak-masuk-daftar-eligible-snbp-2027",
+   "sumber": "antara",
+   "waktu": "2027-01-02T15:02:13+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "snbp"
+   ]
+  },
+  {
+   "judul": "UIN Jakarta Jadi PTKIN dengan Skor SINTA Tertinggi, Tembus 1,3 Juta",
+   "url": "https://www.detik.com/edu/perguruan-tinggi/d-8824068/uin-jakarta-jadi-ptkin-dengan-skor-sinta-tertinggi-tembus-1-3-juta",
+   "sumber": "detik",
+   "waktu": "2027-01-02T15:00:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Ingin dapat beasiswa? Ini 10 cara dan tips agar lolos",
+   "url": "https://www.antaranews.com/berita/5947163/ingin-dapat-beasiswa-ini-10-cara-dan-tips-agar-lolos",
+   "sumber": "antara",
+   "waktu": "2027-01-02T14:49:58+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "beasiswa"
+   ]
+  },
+  {
+   "judul": "Raih Medali Riset Global, SMAHA Semarang Catat Rata-Rata TKA 2026 di Atas Nasional",
+   "url": "https://news.republika.co.id/berita/tr05mp425/raih-medali-riset-global-smaha-semarang-catat-ratarata-tka-2026-di-atas-nasional",
+   "sumber": "republika",
+   "waktu": "2027-01-02T14:47:13+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "tka"
+   ]
+  },
+  {
+   "judul": "Daftar 10 PTN dengan jurusan farmasi yang banyak diminati",
+   "url": "https://www.antaranews.com/berita/5947155/daftar-10-ptn-dengan-jurusan-farmasi-yang-banyak-diminati",
+   "sumber": "antara",
+   "waktu": "2027-01-02T14:42:17+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "10 kampus dengan jurusan Psikologi terbaik untuk SNBT 2027",
+   "url": "https://www.antaranews.com/berita/5947139/10-kampus-dengan-jurusan-psikologi-terbaik-untuk-snbt-2027",
+   "sumber": "antara",
+   "waktu": "2027-01-02T14:39:36+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "utbk",
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "6 Jalur Masuk Universitas Brawijaya 2027, Ada SNBP, SNBT, hingga Seleksi Mandiri",
+   "url": "https://edukasi.sindonews.com/read/1789409/211/6-jalur-masuk-universitas-brawijaya-2027-ada-snbp-snbt-hingga-seleksi-mandiri-1798873318",
+   "sumber": "sindo",
+   "waktu": "2027-01-02T14:09:33+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "utbk",
+    "snbp",
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Beasiswa Mitsui-Bussan, S1 Gratis ke Jepang dengan Uang Saku Rp 17 Juta",
+   "url": "https://www.detik.com/edu/beasiswa/d-8823900/beasiswa-mitsui-bussan-s1-gratis-ke-jepang-dengan-uang-saku-rp-17-juta",
+   "sumber": "detik",
+   "waktu": "2027-01-02T14:00:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "beasiswa"
+   ]
+  },
+  {
+   "judul": "Universitas Nasional Seoul Diretas, Data Pribadi Mahasiswa hingga Dosen Bocor",
+   "url": "https://www.detik.com/edu/perguruan-tinggi/d-8823847/universitas-nasional-seoul-diretas-data-pribadi-mahasiswa-hingga-dosen-bocor",
+   "sumber": "detik",
+   "waktu": "2027-01-02T13:00:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Jadwal TKA SD/MI 2027: Pendaftaran Mulai 6 Januari, Cek Tahapannya!",
+   "url": "https://www.medcom.id/pendidikan/news-pendidikan/3NOx8n0b-jadwal-tka-sd-mi-2027-pendaftaran-mulai-6-januari-cek-tahapannya",
+   "sumber": "medcom",
+   "waktu": "2027-01-02T12:43:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "tka"
+   ]
+  },
+  {
+   "judul": "Kenali 4 Jalur Masuk ITB 2027: Ini Syarat dan Jadwal SNBP, SNBT, SSU, IUP",
+   "url": "https://www.medcom.id/pendidikan/news-pendidikan/nbw5V76K-kenali-4-jalur-masuk-itb-2027-ini-syarat-dan-jadwal-snbp-snbt-ssu-iup",
+   "sumber": "medcom",
+   "waktu": "2027-01-02T11:30:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "utbk",
+    "snbp",
+    "kuliah"
+   ]
+  },
+  {
+   "judul": "Jadwal per Sesi TKA SD/MI 2027 Beserta Durasi Tiap Mapel, Cek!",
+   "url": "https://www.detik.com/edu/sekolah/d-8823809/jadwal-per-sesi-tka-sd-mi-2027-beserta-durasi-tiap-mapel-cek",
+   "sumber": "detik",
+   "waktu": "2027-01-02T11:00:00+07:00",
+   "tanggalSaja": false,
+   "topik": [
+    "tka"
+   ]
+  },
   {
    "judul": "Soroti Ketimpangan PTN dan PTS, Rektor Paramadina Minta Negara Berlaku Adil",
    "url": "https://edukasi.sindonews.com/read/1789317/211/soroti-ketimpangan-ptn-dan-pts-rektor-paramadina-minta-negara-berlaku-adil-1798848090",
